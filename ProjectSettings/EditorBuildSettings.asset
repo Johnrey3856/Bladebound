@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Starting menu.unity
+    guid: 859a604c74a7ccd4a931daf8531cd68f
+  - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Level 2.unity
+    guid: bc4a24e109ba39446945dd48d0a939a5
+  - enabled: 1
+    path: Assets/Scenes/Level 3.unity
+    guid: 283a6e39f18090e45bd2a4885a1845d9
+  - enabled: 1
+    path: Assets/Scenes/Level 4.unity
+    guid: 2f80c6240dc998044af380c4a5fa7e05
+  - enabled: 1
+    path: Assets/Scenes/Level 5.unity
+    guid: 2e823b54489ce234296f2a08d12caeb4
+  - enabled: 1
+    path: Assets/Scenes/Level 6.unity
+    guid: fbb9aa99982be8045abfe9d5688010b3
+  - enabled: 1
+    path: Assets/Scenes/Level 7.unity
+    guid: 7a19803262604104687647396788bc5f
+  - enabled: 1
+    path: Assets/Scenes/Level 8.unity
+    guid: a0a175cc5e218a341bcf73c03ef541cb
+  - enabled: 1
+    path: Assets/Scenes/Level 9.unity
+    guid: f60b8e757e5f5124d9638f33fc9438d1
+  - enabled: 1
+    path: Assets/Scenes/Level 10.unity
+    guid: 73735fa2bc2983b4cbf7e85d5cef937c
+  - enabled: 1
+    path: Assets/Scenes/Level 11.unity
+    guid: 5d70b830896d2fc44b0a27a1c166834d
+  - enabled: 1
+    path: Assets/Scenes/Level 12.unity
+    guid: df077031388f63b4fa94ead055e458fc
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

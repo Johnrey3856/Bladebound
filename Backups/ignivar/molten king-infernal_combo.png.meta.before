@@ -1,0 +1,817 @@
+fileFormatVersion: 2
+guid: a707f87f7424fac4ab719333e458f5d2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7119607739238583710
+    second: molten king-infernal_combo_0
+  - first:
+      213: 3375612032327265677
+    second: molten king-infernal_combo_1
+  - first:
+      213: 3553815353235967353
+    second: molten king-infernal_combo_2
+  - first:
+      213: -5611633331449612849
+    second: molten king-infernal_combo_3
+  - first:
+      213: -6687350421612224014
+    second: molten king-infernal_combo_4
+  - first:
+      213: -5709499243397144509
+    second: molten king-infernal_combo_5
+  - first:
+      213: 4685508406821570495
+    second: molten king-infernal_combo_6
+  - first:
+      213: -3768720369807931631
+    second: molten king-infernal_combo_7
+  - first:
+      213: -1850911295545172232
+    second: molten king-infernal_combo_8
+  - first:
+      213: -1377257215875031556
+    second: molten king-infernal_combo_9
+  - first:
+      213: 8271399440238404293
+    second: molten king-infernal_combo_10
+  - first:
+      213: 2790878182607754196
+    second: molten king-infernal_combo_11
+  - first:
+      213: 3550003079301187462
+    second: molten king-infernal_combo_12
+  - first:
+      213: 2451576874868850606
+    second: molten king-infernal_combo_13
+  - first:
+      213: 6869928391729776736
+    second: molten king-infernal_combo_14
+  - first:
+      213: 2037255397847261860
+    second: molten king-infernal_combo_15
+  - first:
+      213: -4852195975206886017
+    second: molten king-infernal_combo_16
+  - first:
+      213: 8605780446546064460
+    second: molten king-infernal_combo_17
+  - first:
+      213: -4066144221011202574
+    second: molten king-infernal_combo_18
+  - first:
+      213: -7794421421809942890
+    second: molten king-infernal_combo_19
+  - first:
+      213: -6621144601457304154
+    second: molten king-infernal_combo_20
+  - first:
+      213: -145374131427191282
+    second: molten king-infernal_combo_21
+  - first:
+      213: 1696200019532009493
+    second: molten king-infernal_combo_22
+  - first:
+      213: 929971803340052504
+    second: molten king-infernal_combo_23
+  - first:
+      213: -2665854214939052778
+    second: molten king-infernal_combo_24
+  - first:
+      213: 6860074438552305046
+    second: molten king-infernal_combo_25
+  - first:
+      213: 650310190604357652
+    second: molten king-infernal_combo_26
+  - first:
+      213: -2828813125995057077
+    second: molten king-infernal_combo_27
+  - first:
+      213: -4080480518734851560
+    second: molten king-infernal_combo_28
+  - first:
+      213: -842967686029392460
+    second: molten king-infernal_combo_29
+  - first:
+      213: -3412848700242151972
+    second: molten king-infernal_combo_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: molten king-infernal_combo_0
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1033
+        width: 99
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262ff828b72123d90800000000000000
+      internalID: -7119607739238583710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1033
+        width: 100
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8da666324598de20800000000000000
+      internalID: 3375612032327265677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_2
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1033
+        width: 102
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d85fe1c30b15130800000000000000
+      internalID: 3553815353235967353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_3
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1033
+        width: 102
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5343d77397f12b0800000000000000
+      internalID: -5611633331449612849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_4
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1033
+        width: 96
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f1ae3ff832c133a0800000000000000
+      internalID: -6687350421612224014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_5
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 777
+        width: 90
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 340a3f730b8c3c0b0800000000000000
+      internalID: -5709499243397144509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_6
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 777
+        width: 83
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7c4b43215460140800000000000000
+      internalID: 4685508406821570495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_7
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 777
+        width: 83
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117c1db8ac0d2bbc0800000000000000
+      internalID: -3768720369807931631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_8
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 777
+        width: 84
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe9546bbfd3056e0800000000000000
+      internalID: -1850911295545172232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_9
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 777
+        width: 99
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfddc63fbdff2ece0800000000000000
+      internalID: -1377257215875031556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_10
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 521
+        width: 196
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c266c697f9e9c270800000000000000
+      internalID: 8271399440238404293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_11
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 521
+        width: 156
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d319bd9be03bb620800000000000000
+      internalID: 2790878182607754196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_12
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 521
+        width: 204
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6874a4dedf4244130800000000000000
+      internalID: 3550003079301187462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_13
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 521
+        width: 213
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafbe1ebd20c50220800000000000000
+      internalID: 2451576874868850606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_15
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 517
+        width: 215
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2ee619df8c54c10800000000000000
+      internalID: 2037255397847261860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_17
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 265
+        width: 215
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44716388bfdd6770800000000000000
+      internalID: 8605780446546064460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_19
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 267
+        width: 224
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eb2537307a4d390800000000000000
+      internalID: -7794421421809942890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_21
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 265
+        width: 196
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0650c86ff68bfdf0800000000000000
+      internalID: -145374131427191282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_23
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 261
+        width: 237
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818963d8d6ce7ec00800000000000000
+      internalID: 929971803340052504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_25
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 257
+        width: 219
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69db5aa0b51e33f50800000000000000
+      internalID: 6860074438552305046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_26
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 7
+        width: 213
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4101ac04cad560900800000000000000
+      internalID: 650310190604357652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_27
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 10
+        width: 221
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b403a1913790eb8d0800000000000000
+      internalID: -2828813125995057077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_28
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 13
+        width: 214
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81258e766983f57c0800000000000000
+      internalID: -4080480518734851560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_29
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 13
+        width: 212
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5c5151b5d2d44f0800000000000000
+      internalID: -842967686029392460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-infernal_combo_30
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 13
+        width: 215
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5b9ed603023a0d0800000000000000
+      internalID: -3412848700242151972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9ff94a131fd04b54a9fce5b7ab2e1014
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      molten king-infernal_combo_0: -7119607739238583710
+      molten king-infernal_combo_1: 3375612032327265677
+      molten king-infernal_combo_10: 8271399440238404293
+      molten king-infernal_combo_11: 2790878182607754196
+      molten king-infernal_combo_12: 3550003079301187462
+      molten king-infernal_combo_13: 2451576874868850606
+      molten king-infernal_combo_14: 6869928391729776736
+      molten king-infernal_combo_15: 2037255397847261860
+      molten king-infernal_combo_16: -4852195975206886017
+      molten king-infernal_combo_17: 8605780446546064460
+      molten king-infernal_combo_18: -4066144221011202574
+      molten king-infernal_combo_19: -7794421421809942890
+      molten king-infernal_combo_2: 3553815353235967353
+      molten king-infernal_combo_20: -6621144601457304154
+      molten king-infernal_combo_21: -145374131427191282
+      molten king-infernal_combo_22: 1696200019532009493
+      molten king-infernal_combo_23: 929971803340052504
+      molten king-infernal_combo_24: -2665854214939052778
+      molten king-infernal_combo_25: 6860074438552305046
+      molten king-infernal_combo_26: 650310190604357652
+      molten king-infernal_combo_27: -2828813125995057077
+      molten king-infernal_combo_28: -4080480518734851560
+      molten king-infernal_combo_29: -842967686029392460
+      molten king-infernal_combo_3: -5611633331449612849
+      molten king-infernal_combo_30: -3412848700242151972
+      molten king-infernal_combo_4: -6687350421612224014
+      molten king-infernal_combo_5: -5709499243397144509
+      molten king-infernal_combo_6: 4685508406821570495
+      molten king-infernal_combo_7: -3768720369807931631
+      molten king-infernal_combo_8: -1850911295545172232
+      molten king-infernal_combo_9: -1377257215875031556
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

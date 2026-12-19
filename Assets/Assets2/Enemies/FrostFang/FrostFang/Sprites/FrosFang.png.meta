@@ -1,0 +1,1486 @@
+fileFormatVersion: 2
+guid: acaa2ca20dbb42d42a0f0fe5c8515a36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2944431748867773584
+    second: FrosFang_0
+  - first:
+      213: 4548859457387361973
+    second: FrosFang_1
+  - first:
+      213: -5611976124597216233
+    second: FrosFang_2
+  - first:
+      213: 8929288798424273035
+    second: FrosFang_3
+  - first:
+      213: -6455694903117064064
+    second: FrosFang_4
+  - first:
+      213: -8195292695671248617
+    second: FrosFang_5
+  - first:
+      213: -1792232114827334514
+    second: FrosFang_6
+  - first:
+      213: 3020766149867703728
+    second: FrosFang_7
+  - first:
+      213: 7282254660563177417
+    second: FrosFang_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrosFang_idle
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 856
+        width: 114
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07baa57bce64327d0800000000000000
+      internalID: -2944431748867773584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_shockwave2
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 659
+        width: 85
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6ffba539bc02f30800000000000000
+      internalID: 4548859457387361973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_shockwave3
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 659
+        width: 115
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cd86db2714e12b0800000000000000
+      internalID: -5611976124597216233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_shockwave4
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 659
+        width: 117
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088586970b3c866a0800000000000000
+      internalID: -6455694903117064064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_idle1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 856
+        width: 111
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026e42b150b940d4b9630411efe60cf1
+      internalID: 417976524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_idle2
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 856
+        width: 116
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b4785047cbaea4b8653cb69dbf69c7
+      internalID: -628267975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_idle3
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 856
+        width: 121
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4453c821cbcc2124ca3bbca9dc0b62c3
+      internalID: 774174585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 858
+        width: 110
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79151e3a612a8174da6f0620209a967b
+      internalID: 1153969318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk1
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 858
+        width: 101
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6ad687dd7cebe429d93f3db18f2dd8
+      internalID: 1928579177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 858
+        width: 108
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f287db410a54f164e8867c0d6cb899c0
+      internalID: 1337674003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk3
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 858
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e0de8ea06041845a2a89067680e73a
+      internalID: -1400446554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk4
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 858
+        width: 97
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6899968082a3e1247b4019077e3d186f
+      internalID: 1526144802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_walk5
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 858
+        width: 108
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8d5dfc1c349ce448882c4c66a49b3e1
+      internalID: 936978212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_enraged_idle
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 856
+        width: 103
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcf709594d5a5a84a8246168ac170235
+      internalID: -890418405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_enraged_idle1
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 856
+        width: 97
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8d409423e85e440863f26ae7e455dc
+      internalID: 1221417187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_enraged_idle2
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 856
+        width: 99
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d36ec1299ae143428e7db0f6e72f2b6
+      internalID: -1694958227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_enraged_idle3
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 856
+        width: 95
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42496f1b726fd004f945a32127bfd980
+      internalID: -1591682086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 657
+        width: 106
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b6d8f66292f974faf1f905abfa591f
+      internalID: 1401750686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 657
+        width: 103
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a39188d88b9124999ddd6c5eeb5573
+      internalID: -1853529777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash2
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 657
+        width: 100
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 875b592b2e010b14ebe465af25b8854a
+      internalID: -664918578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash3
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 657
+        width: 101
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950ab8ab7958a4b458177f82947f750a
+      internalID: -1714527766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 657
+        width: 95
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a73bd3b25a1af147876c47ea5e365f2
+      internalID: -1927389863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash5
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 651
+        width: 113
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8be8cce40c703a42b4adc18af511d6a
+      internalID: -380641994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_heavy_smash6
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 658
+        width: 102
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8831d8eb5d72c7b4a830f230b493075f
+      internalID: -297987780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_shockwave
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 659
+        width: 100
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba3b7e932db3599478b6cb0b78285521
+      internalID: -980748607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_shockwave1
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 659
+        width: 94
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747b439b049675b4797c5247bbcd3c27
+      internalID: -404375469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 461
+        width: 101
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ced52161fe4bd649985b77cfc22e3a6
+      internalID: -432114594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 461
+        width: 90
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88bb7aa45dac1da468026d7b2f161483
+      internalID: 662456545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw2
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 461
+        width: 96
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fe72a9d8d82ed4bbf4a2bda0797d3d
+      internalID: 334706285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 461
+        width: 86
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f14649cc869a9f419db578b94204bd8
+      internalID: -1689940904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw4
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 461
+        width: 140
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b668bf383d7c0b43ba5e053a752fbfd
+      internalID: 593362800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw5
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 461
+        width: 109
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5229f24dd74dff448848800cbd22b2c3
+      internalID: 1118030159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_throw6
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 461
+        width: 93
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d763bc2932d8642bb3fd56c5f54922
+      internalID: -1716308793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 449
+        width: 98
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd22f7ad7797b14da437607434370eb
+      internalID: 789556611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain1
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 449
+        width: 85
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebdaa3b4366285b4ab9ef7311385ff72
+      internalID: -1791539634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain2
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 449
+        width: 95
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e72aa2ba0104e43a22a79b9f462dd9
+      internalID: 1239132772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain3
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 449
+        width: 96
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f50df61999029e428303b878ee3bf78
+      internalID: 159798560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain4
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 449
+        width: 102
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d236af258e56534193ff3e6462d5e0a
+      internalID: 1358781614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain5
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 449
+        width: 87
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149a54287e80a904aae596e4c0904d3b
+      internalID: 1932229604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_ice_rain6
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 448
+        width: 96
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beb22dc68a7cab74ebacbea1cd3263af
+      internalID: 91420861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_hurt
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 260
+        width: 108
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78a6cb15f5d45044bad5db2b98b092bd
+      internalID: 695728154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_hurt1
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 260
+        width: 101
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6404de5aba7de534ab285ccdd9bbd7e6
+      internalID: -1852162558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_hurt2
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 260
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394448641bd1a6240bf104a96504ff84
+      internalID: 1644698992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 263
+        width: 128
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1659f7f59ac26b144b0d179d59da7875
+      internalID: 1233933525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 263
+        width: 116
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8126c82129144724da48db1a51e284d3
+      internalID: 744251990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 263
+        width: 146
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff660cfb804046438953916cd9f39e1
+      internalID: 100853904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge3
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 263
+        width: 142
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad47073a4f88cff4f995d97b00d4774d
+      internalID: -1949937667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge4
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 263
+        width: 124
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3453ca66ec0bb4c92bbb25973f6b2f
+      internalID: -1810929088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_charge5
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 263
+        width: 111
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 838bafbe039730541b06dc90389933ca
+      internalID: -956539866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 72
+        width: 126
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f26b7897f5cbef241902d878b2552989
+      internalID: -73463598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death1
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 72
+        width: 101
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279b673db9a82d542a93bdfc70ec7af5
+      internalID: -76957516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death2
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 72
+        width: 117
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feef6cc14aa3f5045959c6ff9b017b60
+      internalID: -1332460209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 72
+        width: 149
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb08d678232b9e542baf5d8b4b74ac6f
+      internalID: 7376138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death4
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 72
+        width: 136
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6613eeb6418ba04ab9c542140847d88
+      internalID: -1532203929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death5
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 72
+        width: 134
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58b6778305c2d30409f71ff59f51745a
+      internalID: 1530540048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death6
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 72
+        width: 141
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b1233664cb1b784a87cf27c093e7dab
+      internalID: -125510542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrosFang_death7
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 72
+        width: 147
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00649af318d218d4195f53cb6e17fdf9
+      internalID: -1321643510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f24dea4986e57b2479b49b2220ec0d18
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrosFang_3: 8929288798424273035
+      FrosFang_5: -8195292695671248617
+      FrosFang_6: -1792232114827334514
+      FrosFang_7: 3020766149867703728
+      FrosFang_8: 7282254660563177417
+      FrosFang_charge: 1233933525
+      FrosFang_charge1: 744251990
+      FrosFang_charge2: 100853904
+      FrosFang_charge3: -1949937667
+      FrosFang_charge4: -1810929088
+      FrosFang_charge5: -956539866
+      FrosFang_death: -73463598
+      FrosFang_death1: -76957516
+      FrosFang_death2: -1332460209
+      FrosFang_death3: 7376138
+      FrosFang_death4: -1532203929
+      FrosFang_death5: 1530540048
+      FrosFang_death6: -125510542
+      FrosFang_death7: -1321643510
+      FrosFang_enraged_idle: -890418405
+      FrosFang_enraged_idle1: 1221417187
+      FrosFang_enraged_idle2: -1694958227
+      FrosFang_enraged_idle3: -1591682086
+      FrosFang_heavy_smash: 1401750686
+      FrosFang_heavy_smash1: -1853529777
+      FrosFang_heavy_smash2: -664918578
+      FrosFang_heavy_smash3: -1714527766
+      FrosFang_heavy_smash4: -1927389863
+      FrosFang_heavy_smash5: -380641994
+      FrosFang_heavy_smash6: -297987780
+      FrosFang_hurt: 695728154
+      FrosFang_hurt1: -1852162558
+      FrosFang_hurt2: 1644698992
+      FrosFang_ice_rain: 789556611
+      FrosFang_ice_rain1: -1791539634
+      FrosFang_ice_rain2: 1239132772
+      FrosFang_ice_rain3: 159798560
+      FrosFang_ice_rain4: 1358781614
+      FrosFang_ice_rain5: 1932229604
+      FrosFang_ice_rain6: 91420861
+      FrosFang_idle: -2944431748867773584
+      FrosFang_idle1: 417976524
+      FrosFang_idle2: -628267975
+      FrosFang_idle3: 774174585
+      FrosFang_shockwave: -980748607
+      FrosFang_shockwave1: -404375469
+      FrosFang_shockwave2: 4548859457387361973
+      FrosFang_shockwave3: -5611976124597216233
+      FrosFang_shockwave4: -6455694903117064064
+      FrosFang_throw: -432114594
+      FrosFang_throw1: 662456545
+      FrosFang_throw2: 334706285
+      FrosFang_throw3: -1689940904
+      FrosFang_throw4: 593362800
+      FrosFang_throw5: 1118030159
+      FrosFang_throw6: -1716308793
+      FrosFang_walk: 1153969318
+      FrosFang_walk1: 1928579177
+      FrosFang_walk2: 1337674003
+      FrosFang_walk3: -1400446554
+      FrosFang_walk4: 1526144802
+      FrosFang_walk5: 936978212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 5df9c4b3e20d17547b3e1385f7e5ded5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8918488926071234623
+    second: Mawcap_uniform_0
+  - first:
+      213: -8688156993180176834
+    second: Mawcap_uniform_1
+  - first:
+      213: -2796859518154801776
+    second: Mawcap_uniform_2
+  - first:
+      213: -120073597677888837
+    second: Mawcap_uniform_3
+  - first:
+      213: 9184682313116556296
+    second: Mawcap_uniform_4
+  - first:
+      213: -5459420261599735405
+    second: Mawcap_uniform_5
+  - first:
+      213: 6581669812689908660
+    second: Mawcap_uniform_6
+  - first:
+      213: -8913055007882299895
+    second: Mawcap_uniform_7
+  - first:
+      213: -5709334102138295760
+    second: Mawcap_uniform_8
+  - first:
+      213: 7654413847415524978
+    second: Mawcap_uniform_9
+  - first:
+      213: -4808839807300888636
+    second: Mawcap_uniform_10
+  - first:
+      213: 795988488746354654
+    second: Mawcap_uniform_11
+  - first:
+      213: -6536903733701134491
+    second: Mawcap_uniform_12
+  - first:
+      213: -8590904717324840885
+    second: Mawcap_uniform_13
+  - first:
+      213: 6527328808692332780
+    second: Mawcap_uniform_14
+  - first:
+      213: 1473725260714361123
+    second: Mawcap_uniform_15
+  - first:
+      213: 6976746430576997725
+    second: Mawcap_uniform_16
+  - first:
+      213: 3686945626027374992
+    second: Mawcap_uniform_17
+  - first:
+      213: 8623235928512610668
+    second: Mawcap_uniform_18
+  - first:
+      213: -5188317864897498161
+    second: Mawcap_uniform_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Maw_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a129dcfee636947858171d24f8f160
+      internalID: -499402248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c733b51da1066ff45ae8d39a7b0a62da
+      internalID: -285110956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff973b7eb4baa594bb2dd6ae0624dfbe
+      internalID: 1104727087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6968b437372862f4694cc2fb07fc6904
+      internalID: 1782888993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4222c0755c23d41ba1fe4efa5ad8bf
+      internalID: -186234120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7625983625f4eb14b9bec24c584f5e29
+      internalID: -292083647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 700
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b3ef889a0cfed418bbdebc8029813c
+      internalID: -115114375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_alert_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b8cbb9798561448a4fac17cd4eff52
+      internalID: 106616095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_alert_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 560
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9038bacd958e52146b1b21c9f755c9f6
+      internalID: 1864868625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_alert_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 560
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a632ff7563907047abec894d5417d44
+      internalID: -2066804897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_alert_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 560
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5d5ba6726b86af43948195165772dc0
+      internalID: 819185887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_alert_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 560
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dca0fa197b5bea479795f4f761ff94e
+      internalID: -1237944221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1b125bdc6b5694eaccd745c6139b0f
+      internalID: -2123645122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b37b402451e968044819a0ab5596e6c5
+      internalID: 566571381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bde69377bc7ac041a1a31cb8e3a672b
+      internalID: -1989845992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967aceca782c6c04fa910ef1b4148158
+      internalID: 1347477187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0db5f0d3650ee342bc0ca5a93eddf33
+      internalID: -962687461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d8182a58ace2d4abcc4c6afbce7381
+      internalID: -990148894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_6
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a54607ae7e680541926b2b2eed87829
+      internalID: -701568794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58709c8d200e1114ca1dc15b289f0da5
+      internalID: 988418763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 420
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f0cd5cc2fdfcf446bd263621676677d
+      internalID: 1194266986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8f7fc4c3c511343980963df669638d
+      internalID: 1763703996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1686034ba0d85e4bbf42d85154f6f06
+      internalID: -383383930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0433b690d793aa346b773703a180e57b
+      internalID: 1061606190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d397b3af4f9ee4d4289cfafbe1810c1b
+      internalID: -1665923731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2d38997b6296764aa8e5e7d56b3b84a
+      internalID: -1839514597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_recovery_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 280
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 034a1397dbcbfdb4bb7089703c9b2db0
+      internalID: -1219682477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de08daf6567ea60428883900116b3245
+      internalID: 609437043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66615a65e9ddeca449dfb00ac6702266
+      internalID: -1651104222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8afb4e66189fb494284d93f244c2c309
+      internalID: -1876211059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e430f9d8c11a37e4cae9dba807f9a398
+      internalID: 1324681516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab275675fe7bb974fbbc28ce6e9e1155
+      internalID: 1874348009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_hit_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 140
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88dba1698a040a14bb4643e53b92386f
+      internalID: -1620166208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 561fe2cd758338549b375438302b30df
+      internalID: 1828207341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_1
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c7d53e7b0c2ed44b320816599c61db
+      internalID: 2051533561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_2
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9888cc14416554fa8ab68e0741b904
+      internalID: 2118936869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_3
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f8f62018456ee459ef68c6b807d4c3
+      internalID: -1720198992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d933f54c276964aa9b948ab567217f
+      internalID: 838656293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_5
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2d7fb77dae5954e9a9a5712affe548
+      internalID: 30110787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Maw_death_6
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 0
+        width: 176
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06428572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c9154028940277499636385c577b7cc
+      internalID: -981262232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f1561d3a9d430544fa907f424f72c0a5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Maw_alert_0: 106616095
+      Maw_alert_1: 1864868625
+      Maw_alert_2: -2066804897
+      Maw_alert_3: 819185887
+      Maw_alert_4: -1237944221
+      Maw_alert_5: 1872931855
+      Maw_attack_0: -2123645122
+      Maw_attack_1: 566571381
+      Maw_attack_2: -1989845992
+      Maw_attack_3: 1347477187
+      Maw_attack_4: -962687461
+      Maw_attack_5: -990148894
+      Maw_attack_6: -701568794
+      Maw_attack_7: 988418763
+      Maw_attack_8: 1194266986
+      Maw_death_0: 1828207341
+      Maw_death_1: 2051533561
+      Maw_death_2: 2118936869
+      Maw_death_3: -1720198992
+      Maw_death_4: 838656293
+      Maw_death_5: 30110787
+      Maw_death_6: -981262232
+      Maw_hit_0: 609437043
+      Maw_hit_1: -1651104222
+      Maw_hit_2: -1876211059
+      Maw_hit_3: 1324681516
+      Maw_hit_4: 1874348009
+      Maw_hit_5: -1620166208
+      Maw_idle_0: -499402248
+      Maw_idle_1: -285110956
+      Maw_idle_2: 1104727087
+      Maw_idle_3: 1782888993
+      Maw_idle_4: -186234120
+      Maw_idle_5: -292083647
+      Maw_idle_6: -115114375
+      Maw_recovery_0: 1763703996
+      Maw_recovery_1: -383383930
+      Maw_recovery_2: 1061606190
+      Maw_recovery_3: -1665923731
+      Maw_recovery_4: -1839514597
+      Maw_recovery_5: -1219682477
+      Mawcap_uniform_0: 8918488926071234623
+      Mawcap_uniform_1: -8688156993180176834
+      Mawcap_uniform_10: -4808839807300888636
+      Mawcap_uniform_11: 795988488746354654
+      Mawcap_uniform_12: -6536903733701134491
+      Mawcap_uniform_13: -8590904717324840885
+      Mawcap_uniform_14: 6527328808692332780
+      Mawcap_uniform_15: 1473725260714361123
+      Mawcap_uniform_16: 6976746430576997725
+      Mawcap_uniform_17: 3686945626027374992
+      Mawcap_uniform_18: 8623235928512610668
+      Mawcap_uniform_19: -5188317864897498161
+      Mawcap_uniform_2: -2796859518154801776
+      Mawcap_uniform_3: -120073597677888837
+      Mawcap_uniform_4: 9184682313116556296
+      Mawcap_uniform_5: -5459420261599735405
+      Mawcap_uniform_6: 6581669812689908660
+      Mawcap_uniform_7: -8913055007882299895
+      Mawcap_uniform_8: -5709334102138295760
+      Mawcap_uniform_9: 7654413847415524978
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1662 @@
+fileFormatVersion: 2
+guid: cea4fd0406b9886499bbaa721c910f0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1497937449981908070
+    second: FrostFang Effects (2)_0
+  - first:
+      213: -3624354090942243054
+    second: FrostFang Effects (2)_1
+  - first:
+      213: -6479175554939383340
+    second: FrostFang Effects (2)_2
+  - first:
+      213: -6881383439555697742
+    second: FrostFang Effects (2)_3
+  - first:
+      213: -787129213417532500
+    second: FrostFang Effects (2)_4
+  - first:
+      213: 607278855071492357
+    second: FrostFang Effects (2)_5
+  - first:
+      213: 4589655709540859902
+    second: FrostFang Effects (2)_6
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 814
+        width: 96
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9be21e53d1463be0800000000000000
+      internalID: -1497937449981908070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave6
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 814
+        width: 191
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f572d2825b3bdc0800000000000000
+      internalID: -3624354090942243054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder2
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 815
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1917239285516a0800000000000000
+      internalID: -6479175554939383340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder3
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 815
+        width: 82
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b3e60a883a6080a0800000000000000
+      internalID: -6881383439555697742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder4
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 815
+        width: 110
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca35ae9962e8315f0800000000000000
+      internalID: -787129213417532500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder5
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 815
+        width: 105
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5096424b6ec7d6800800000000000000
+      internalID: 607278855071492357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder6
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 815
+        width: 107
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effb6800d8bb1bf30800000000000000
+      internalID: 4589655709540859902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave1
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 814
+        width: 82
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5727a76bb7d5bc647bad2cc471857499
+      internalID: -263941850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 814
+        width: 103
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9524ccb6c1029ec42b363349047024bb
+      internalID: 1811569355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 814
+        width: 81
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81f47789581543143855ab436c23b3ea
+      internalID: 1628975892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave4
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 814
+        width: 80
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3215d31bffebcd4eacf0889d33fba16
+      internalID: 1576423283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shockwave5
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 814
+        width: 133
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fa13a5d1d2163748a863c97eb51926b
+      internalID: -1215368837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 815
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c73d8f5688cec9b45ba10b28d7600a98
+      internalID: -1476825424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder1
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 815
+        width: 69
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4492cc1615f13847a7ed9c714b54a1d
+      internalID: 1598710907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Boulder7
+      rect:
+        serializedVersion: 2
+        x: 1439
+        y: 815
+        width: 88
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 158cd718311777e45835e67152c2a27b
+      internalID: 1100398770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 572
+        width: 66
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f0b7b5220528c42a8e35aa0dbf7632
+      internalID: 561038669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 570
+        width: 77
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef930aa481f1e91459dccaec15e963c0
+      internalID: 2070470406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain2
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 571
+        width: 75
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46b134658579354ba68729614c7ce71
+      internalID: 1687931306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain3
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 564
+        width: 60
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9e70920a03ae44fb64cdb105781fd2
+      internalID: 40482989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain4
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 573
+        width: 83
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4a0c7d8cc7469d459d82a50117191ce
+      internalID: -664814832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain5
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 573
+        width: 71
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5926762374c67ae47a57ada20b24ac44
+      internalID: 6677397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain6
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 578
+        width: 47
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527299f7947bd7a4a913cf43d6459040
+      internalID: -1249054201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Rain7
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 574
+        width: 91
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73e9da64415617e42bfbb095c223b4e7
+      internalID: -1348888383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice7
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 569
+        width: 131
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75fdadddfcd461e4aa999a9a04f4daf2
+      internalID: 138326566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 574
+        width: 118
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a104885bfe7a03f48b64e20435bc7d4f
+      internalID: -1202109186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards1
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 574
+        width: 105
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d74e244f2caf3e48a8f5edf701c488a
+      internalID: 1097149792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards2
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 574
+        width: 108
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f00556adfabf0e489290e27f91aabe5
+      internalID: -1011832794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards3
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 574
+        width: 136
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edca8acd38a619440bf3f385ff74922b
+      internalID: -60845054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards4
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 575
+        width: 118
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab1da9637b07b44f96c73c938162285
+      internalID: -1574387317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ice_Shards5
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 574
+        width: 123
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3177dcf1f9fbcb547a0a506f8caf0be7
+      internalID: -1153217301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 386
+        width: 99
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5085dadf81c81f44990803786822df4b
+      internalID: -908589846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 386
+        width: 124
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b19162a6ad6a72240b133467ecc74aec
+      internalID: -1194145293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust2
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 386
+        width: 126
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04fc323460818c4f9b7f7ed4448e1a1
+      internalID: -73216097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust3
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 387
+        width: 149
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5419be3a40d1be848b6439573b344c65
+      internalID: -1399422442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 387
+        width: 110
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78fa8a40a2bdad94f87136c419103201
+      internalID: 1029772443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Snow_Dust5
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 386
+        width: 118
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e557a898c1acd94584f2bd50f121836
+      internalID: -1941284512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 379
+        width: 81
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddb887f2e32fe142951e8c104754e35
+      internalID: 287951232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura1
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 379
+        width: 74
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c437ea84735b5b48bce83cd844b3437
+      internalID: 872479563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura2
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 379
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2455e1f0906ab64f8983ae2557d959a
+      internalID: 1142750297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura3
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 380
+        width: 114
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94bc8a6403a5a3b4bb12e4e04b9251ba
+      internalID: 1114963078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura4
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 379
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30249b98dbb502244b12b8e006027599
+      internalID: -179852082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Frost_Aura5
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 379
+        width: 143
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59fc8492b27a55340a89480b7fda89ff
+      internalID: 343915741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice6
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 208
+        width: 89
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0349ea3df740e3343ab66468f797bafa
+      internalID: 334601247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice5
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 208
+        width: 67
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3add491771e07cf468653c4f9132ea92
+      internalID: 139587079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 208
+        width: 74
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f097d65277f13c4d97db8504d49a467
+      internalID: 1052787279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice1
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 208
+        width: 50
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e005cb8610ee044f835970a7b90a13b
+      internalID: 505766727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice2
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 208
+        width: 41
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073877b6a18ef674bbbe2bff8df2340b
+      internalID: 1425969437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice3
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 208
+        width: 59
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72ab22fd527e4af4197d676831d18947
+      internalID: 90177272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Falling_Ice4
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 208
+        width: 59
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7422df4636210ad4bb99841a83feba54
+      internalID: 1145094911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 220
+        width: 105
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d2780597356004587f2ac7f08a2cf4
+      internalID: 744603500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 220
+        width: 79
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 499f20fe4ce89854680478788ab0e239
+      internalID: -1731717722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail2
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 220
+        width: 98
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6fa2f112cc3624d953d1122ee9e898
+      internalID: -839649898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail3
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 220
+        width: 97
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda410fe46a5ac445bad98c6be162eb0
+      internalID: -1092344046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 220
+        width: 78
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea3ca000f150b5742b0f4d7c363509b9
+      internalID: -775230024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail5
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 220
+        width: 115
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e119130185846e142bc79b32d778b0d1
+      internalID: 84600345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Charge_Trail6
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 220
+        width: 144
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050c58c68503ef34cad9a6b224db9b07
+      internalID: -43574922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Hit_Effect
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 209
+        width: 91
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbc635b859b1a8745b231883e0e8a06c
+      internalID: 1868495806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Hit_Effect1
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 209
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57107abf749984040a5e2fc300f0796b
+      internalID: 1781978758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Hit_Effect2
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 209
+        width: 83
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f22394d0b1fb5e4192fb7f416229280
+      internalID: -1010554052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 47
+        width: 114
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57d9e6819d13ac74790b4f56789489a6
+      internalID: 333210260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack1
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 47
+        width: 107
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c3626109cc02cf4889ed5dc31266bc0
+      internalID: -1636035883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack2
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 47
+        width: 115
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fa57c63fe0db0c4db620d0725f79817
+      internalID: -1289046018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack3
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 47
+        width: 111
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72586e58d3464c047b3425ed883f065a
+      internalID: 1914360301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack4
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 47
+        width: 114
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 401f89a4598ded44fb86d31a9c007da7
+      internalID: -372634845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostFang _Effects_Ground_Crack5
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 47
+        width: 119
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 395b3c82d1ef47149b304eb4f1d08ec4
+      internalID: -1239245568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cd320a2eb6627ec44b22ca75f799f2e6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostFang Effects (2)_0: -1440976500
+      FrostFang Effects (2)_34FrostFang _Effects_Frost_Aura: 744603500
+      FrostFang _Effects_Charge_Trail: 744603500
+      FrostFang _Effects_Charge_Trail1: -1731717722
+      FrostFang _Effects_Charge_Trail2: -839649898
+      FrostFang _Effects_Charge_Trail3: -1092344046
+      FrostFang _Effects_Charge_Trail4: -775230024
+      FrostFang _Effects_Charge_Trail5: 84600345
+      FrostFang _Effects_Charge_Trail6: -43574922
+      FrostFang _Effects_Falling_Ice: 1052787279
+      FrostFang _Effects_Falling_Ice1: 505766727
+      FrostFang _Effects_Falling_Ice2: 1425969437
+      FrostFang _Effects_Falling_Ice3: 90177272
+      FrostFang _Effects_Falling_Ice4: 1145094911
+      FrostFang _Effects_Falling_Ice5: 139587079
+      FrostFang _Effects_Falling_Ice6: 334601247
+      FrostFang _Effects_Falling_Ice7: 138326566
+      FrostFang _Effects_Frost_Aura: 287951232
+      FrostFang _Effects_Frost_Aura1: 872479563
+      FrostFang _Effects_Frost_Aura2: 1142750297
+      FrostFang _Effects_Frost_Aura3: 1114963078
+      FrostFang _Effects_Frost_Aura4: -179852082
+      FrostFang _Effects_Frost_Aura5: 343915741
+      FrostFang _Effects_Ground_Crack: 333210260
+      FrostFang _Effects_Ground_Crack1: -1636035883
+      FrostFang _Effects_Ground_Crack2: -1289046018
+      FrostFang _Effects_Ground_Crack3: 1914360301
+      FrostFang _Effects_Ground_Crack4: -372634845
+      FrostFang _Effects_Ground_Crack5: -1239245568
+      FrostFang _Effects_Hit_Effect: 1868495806
+      FrostFang _Effects_Hit_Effect1: 1781978758
+      FrostFang _Effects_Hit_Effect2: -1010554052
+      FrostFang _Effects_Ice_Boulder: -1476825424
+      FrostFang _Effects_Ice_Boulder1: 1598710907
+      FrostFang _Effects_Ice_Boulder2: -6479175554939383340
+      FrostFang _Effects_Ice_Boulder3: -6881383439555697742
+      FrostFang _Effects_Ice_Boulder4: -787129213417532500
+      FrostFang _Effects_Ice_Boulder5: 607278855071492357
+      FrostFang _Effects_Ice_Boulder6: 4589655709540859902
+      FrostFang _Effects_Ice_Boulder7: 1100398770
+      FrostFang _Effects_Ice_Rain: 561038669
+      FrostFang _Effects_Ice_Rain1: 2070470406
+      FrostFang _Effects_Ice_Rain2: 1687931306
+      FrostFang _Effects_Ice_Rain3: 40482989
+      FrostFang _Effects_Ice_Rain4: -664814832
+      FrostFang _Effects_Ice_Rain5: 6677397
+      FrostFang _Effects_Ice_Rain6: -1249054201
+      FrostFang _Effects_Ice_Rain7: -1348888383
+      FrostFang _Effects_Ice_Shards: -1202109186
+      FrostFang _Effects_Ice_Shards1: 1097149792
+      FrostFang _Effects_Ice_Shards2: -1011832794
+      FrostFang _Effects_Ice_Shards3: -60845054
+      FrostFang _Effects_Ice_Shards4: -1574387317
+      FrostFang _Effects_Ice_Shards5: -1153217301
+      FrostFang _Effects_Ice_Shockwave: -1497937449981908070
+      FrostFang _Effects_Ice_Shockwave1: -263941850
+      FrostFang _Effects_Ice_Shockwave2: 1811569355
+      FrostFang _Effects_Ice_Shockwave3: 1628975892
+      FrostFang _Effects_Ice_Shockwave4: 1576423283
+      FrostFang _Effects_Ice_Shockwave5: -1215368837
+      FrostFang _Effects_Ice_Shockwave6: -3624354090942243054
+      FrostFang _Effects_Ice_b: 1100398770
+      FrostFang _Effects_Snow_Dust: -908589846
+      FrostFang _Effects_Snow_Dust1: -1194145293
+      FrostFang _Effects_Snow_Dust2: -73216097
+      FrostFang _Effects_Snow_Dust3: -1399422442
+      FrostFang _Effects_Snow_Dust4: 1029772443
+      FrostFang _Effects_Snow_Dust5: -1941284512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

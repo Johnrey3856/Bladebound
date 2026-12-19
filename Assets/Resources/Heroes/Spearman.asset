@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c36935a4cd5b204cab7cf6feb74efbc, type: 3}
+  m_Name: Spearman
+  m_EditorClassIdentifier: Assembly-CSharp::HeroProfile
+  heroId: Spearman
+  displayName: Spearman
+  controller: {fileID: 9100000, guid: 7da8a4eaf86aa1c4faf11ee1017e9061, type: 2}
+  startSprite: {fileID: -889739688, guid: 7f4e8815ada30a34daaece38a4497736, type: 3}
+  ownSkillSet: 1
+  skills:
+  - title: Crescent Slash
+    key: 19
+    kind: 0
+    body:
+    - {fileID: -419096966, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    - {fileID: 1115637025, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    - {fileID: 660792217, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    - {fileID: 2147266556, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    - {fileID: 1215991914, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    - {fileID: 1662271270, guid: 2b7064ca7222aa540a40b7a38a31983d, type: 3}
+    fx:
+    - {fileID: 1646179312, guid: 9e859cff20c05f346b792961802ffc7b, type: 3}
+    - {fileID: 327882030, guid: 9e859cff20c05f346b792961802ffc7b, type: 3}
+    - {fileID: -21097541, guid: 9e859cff20c05f346b792961802ffc7b, type: 3}
+    - {fileID: -543880162, guid: 9e859cff20c05f346b792961802ffc7b, type: 3}
+    cooldown: 4
+    damage: 35
+    bodyFps: 12
+    fxFps: 10
+    hitFrame: 3
+    range: 9
+    height: 2.6
+    color: {r: 0.4, g: 0.8, b: 1, a: 1}
+  - title: Spear Dash
+    key: 32
+    kind: 1
+    body:
+    - {fileID: -2011006264, guid: b2a9fe01c596900448c814898a7cfc46, type: 3}
+    - {fileID: 416552306, guid: b2a9fe01c596900448c814898a7cfc46, type: 3}
+    - {fileID: -2077246098, guid: b2a9fe01c596900448c814898a7cfc46, type: 3}
+    fx:
+    - {fileID: -1581655871, guid: d97ca00d4a8ffa94fad9b46f225d74ca, type: 3}
+    - {fileID: 1986770609, guid: d97ca00d4a8ffa94fad9b46f225d74ca, type: 3}
+    - {fileID: 1199251937, guid: d97ca00d4a8ffa94fad9b46f225d74ca, type: 3}
+    cooldown: 5
+    damage: 45
+    bodyFps: 12
+    fxFps: 16
+    hitFrame: 1
+    range: 7
+    height: 1.8
+    color: {r: 0.55, g: 0.9, b: 1, a: 1}
+  - title: Whirlwind
+    key: 20
+    kind: 2
+    body:
+    - {fileID: -365724527, guid: 455126a906784b549bb85f4198461340, type: 3}
+    - {fileID: -1158210208, guid: 455126a906784b549bb85f4198461340, type: 3}
+    - {fileID: 1160921502, guid: 455126a906784b549bb85f4198461340, type: 3}
+    - {fileID: -72308106, guid: 455126a906784b549bb85f4198461340, type: 3}
+    - {fileID: 357669148, guid: 455126a906784b549bb85f4198461340, type: 3}
+    fx:
+    - {fileID: -211243749, guid: e7bbe090643ee5f4d8a62a3a46eb2a13, type: 3}
+    - {fileID: 502367816, guid: e7bbe090643ee5f4d8a62a3a46eb2a13, type: 3}
+    cooldown: 7
+    damage: 20
+    bodyFps: 12
+    fxFps: 6
+    hitFrame: 1
+    range: 3.2
+    height: 2
+    color: {r: 0.6, g: 1, b: 0.85, a: 1}
+  - title: Spear Slam
+    key: 17
+    kind: 3
+    body:
+    - {fileID: 2132137966, guid: 9bafa79dca81513408d357e5d90cc3e3, type: 3}
+    - {fileID: 2094850363, guid: 9bafa79dca81513408d357e5d90cc3e3, type: 3}
+    - {fileID: 631599253, guid: 9bafa79dca81513408d357e5d90cc3e3, type: 3}
+    fx:
+    - {fileID: 1767066688, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: -2114174180, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: -1958608939, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: -1385564868, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: 1707840753, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: 2073319134, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    - {fileID: 568574108, guid: c8c5e79783ee4704ebabe27c2cc92a25, type: 3}
+    cooldown: 9
+    damage: 60
+    bodyFps: 12
+    fxFps: 14
+    hitFrame: 1
+    range: 3.5
+    height: 2
+    color: {r: 1, g: 0.75, b: 0.35, a: 1}
+  - title: Phantom Rush
+    key: 36
+    kind: 4
+    body:
+    - {fileID: 234711738, guid: 2ffcc9d84e8c8574cacd6c9e33ae03c1, type: 3}
+    - {fileID: -367384956, guid: 2ffcc9d84e8c8574cacd6c9e33ae03c1, type: 3}
+    - {fileID: 490126754, guid: 2ffcc9d84e8c8574cacd6c9e33ae03c1, type: 3}
+    fx:
+    - {fileID: -362871032, guid: 0eee4f89323aae54cbdf0d57b8bc84ea, type: 3}
+    - {fileID: 816973471, guid: 0eee4f89323aae54cbdf0d57b8bc84ea, type: 3}
+    - {fileID: -1567331062, guid: 0eee4f89323aae54cbdf0d57b8bc84ea, type: 3}
+    - {fileID: -1045777636, guid: 0eee4f89323aae54cbdf0d57b8bc84ea, type: 3}
+    cooldown: 8
+    damage: 50
+    bodyFps: 12
+    fxFps: 14
+    hitFrame: 0
+    range: 8
+    height: 2.2
+    color: {r: 0.75, g: 0.6, b: 1, a: 1}
+  guardRaise:
+  - {fileID: 2049794380, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: 25421416, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: -1117532567, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: 1776991613, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: 1613772077, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: 1126608923, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  - {fileID: -745684924, guid: d2719bf05d08c384f8937e3dac9e8147, type: 3}
+  guardHold:
+  - {fileID: -1525293708, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  - {fileID: 1463140614, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  - {fileID: -1845743656, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  - {fileID: -2088953845, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  - {fileID: -462652082, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  - {fileID: 1565017465, guid: 99e6b65c5293d0c4a995d972f29e2b62, type: 3}
+  guardBlock:
+  - {fileID: -2109787797, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  - {fileID: -1153400432, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  - {fileID: -156956913, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  - {fileID: -533973979, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  - {fileID: -1946982869, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  - {fileID: -1591429676, guid: deec95f84d21929469c3e5f2e75626c9, type: 3}
+  guardRecover:
+  - {fileID: 1947619305, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  - {fileID: 440467760, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  - {fileID: -370169142, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  - {fileID: 352111754, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  - {fileID: -2022222075, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  - {fileID: 740920266, guid: ff2e53e83f37b7840a687cf0960878a3, type: 3}
+  barFrame: {fileID: 21300000, guid: 5034541daace794409ff7ecbe5efe670, type: 3}
+  barFillCyan: {fileID: 21300000, guid: 0464dc1c61368724ca5e4034ecff7be9, type: 3}
+  barFillYellow: {fileID: 21300000, guid: 227dbada91800604b822632b44a82b64, type: 3}
+  barFillOrange: {fileID: 21300000, guid: 6d2920bab1a827b4e8596520d57e8931, type: 3}
+  barFillRed: {fileID: 21300000, guid: d6ef253a3c1a8464ba4d0be6e5daa025, type: 3}
+  reachMultiplier: 1.45
+  damageMultiplier: 0.9

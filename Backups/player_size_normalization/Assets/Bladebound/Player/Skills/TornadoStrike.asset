@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15b4380dd55a7e64a812bef60f69a094, type: 3}
+  m_Name: TornadoStrike
+  m_EditorClassIdentifier: Assembly-CSharp::TornadoStrikeData
+  damage: 40
+  cooldown: 3
+  invincibleWhileCasting: 1
+  windSpeed: 16
+  windDistance: 11
+  windScale: 1
+  spawnForward: 2.2
+  windFps: 14
+  windUpFrameTime: 0.07
+  slashFrameTime: 0.06
+  recoveryFrameTime: 0.07
+  dissipateFrameTime: 0.06
+  windUp:
+  - {fileID: 9028115199135160111, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -418829718308503711, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 5118356122457368446, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 2139006046647682369, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -7221541178639367831, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  slashBody:
+  - {fileID: -5996024137128244843, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 7247859949681707190, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -3060728567721862412, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  windFlight:
+  - {fileID: 785289848819442683, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -7706283939252720820, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -2636676076377592463, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 5715982550118872597, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  dissipate:
+  - {fileID: 2333699940238448185, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -8070124425764767451, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 9093049988645200465, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -4444140569474153354, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 7589892302411302677, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -7081990736902709232, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -3132816185920029686, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 3119261664380986517, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  recovery:
+  - {fileID: 2505499751270370201, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -5587997453051809270, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -3582259283262303431, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: -8877055032467521161, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}
+  - {fileID: 629902751511691428, guid: 09cabfd849edbc943acdf8501fad7dbf, type: 3}

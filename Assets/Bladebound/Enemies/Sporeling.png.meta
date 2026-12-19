@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 9940d96b33a901846846b12ce59d1afd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2765482356819215305
+    second: Mushroom Monster Sprite Sheet_0
+  - first:
+      213: 5196145420871145485
+    second: Mushroom Monster Sprite Sheet_1
+  - first:
+      213: -2551074805620060772
+    second: Mushroom Monster Sprite Sheet_2
+  - first:
+      213: 5708729948442627723
+    second: Mushroom Monster Sprite Sheet_3
+  - first:
+      213: 6529359853899807686
+    second: Mushroom Monster Sprite Sheet_4
+  - first:
+      213: 2558600343366365643
+    second: Mushroom Monster Sprite Sheet_5
+  - first:
+      213: -5485199666643058270
+    second: Mushroom Monster Sprite Sheet_6
+  - first:
+      213: 4362615387298950540
+    second: Mushroom Monster Sprite Sheet_7
+  - first:
+      213: -5861558068666409092
+    second: Mushroom Monster Sprite Sheet_8
+  - first:
+      213: 4697791892746343170
+    second: Mushroom Monster Sprite Sheet_9
+  - first:
+      213: 5275842464419774118
+    second: Mushroom Monster Sprite Sheet_10
+  - first:
+      213: -115823945825180974
+    second: Mushroom Monster Sprite Sheet_11
+  - first:
+      213: 8238479345438740477
+    second: Mushroom Monster Sprite Sheet_12
+  - first:
+      213: -7356260095543735974
+    second: Mushroom Monster Sprite Sheet_13
+  - first:
+      213: 1251575243884015115
+    second: Mushroom Monster Sprite Sheet_14
+  - first:
+      213: -427682861765986092
+    second: Mushroom Monster Sprite Sheet_15
+  - first:
+      213: -2120495528605177893
+    second: Mushroom Monster Sprite Sheet_16
+  - first:
+      213: 6767667314475551029
+    second: Mushroom Monster Sprite Sheet_17
+  - first:
+      213: 4678553577169887148
+    second: Mushroom Monster Sprite Sheet_18
+  - first:
+      213: 4810977826927676967
+    second: Mushroom Monster Sprite Sheet_19
+  - first:
+      213: 5518410901541750160
+    second: Mushroom Monster Sprite Sheet_20
+  - first:
+      213: -6337288487340322435
+    second: Mushroom Monster Sprite Sheet_21
+  - first:
+      213: 3047674967195914082
+    second: Mushroom Monster Sprite Sheet_22
+  - first:
+      213: 293893038612834163
+    second: Mushroom Monster Sprite Sheet_23
+  - first:
+      213: -6007816750986989456
+    second: Mushroom Monster Sprite Sheet_24
+  - first:
+      213: -1726356161335772309
+    second: Mushroom Monster Sprite Sheet_25
+  - first:
+      213: 4729357635199375025
+    second: Mushroom Monster Sprite Sheet_26
+  - first:
+      213: 2290355783546083096
+    second: Mushroom Monster Sprite Sheet_27
+  - first:
+      213: 3966915421459869534
+    second: Mushroom Monster Sprite Sheet_28
+  - first:
+      213: 6781585407715778828
+    second: Mushroom Monster Sprite Sheet_29
+  - first:
+      213: 7491102055172488986
+    second: Mushroom Monster Sprite Sheet_30
+  - first:
+      213: 6216435219586224997
+    second: Mushroom Monster Sprite Sheet_31
+  - first:
+      213: 9006344705933643277
+    second: Mushroom Monster Sprite Sheet_32
+  - first:
+      213: 2063012131901791789
+    second: Mushroom Monster Sprite Sheet_33
+  - first:
+      213: -8726579031476157363
+    second: Mushroom Monster Sprite Sheet_34
+  - first:
+      213: -7870680596116725599
+    second: Mushroom Monster Sprite Sheet_35
+  - first:
+      213: -2588448298034127764
+    second: Mushroom Monster Sprite Sheet_36
+  - first:
+      213: -8452449925528889530
+    second: Mushroom Monster Sprite Sheet_37
+  - first:
+      213: -5265695604143481542
+    second: Mushroom Monster Sprite Sheet_38
+  - first:
+      213: -6438316022287303063
+    second: Mushroom Monster Sprite Sheet_39
+  - first:
+      213: 8535460452449087313
+    second: Mushroom Monster Sprite Sheet_40
+  - first:
+      213: 8681569726702256823
+    second: Mushroom Monster Sprite Sheet_41
+  - first:
+      213: -393425931726642342
+    second: Mushroom Monster Sprite Sheet_42
+  - first:
+      213: -5619201930688770090
+    second: Mushroom Monster Sprite Sheet_43
+  - first:
+      213: 6683393619915026414
+    second: Mushroom Monster Sprite Sheet_44
+  - first:
+      213: 6214453363303721143
+    second: Mushroom Monster Sprite Sheet_45
+  - first:
+      213: 2499575986568707039
+    second: Mushroom Monster Sprite Sheet_46
+  - first:
+      213: 3747233347468152451
+    second: Mushroom Monster Sprite Sheet_47
+  - first:
+      213: -6187973821746213317
+    second: Mushroom Monster Sprite Sheet_48
+  - first:
+      213: -4251121931092631904
+    second: Mushroom Monster Sprite Sheet_49
+  - first:
+      213: -2737888569540439268
+    second: Mushroom Monster Sprite Sheet_50
+  - first:
+      213: -6939213032403421243
+    second: Mushroom Monster Sprite Sheet_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 819
+        width: 907
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c3e29d2780f99d0800000000000000
+      internalID: -2765482356819215305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 973
+        width: 80
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d081c4cdaba6c1840800000000000000
+      internalID: 5196145420871145485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 981
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d419ffaf2c89cd0800000000000000
+      internalID: -2551074805620060772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 603
+        width: 517
+        height: 405
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e8e8754ab793f40800000000000000
+      internalID: 5708729948442627723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 973
+        width: 116
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbf46e6132fc9a50800000000000000
+      internalID: 6529359853899807686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 743
+        width: 139
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc17b8cc479f18320800000000000000
+      internalID: 2558600343366365643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 990
+        width: 56
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a146ab07f7a0e3b0800000000000000
+      internalID: -5485199666643058270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 863
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d6b93a49f1b8c30800000000000000
+      internalID: 4362615387298950540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 399
+        width: 1175
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f50de0eff87aea0800000000000000
+      internalID: -5861558068666409092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 820
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2031bd326d8e13140800000000000000
+      internalID: 4697791892746343170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 750
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae79aec4ce873940800000000000000
+      internalID: 5275842464419774118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 721
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d22b942cb2846ef0800000000000000
+      internalID: -115823945825180974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 729
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffc44ab055f45270800000000000000
+      internalID: 8238479345438740477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 118
+        width: 391
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a590cb11b6059e990800000000000000
+      internalID: -7356260095543735974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 271
+        width: 129
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e216d9d0d7e5110800000000000000
+      internalID: 1251575243884015115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 403
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d87ae304b0901af0800000000000000
+      internalID: -427682861765986092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 268
+        width: 416
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd72fa53d8c7292e0800000000000000
+      internalID: -2120495528605177893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 407
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539465dd0959bed50800000000000000
+      internalID: 6767667314475551029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 205
+        width: 323
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf18ddb0bf8de040800000000000000
+      internalID: 4678553577169887148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 395
+        width: 331
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e0e4c08d604c240800000000000000
+      internalID: 4810977826927676967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 437
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0950a072a75559c40800000000000000
+      internalID: 5518410901541750160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 401
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7158e872bd6d08a0800000000000000
+      internalID: -6337288487340322435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 269
+        width: 285
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f00924c348b4a20800000000000000
+      internalID: 3047674967195914082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 367
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3776a78592e141400800000000000000
+      internalID: 293893038612834163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 265
+        width: 197
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07077c9ee72ff9ca0800000000000000
+      internalID: -6007816750986989456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 93
+        width: 189
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b36c7c730ca08e0800000000000000
+      internalID: -1726356161335772309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 179
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b617d546bd02a140800000000000000
+      internalID: 4729357635199375025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 87
+        width: 263
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8179687437af8cf10800000000000000
+      internalID: 2290355783546083096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 209
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f6226ee805d0730800000000000000
+      internalID: 3966915421459869534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 201
+        width: 209
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c012fd87ff70d1e50800000000000000
+      internalID: 6781585407715778828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 199
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f31ce21adb5f760800000000000000
+      internalID: 7491102055172488986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 200
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5631aa865e6354650800000000000000
+      internalID: 6216435219586224997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 15
+        width: 218
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e05e9dac6fcfc70800000000000000
+      internalID: 9006344705933643277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 37
+        width: 250
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ed3598a9a41ac10800000000000000
+      internalID: 2063012131901791789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 209
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44cd743b96f4e680800000000000000
+      internalID: -8726579031476157363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 23
+        width: 167
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a027efc2b9b5c290800000000000000
+      internalID: -7870680596116725599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 107
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c1634bcfbf31cd0800000000000000
+      internalID: -2588448298034127764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 103
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647d213639dd2ba80800000000000000
+      internalID: -8452449925528889530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 107
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d11b33fbd7ce6b0800000000000000
+      internalID: -5265695604143481542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 97
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96efbdb70b186a6a0800000000000000
+      internalID: -6438316022287303063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 109
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f6f960f0c047670800000000000000
+      internalID: 8535460452449087313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 85
+        width: 269
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b28fd46ba12b7870800000000000000
+      internalID: 8681569726702256823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 13
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53a10613354a8af0800000000000000
+      internalID: -393425931726642342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 0
+        width: 277
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df4b18ad959402b0800000000000000
+      internalID: -5619201930688770090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 99
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefa521561f20cc50800000000000000
+      internalID: 6683393619915026414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_45
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 13
+        width: 86
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b823f8886c2e3650800000000000000
+      internalID: 6214453363303721143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_46
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 69
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb3680dd1740b220800000000000000
+      internalID: 2499575986568707039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_47
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 43
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e465630e8d00430800000000000000
+      internalID: 3747233347468152451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_48
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 55
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e866b2896ef1aa0800000000000000
+      internalID: -6187973821746213317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_49
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 31
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aed958802bf005c0800000000000000
+      internalID: -4251121931092631904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_50
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 29
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1390f91ad0110ad0800000000000000
+      internalID: -2737888569540439268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mushroom Monster Sprite Sheet_51
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 29
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c735d63386f2bf90800000000000000
+      internalID: -6939213032403421243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mushroom Monster Sprite Sheet_0: -2765482356819215305
+      Mushroom Monster Sprite Sheet_1: 5196145420871145485
+      Mushroom Monster Sprite Sheet_10: 5275842464419774118
+      Mushroom Monster Sprite Sheet_11: -115823945825180974
+      Mushroom Monster Sprite Sheet_12: 8238479345438740477
+      Mushroom Monster Sprite Sheet_13: -7356260095543735974
+      Mushroom Monster Sprite Sheet_14: 1251575243884015115
+      Mushroom Monster Sprite Sheet_15: -427682861765986092
+      Mushroom Monster Sprite Sheet_16: -2120495528605177893
+      Mushroom Monster Sprite Sheet_17: 6767667314475551029
+      Mushroom Monster Sprite Sheet_18: 4678553577169887148
+      Mushroom Monster Sprite Sheet_19: 4810977826927676967
+      Mushroom Monster Sprite Sheet_2: -2551074805620060772
+      Mushroom Monster Sprite Sheet_20: 5518410901541750160
+      Mushroom Monster Sprite Sheet_21: -6337288487340322435
+      Mushroom Monster Sprite Sheet_22: 3047674967195914082
+      Mushroom Monster Sprite Sheet_23: 293893038612834163
+      Mushroom Monster Sprite Sheet_24: -6007816750986989456
+      Mushroom Monster Sprite Sheet_25: -1726356161335772309
+      Mushroom Monster Sprite Sheet_26: 4729357635199375025
+      Mushroom Monster Sprite Sheet_27: 2290355783546083096
+      Mushroom Monster Sprite Sheet_28: 3966915421459869534
+      Mushroom Monster Sprite Sheet_29: 6781585407715778828
+      Mushroom Monster Sprite Sheet_3: 5708729948442627723
+      Mushroom Monster Sprite Sheet_30: 7491102055172488986
+      Mushroom Monster Sprite Sheet_31: 6216435219586224997
+      Mushroom Monster Sprite Sheet_32: 9006344705933643277
+      Mushroom Monster Sprite Sheet_33: 2063012131901791789
+      Mushroom Monster Sprite Sheet_34: -8726579031476157363
+      Mushroom Monster Sprite Sheet_35: -7870680596116725599
+      Mushroom Monster Sprite Sheet_36: -2588448298034127764
+      Mushroom Monster Sprite Sheet_37: -8452449925528889530
+      Mushroom Monster Sprite Sheet_38: -5265695604143481542
+      Mushroom Monster Sprite Sheet_39: -6438316022287303063
+      Mushroom Monster Sprite Sheet_4: 6529359853899807686
+      Mushroom Monster Sprite Sheet_40: 8535460452449087313
+      Mushroom Monster Sprite Sheet_41: 8681569726702256823
+      Mushroom Monster Sprite Sheet_42: -393425931726642342
+      Mushroom Monster Sprite Sheet_43: -5619201930688770090
+      Mushroom Monster Sprite Sheet_44: 6683393619915026414
+      Mushroom Monster Sprite Sheet_45: 6214453363303721143
+      Mushroom Monster Sprite Sheet_46: 2499575986568707039
+      Mushroom Monster Sprite Sheet_47: 3747233347468152451
+      Mushroom Monster Sprite Sheet_48: -6187973821746213317
+      Mushroom Monster Sprite Sheet_49: -4251121931092631904
+      Mushroom Monster Sprite Sheet_5: 2558600343366365643
+      Mushroom Monster Sprite Sheet_50: -2737888569540439268
+      Mushroom Monster Sprite Sheet_51: -6939213032403421243
+      Mushroom Monster Sprite Sheet_6: -5485199666643058270
+      Mushroom Monster Sprite Sheet_7: 4362615387298950540
+      Mushroom Monster Sprite Sheet_8: -5861558068666409092
+      Mushroom Monster Sprite Sheet_9: 4697791892746343170
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1358 @@
+fileFormatVersion: 2
+guid: 1cc5bc3f8606ea24e8287c2947f47874
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5284173387282613172
+    second: CyberNinja_uniform_0
+  - first:
+      213: -6197568917798979522
+    second: CyberNinja_uniform_1
+  - first:
+      213: -3243375872915694701
+    second: CyberNinja_uniform_2
+  - first:
+      213: 6982467087589353162
+    second: CyberNinja_uniform_3
+  - first:
+      213: 5513143146667854995
+    second: CyberNinja_uniform_4
+  - first:
+      213: 1806342896979556804
+    second: CyberNinja_uniform_5
+  - first:
+      213: -7076712873383467786
+    second: CyberNinja_uniform_6
+  - first:
+      213: -7695924392140839153
+    second: CyberNinja_uniform_7
+  - first:
+      213: -1949270590480550982
+    second: CyberNinja_uniform_8
+  - first:
+      213: -8810170698378637959
+    second: CyberNinja_uniform_9
+  - first:
+      213: 6902083790850004319
+    second: CyberNinja_uniform_10
+  - first:
+      213: -7359241475855276535
+    second: CyberNinja_uniform_11
+  - first:
+      213: -5450383807193445297
+    second: CyberNinja_uniform_12
+  - first:
+      213: -2998524308224179329
+    second: CyberNinja_uniform_13
+  - first:
+      213: 4680955381014840016
+    second: CyberNinja_uniform_14
+  - first:
+      213: 4856210401143731965
+    second: CyberNinja_uniform_15
+  - first:
+      213: 767927653872351521
+    second: CyberNinja_uniform_16
+  - first:
+      213: -8182466468059881312
+    second: CyberNinja_uniform_17
+  - first:
+      213: -5633649279449326547
+    second: CyberNinja_uniform_18
+  - first:
+      213: 3910935398245181893
+    second: CyberNinja_uniform_19
+  - first:
+      213: 3273903327301873966
+    second: CyberNinja_uniform_20
+  - first:
+      213: 4943258508823803045
+    second: CyberNinja_uniform_21
+  - first:
+      213: -6570613405716532128
+    second: CyberNinja_uniform_22
+  - first:
+      213: -3799784539048432433
+    second: CyberNinja_uniform_23
+  - first:
+      213: 1091615432026750537
+    second: CyberNinja_uniform_24
+  - first:
+      213: -4719826179743289276
+    second: CyberNinja_uniform_25
+  - first:
+      213: -8839599041007045901
+    second: CyberNinja_uniform_26
+  - first:
+      213: -596271174590280676
+    second: CyberNinja_uniform_27
+  - first:
+      213: 2848491114968555214
+    second: CyberNinja_uniform_28
+  - first:
+      213: -4673210820121449420
+    second: CyberNinja_uniform_29
+  - first:
+      213: 5116656319927731201
+    second: CyberNinja_uniform_30
+  - first:
+      213: 5050498476788362458
+    second: CyberNinja_uniform_31
+  - first:
+      213: 1126970350846217621
+    second: CyberNinja_uniform_32
+  - first:
+      213: 557704796960632966
+    second: CyberNinja_uniform_33
+  - first:
+      213: -5368964251430816981
+    second: CyberNinja_uniform_34
+  - first:
+      213: 6458013956928685066
+    second: CyberNinja_uniform_35
+  - first:
+      213: -6768348106479514669
+    second: CyberNinja_uniform_36
+  - first:
+      213: -4562335432051323633
+    second: CyberNinja_uniform_37
+  - first:
+      213: 2229430529368942454
+    second: CyberNinja_uniform_38
+  - first:
+      213: -5754097276381012909
+    second: CyberNinja_uniform_39
+  - first:
+      213: 220748458694775136
+    second: CyberNinja_uniform_40
+  - first:
+      213: -4938454072458420839
+    second: CyberNinja_uniform_41
+  - first:
+      213: 9197265928803790643
+    second: CyberNinja_uniform_42
+  - first:
+      213: -5651123535660735862
+    second: CyberNinja_uniform_43
+  - first:
+      213: 7033348921404653341
+    second: CyberNinja_uniform_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Nin_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7123702987865db499343eb24eab2dbb
+      internalID: -931131218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d403135db5c583a4c994421a95db7bc8
+      internalID: 1275524155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a4519cad8ccbf1478c118d11dbe1deb
+      internalID: -2025997498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b916f58ffc88d234a84bac35646ec148
+      internalID: -922797881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db672ba346152f5418a4284e29dadb80
+      internalID: -1242833630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a10dc6428c5b1e4e8f4e02845e30756
+      internalID: 808322969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_6
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34245e44765724443aeed935de011f8b
+      internalID: 1199655854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 023d1ccf0f09d9a4ba2f383249071590
+      internalID: 627191857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_idle_8
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 834
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fc167524545534198e3df1890a1090
+      internalID: 1043847018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a987c1de19fae9d4ab487a8a8b0ab1f8
+      internalID: -362836618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c1eade0ddbbca43a03c29c17de9b26
+      internalID: 1317161976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1246aa2a9be56e14cb0e5a4ba706c67a
+      internalID: -1177339917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e45a9420050892e48b0f1f3b82e1fa9b
+      internalID: -526242459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9049bc01048efd944b39c56ac1f4ccc3
+      internalID: -694719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f0dffbb0bcf1fb449ac48940e2254cd
+      internalID: -1926391059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_6
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9989701e941a9114c89ad1eac0b4108e
+      internalID: 1465288241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_run_7
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 695
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac35c898559d039498b633923b83958f
+      internalID: -902464667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43b545a4a27e9b44a4a01916bd22e57
+      internalID: -323336945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c11c5d6adad60bf4fbd03cceb441d409
+      internalID: -78983813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e27f590467257714daf52ce7e690de8e
+      internalID: -1632634130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1bad5055a7fb8b46a91e38d00628c6a
+      internalID: -725284894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b29f443febd7ecf4aa35351de37cedb1
+      internalID: 300373960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fba0981ccd2f8940a63d765b0b6924b
+      internalID: -2025063120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_slash_6
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 556
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c57a077cb497a344c9970828d752e4a7
+      internalID: 919594701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f195de8a1023c4eb269c845f67cd0d
+      internalID: -893146463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b5646afec09fc468ff1cb9e4c3019d
+      internalID: -634838929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70cfd6d2e031faf46b6bcf6da42d1e23
+      internalID: -773691252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df0e27b08345fbf4bb89c6de39d30b5f
+      internalID: -223831219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 921667d9f1bd5964586bdda93d6ba398
+      internalID: -128649079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b7f2ab7ad3ca045a79b659e7971786
+      internalID: -1981926758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_double_6
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 417
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a82ca8a6c268cc14d9a0d54bbb7a5cd2
+      internalID: -2019483723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75220fb07ba48e84eabe45f0eb2f0c00
+      internalID: 744768655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24b459fa46c39414dbadaf8a7262f88c
+      internalID: -1244000007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4242ade9e05e7fb45abef6681201d0b1
+      internalID: -592002729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a9621a65b67e2498f72297e9e4a107
+      internalID: 375902700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_4
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852db833c442f0f4ebe1fac825002cb2
+      internalID: 1154346165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_dash_5
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 278
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c650d383ba2c85e4b93f5eef2dc2cd7e
+      internalID: -1049888904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 139
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6146462042c53974a97a5e1d30528406
+      internalID: -1473038140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_hit_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 139
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67fa4e8e61195e547b44b171f8bab368
+      internalID: 596007785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_hit_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 139
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69538628edb6a6a4d9dad9a6f9edad43
+      internalID: -536707475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_hit_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 139
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fafd7658311e0ec419b96cbb395e62f8
+      internalID: 1263795835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b7f574866675e48a23a278e49946b9
+      internalID: 412640821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_death_1
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 0
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47320390f3640346825f6a9ebdb7c92
+      internalID: -1915416851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_death_2
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e405c79fa5bb05e43a06bdd86ef52aaa
+      internalID: -1859428928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Nin_death_3
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 0
+        width: 172
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1294964}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932a4b74c25528041afc5cf3663e7198
+      internalID: -964616583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3350382b68c1cbe48b8b730930292e51
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CyberNinja_uniform_0: -5284173387282613172
+      CyberNinja_uniform_1: -6197568917798979522
+      CyberNinja_uniform_10: 6902083790850004319
+      CyberNinja_uniform_11: -7359241475855276535
+      CyberNinja_uniform_12: -5450383807193445297
+      CyberNinja_uniform_13: -2998524308224179329
+      CyberNinja_uniform_14: 4680955381014840016
+      CyberNinja_uniform_15: 4856210401143731965
+      CyberNinja_uniform_16: 767927653872351521
+      CyberNinja_uniform_17: -8182466468059881312
+      CyberNinja_uniform_18: -5633649279449326547
+      CyberNinja_uniform_19: 3910935398245181893
+      CyberNinja_uniform_2: -3243375872915694701
+      CyberNinja_uniform_20: 3273903327301873966
+      CyberNinja_uniform_21: 4943258508823803045
+      CyberNinja_uniform_22: -6570613405716532128
+      CyberNinja_uniform_23: -3799784539048432433
+      CyberNinja_uniform_24: 1091615432026750537
+      CyberNinja_uniform_25: -4719826179743289276
+      CyberNinja_uniform_26: -8839599041007045901
+      CyberNinja_uniform_27: -596271174590280676
+      CyberNinja_uniform_28: 2848491114968555214
+      CyberNinja_uniform_29: -4673210820121449420
+      CyberNinja_uniform_3: 6982467087589353162
+      CyberNinja_uniform_30: 5116656319927731201
+      CyberNinja_uniform_31: 5050498476788362458
+      CyberNinja_uniform_32: 1126970350846217621
+      CyberNinja_uniform_33: 557704796960632966
+      CyberNinja_uniform_34: -5368964251430816981
+      CyberNinja_uniform_35: 6458013956928685066
+      CyberNinja_uniform_36: -6768348106479514669
+      CyberNinja_uniform_37: -4562335432051323633
+      CyberNinja_uniform_38: 2229430529368942454
+      CyberNinja_uniform_39: -5754097276381012909
+      CyberNinja_uniform_4: 5513143146667854995
+      CyberNinja_uniform_40: 220748458694775136
+      CyberNinja_uniform_41: -4938454072458420839
+      CyberNinja_uniform_42: 9197265928803790643
+      CyberNinja_uniform_43: -5651123535660735862
+      CyberNinja_uniform_44: 7033348921404653341
+      CyberNinja_uniform_5: 1806342896979556804
+      CyberNinja_uniform_6: -7076712873383467786
+      CyberNinja_uniform_7: -7695924392140839153
+      CyberNinja_uniform_8: -1949270590480550982
+      CyberNinja_uniform_9: -8810170698378637959
+      Nin_dash_0: 744768655
+      Nin_dash_1: -1244000007
+      Nin_dash_2: -592002729
+      Nin_dash_3: 375902700
+      Nin_dash_4: 1154346165
+      Nin_dash_5: -1049888904
+      Nin_death_0: 412640821
+      Nin_death_1: -1915416851
+      Nin_death_2: -1859428928
+      Nin_death_3: -964616583
+      Nin_double_0: -893146463
+      Nin_double_1: -634838929
+      Nin_double_2: -773691252
+      Nin_double_3: -223831219
+      Nin_double_4: -128649079
+      Nin_double_5: -1981926758
+      Nin_double_6: -2019483723
+      Nin_hit_0: -1473038140
+      Nin_hit_1: 596007785
+      Nin_hit_2: -536707475
+      Nin_hit_3: 1263795835
+      Nin_idle_0: -931131218
+      Nin_idle_1: 1275524155
+      Nin_idle_2: -2025997498
+      Nin_idle_3: -922797881
+      Nin_idle_4: -1242833630
+      Nin_idle_5: 808322969
+      Nin_idle_6: 1199655854
+      Nin_idle_7: 627191857
+      Nin_idle_8: 1043847018
+      Nin_run_0: -362836618
+      Nin_run_1: 1317161976
+      Nin_run_2: -1177339917
+      Nin_run_3: -526242459
+      Nin_run_4: -694719
+      Nin_run_5: -1926391059
+      Nin_run_6: 1465288241
+      Nin_run_7: -902464667
+      Nin_slash_0: -323336945
+      Nin_slash_1: -78983813
+      Nin_slash_2: -1632634130
+      Nin_slash_3: -725284894
+      Nin_slash_4: 300373960
+      Nin_slash_5: -2025063120
+      Nin_slash_6: 919594701
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

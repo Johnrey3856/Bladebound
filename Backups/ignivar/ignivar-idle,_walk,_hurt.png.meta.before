@@ -1,0 +1,831 @@
+fileFormatVersion: 2
+guid: c72f2460b40a68f49ae417923f98f000
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -182861649644347787
+    second: ignivar-idle,_walk,_hurt_0
+  - first:
+      213: -2075930186561431355
+    second: ignivar-idle,_walk,_hurt_1
+  - first:
+      213: 6881287975875929780
+    second: ignivar-idle,_walk,_hurt_2
+  - first:
+      213: 5763221772422449709
+    second: ignivar-idle,_walk,_hurt_3
+  - first:
+      213: 2998679968692346461
+    second: ignivar-idle,_walk,_hurt_4
+  - first:
+      213: 3353372420432541946
+    second: ignivar-idle,_walk,_hurt_5
+  - first:
+      213: 4617751675305031994
+    second: ignivar-idle,_walk,_hurt_6
+  - first:
+      213: -1541411921826452669
+    second: ignivar-idle,_walk,_hurt_7
+  - first:
+      213: 7009567619369591083
+    second: ignivar-idle,_walk,_hurt_8
+  - first:
+      213: -8892186258447903787
+    second: ignivar-idle,_walk,_hurt_9
+  - first:
+      213: -4212009575115397635
+    second: ignivar-idle,_walk,_hurt_10
+  - first:
+      213: 5969499862025087616
+    second: ignivar-idle,_walk,_hurt_11
+  - first:
+      213: -1376079438392561279
+    second: ignivar-idle,_walk,_hurt_12
+  - first:
+      213: -2142278160371639911
+    second: ignivar-idle,_walk,_hurt_13
+  - first:
+      213: -1779088820918326902
+    second: ignivar-idle,_walk,_hurt_14
+  - first:
+      213: 2460285853303882699
+    second: ignivar-idle,_walk,_hurt_15
+  - first:
+      213: 1367885926619762821
+    second: ignivar-idle,_walk,_hurt_16
+  - first:
+      213: -8249250607476745554
+    second: ignivar-idle,_walk,_hurt_17
+  - first:
+      213: -3469900861699886236
+    second: ignivar-idle,_walk,_hurt_18
+  - first:
+      213: 7002775932979971839
+    second: ignivar-idle,_walk,_hurt_19
+  - first:
+      213: -7380254458019826668
+    second: ignivar-idle,_walk,_hurt_20
+  - first:
+      213: 4768943847540588299
+    second: ignivar-idle,_walk,_hurt_21
+  - first:
+      213: 1238197916987223324
+    second: ignivar-idle,_walk,_hurt_22
+  - first:
+      213: -2184167579875647479
+    second: ignivar-idle,_walk,_hurt_23
+  - first:
+      213: -4003773708414371766
+    second: ignivar-idle,_walk,_hurt_24
+  - first:
+      213: -4203551728370142013
+    second: ignivar-idle,_walk,_hurt_25
+  - first:
+      213: -5139988392833596341
+    second: ignivar-idle,_walk,_hurt_26
+  - first:
+      213: 7854660833070582036
+    second: ignivar-idle,_walk,_hurt_27
+  - first:
+      213: -723600155005298587
+    second: ignivar-idle,_walk,_hurt_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 1029
+        width: 175
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e18e96c48567df0800000000000000
+      internalID: -182861649644347787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1029
+        width: 174
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8de7b7e70d033e0800000000000000
+      internalID: -2075930186561431355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1029
+        width: 172
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6604794fe3f7f50800000000000000
+      internalID: 6881287975875929780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1031
+        width: 171
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a890bcaa31bff40800000000000000
+      internalID: 5763221772422449709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_4
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 1029
+        width: 170
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e9cf83b837d9920800000000000000
+      internalID: 2998679968692346461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_5
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 773
+        width: 170
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8397f0372998e20800000000000000
+      internalID: 3353372420432541946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_6
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 773
+        width: 173
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39758bceac851040800000000000000
+      internalID: 4617751675305031994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 773
+        width: 176
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b6bfa160ecb9ae0800000000000000
+      internalID: -1541411921826452669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_8
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 773
+        width: 179
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21ea9d8c9cf64160800000000000000
+      internalID: 7009567619369591083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_9
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 773
+        width: 179
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d35a94f5bb989480800000000000000
+      internalID: -8892186258447903787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_10
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 517
+        width: 178
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5e3bc8b9feb85c0800000000000000
+      internalID: -4212009575115397635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwal
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 519
+        width: 172
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08aafba2f7ce7d250800000000000000
+      internalID: 5969499862025087616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 522
+        width: 152
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18174e3aa0f27ece0800000000000000
+      internalID: -1376079438392561279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk1
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 525
+        width: 141
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99998f80d591542e0800000000000000
+      internalID: -2142278160371639911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk2
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 528
+        width: 153
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a896b45b4286f47e0800000000000000
+      internalID: -1779088820918326902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk3
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 264
+        width: 167
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3c81cc2f0b42220800000000000000
+      internalID: 2460285853303882699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk4
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 255
+        width: 159
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5805d6db005bbf210800000000000000
+      internalID: 1367885926619762821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk5
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 255
+        width: 143
+        height: 241
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa5c266746c48d80800000000000000
+      internalID: -8249250607476745554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk6
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 263
+        width: 162
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4637e84fc8f68dfc0800000000000000
+      internalID: -3469900861699886236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-idle,_walk,_hurt_19
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 295
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff60de6db9bde2160800000000000000
+      internalID: 7002775932979971839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk7
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 265
+        width: 194
+        height: 238
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4143cb53ca1149990800000000000000
+      internalID: -7380254458019826668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk8
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 10
+        width: 204
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1de6abf176fe2110800000000000000
+      internalID: 1238197916987223324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk9
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 10
+        width: 226
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48b9ec660dbf68c0800000000000000
+      internalID: -4003773708414371766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk10
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 10
+        width: 214
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4b48379fbf9a5c0800000000000000
+      internalID: -4203551728370142013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk11
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 10
+        width: 223
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44c58f1ac71ba8b0800000000000000
+      internalID: -5139988392833596341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivarwalk12
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 10
+        width: 221
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4198852796c510d60800000000000000
+      internalID: 7854660833070582036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 427771d2a75e7c04aa03d75ee19d1822
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignivar-idle,_walk,_hurt_0: -182861649644347787
+      ignivar-idle,_walk,_hurt_1: -2075930186561431355
+      ignivar-idle,_walk,_hurt_10: -4212009575115397635
+      ignivar-idle,_walk,_hurt_19: 7002775932979971839
+      ignivar-idle,_walk,_hurt_2: 6881287975875929780
+      ignivar-idle,_walk,_hurt_21: 4768943847540588299
+      ignivar-idle,_walk,_hurt_23: -2184167579875647479
+      ignivar-idle,_walk,_hurt_28: -723600155005298587
+      ignivar-idle,_walk,_hurt_3: 5763221772422449709
+      ignivar-idle,_walk,_hurt_4: 2998679968692346461
+      ignivar-idle,_walk,_hurt_5: 3353372420432541946
+      ignivar-idle,_walk,_hurt_6: 4617751675305031994
+      ignivar-idle,_walk,_hurt_7: -1541411921826452669
+      ignivar-idle,_walk,_hurt_8: 7009567619369591083
+      ignivar-idle,_walk,_hurt_9: -8892186258447903787
+      ignivarwal: 5969499862025087616
+      ignivarwalk: -1376079438392561279
+      ignivarwalk1: -2142278160371639911
+      ignivarwalk10: -4203551728370142013
+      ignivarwalk11: -5139988392833596341
+      ignivarwalk12: 7854660833070582036
+      ignivarwalk2: -1779088820918326902
+      ignivarwalk3: 2460285853303882699
+      ignivarwalk4: 1367885926619762821
+      ignivarwalk5: -8249250607476745554
+      ignivarwalk6: -3469900861699886236
+      ignivarwalk7: -7380254458019826668
+      ignivarwalk8: 1238197916987223324
+      ignivarwalk9: -4003773708414371766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2301 @@
+fileFormatVersion: 2
+guid: b2b503104a3ab06408effd03e5822de1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6037916860471705667
+    second: Temple_contact_C_0
+  - first:
+      213: -7331537318022944216
+    second: Temple_contact_C_1
+  - first:
+      213: 3790510113793151786
+    second: Temple_contact_C_2
+  - first:
+      213: -371254315116900341
+    second: Temple_contact_C_3
+  - first:
+      213: 2684063958901729646
+    second: Temple_contact_C_4
+  - first:
+      213: 3241078405308794278
+    second: Temple_contact_C_5
+  - first:
+      213: -6900747371118626639
+    second: Temple_contact_C_6
+  - first:
+      213: -3098719878383188659
+    second: Temple_contact_C_7
+  - first:
+      213: 6122952764532561082
+    second: Temple_contact_C_8
+  - first:
+      213: -3151409591623306941
+    second: Temple_contact_C_9
+  - first:
+      213: -5842440471915776257
+    second: Temple_contact_C_10
+  - first:
+      213: 7850146283867158128
+    second: Temple_contact_C_11
+  - first:
+      213: -6392597914302644772
+    second: Temple_contact_C_12
+  - first:
+      213: 8120559899453111278
+    second: Temple_contact_C_13
+  - first:
+      213: -4309572059360980956
+    second: Temple_contact_C_14
+  - first:
+      213: 1191639322281274239
+    second: Temple_contact_C_15
+  - first:
+      213: 2147833398354331915
+    second: Temple_contact_C_16
+  - first:
+      213: 8947171972937939559
+    second: Temple_contact_C_17
+  - first:
+      213: 6744419585317505454
+    second: Temple_contact_C_18
+  - first:
+      213: -8157044316559610930
+    second: Temple_contact_C_19
+  - first:
+      213: -3778803669534333931
+    second: Temple_contact_C_20
+  - first:
+      213: -2291725902516374024
+    second: Temple_contact_C_21
+  - first:
+      213: -7833016949437126938
+    second: Temple_contact_C_22
+  - first:
+      213: 3325005849736919644
+    second: Temple_contact_C_23
+  - first:
+      213: 948247007396500422
+    second: Temple_contact_C_24
+  - first:
+      213: 5562243313949626078
+    second: Temple_contact_C_25
+  - first:
+      213: 9158219236566102168
+    second: Temple_contact_C_26
+  - first:
+      213: 4164301874576954067
+    second: Temple_contact_C_27
+  - first:
+      213: -9105600787248611198
+    second: Temple_contact_C_28
+  - first:
+      213: -6714090142492042839
+    second: Temple_contact_C_29
+  - first:
+      213: -493509413949951553
+    second: Temple_contact_C_30
+  - first:
+      213: -473988954379228429
+    second: Temple_contact_C_31
+  - first:
+      213: -5228168930605965410
+    second: Temple_contact_C_32
+  - first:
+      213: 3230266584057646452
+    second: Temple_contact_C_33
+  - first:
+      213: -5381520924272344370
+    second: Temple_contact_C_34
+  - first:
+      213: -8883448036388842298
+    second: Temple_contact_C_35
+  - first:
+      213: 6666554826612454435
+    second: Temple_contact_C_36
+  - first:
+      213: -8088770399477648564
+    second: Temple_contact_C_37
+  - first:
+      213: -2516973235703754232
+    second: Temple_contact_C_38
+  - first:
+      213: 6127042813550079035
+    second: Temple_contact_C_39
+  - first:
+      213: -2246074933734211192
+    second: Temple_contact_C_40
+  - first:
+      213: -5201697791408871796
+    second: Temple_contact_C_41
+  - first:
+      213: 8392484899714605992
+    second: Temple_contact_C_42
+  - first:
+      213: 3263939656135861685
+    second: Temple_contact_C_43
+  - first:
+      213: -1196446248075632028
+    second: Temple_contact_C_44
+  - first:
+      213: -357838124591982570
+    second: Temple_contact_C_45
+  - first:
+      213: 3223685396537602968
+    second: Temple_contact_C_46
+  - first:
+      213: 9156170772458988458
+    second: Temple_contact_C_47
+  - first:
+      213: 1452297947412816928
+    second: Temple_contact_C_48
+  - first:
+      213: -3771505926565073161
+    second: Temple_contact_C_49
+  - first:
+      213: -3626561749102674651
+    second: Temple_contact_C_50
+  - first:
+      213: -8314827057798342466
+    second: Temple_contact_C_51
+  - first:
+      213: 2441137405900194878
+    second: Temple_contact_C_52
+  - first:
+      213: 7074550711086201341
+    second: Temple_contact_C_53
+  - first:
+      213: -6389427459214459584
+    second: Temple_contact_C_54
+  - first:
+      213: -5790059447601434561
+    second: Temple_contact_C_55
+  - first:
+      213: -7378174270189599410
+    second: Temple_contact_C_56
+  - first:
+      213: 8400662318687643544
+    second: Temple_contact_C_57
+  - first:
+      213: -5734484570924573003
+    second: Temple_contact_C_58
+  - first:
+      213: 5021243412923871917
+    second: Temple_contact_C_59
+  - first:
+      213: -3043436888137107532
+    second: Temple_contact_C_60
+  - first:
+      213: 6170211172083089978
+    second: Temple_contact_C_61
+  - first:
+      213: 3082505003680060717
+    second: Temple_contact_C_62
+  - first:
+      213: 1271666488465792119
+    second: Temple_contact_C_63
+  - first:
+      213: 4323805887097171636
+    second: Temple_contact_C_64
+  - first:
+      213: 7383167958615973851
+    second: Temple_contact_C_65
+  - first:
+      213: -4409088060588741905
+    second: Temple_contact_C_66
+  - first:
+      213: -5634331416452735200
+    second: Temple_contact_C_67
+  - first:
+      213: -6921201617472826966
+    second: Temple_contact_C_68
+  - first:
+      213: 8617141583050304158
+    second: Temple_contact_C_69
+  - first:
+      213: 928676747483013698
+    second: Temple_contact_C_70
+  - first:
+      213: -3068356544795372962
+    second: Temple_contact_C_71
+  - first:
+      213: 5787856649030492351
+    second: Temple_contact_C_72
+  - first:
+      213: -4177375742768909908
+    second: Temple_contact_C_73
+  - first:
+      213: -6627456443265043853
+    second: Temple_contact_C_74
+  - first:
+      213: 7711768885738911641
+    second: Temple_contact_C_75
+  - first:
+      213: 6722248548159945956
+    second: Temple_contact_C_76
+  - first:
+      213: 8701240132579522351
+    second: Temple_contact_C_77
+  - first:
+      213: -4552101451403423551
+    second: Temple_contact_C_78
+  - first:
+      213: 6077472678416711616
+    second: Temple_contact_C_79
+  - first:
+      213: 6478081134427917697
+    second: Temple_contact_C_80
+  - first:
+      213: -3275193017571085729
+    second: Temple_contact_C_81
+  - first:
+      213: 6110910464251611604
+    second: Temple_contact_C_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Temple_contact_C_0
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbffd3c0b92053ca0800000000000000
+      internalID: -6037916860471705667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_1
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ae8b547a5214a90800000000000000
+      internalID: -7331537318022944216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a239a229dd89a9430800000000000000
+      internalID: 3790510113793151786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00502ada2a09daf0800000000000000
+      internalID: -371254315116900341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_4
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 348
+        width: 31
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6924c823f5bf3520800000000000000
+      internalID: 2684063958901729646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_5
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 434
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5ce9d33af9afc20800000000000000
+      internalID: 3241078405308794278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_6
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b873c3e3de9b30a0800000000000000
+      internalID: -6900747371118626639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_7
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45478630b22ff4d0800000000000000
+      internalID: -3098719878383188659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_8
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4957a391919f450800000000000000
+      internalID: 6122952764532561082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_9
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341b88d5ca1f344d0800000000000000
+      internalID: -3151409591623306941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_10
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6381a685b7beea0800000000000000
+      internalID: -5842440471915776257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_11
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 434
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07631cc047251fc60800000000000000
+      internalID: 7850146283867158128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_12
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd761ef01ee847a0800000000000000
+      internalID: -6392597914302644772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_13
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb3f28343602b070800000000000000
+      internalID: 8120559899453111278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_14
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 434
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42017db8b035134c0800000000000000
+      internalID: -4309572059360980956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_15
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 434
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b66f866ad898010800000000000000
+      internalID: 1191639322281274239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_16
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 383
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0941a99813aecd10800000000000000
+      internalID: 2147833398354331915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_17
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 380
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76afb47518dba2c70800000000000000
+      internalID: 8947171972937939559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_18
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 381
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9890f11edf89d50800000000000000
+      internalID: 6744419585317505454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_19
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 379
+        width: 51
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6856796b5cce80800000000000000
+      internalID: -8157044316559610930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_20
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 377
+        width: 16
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514a671651efe8bc0800000000000000
+      internalID: -3778803669534333931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_21
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 383
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f533f90f672230e0800000000000000
+      internalID: -2291725902516374024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_22
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 379
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6af29e5988b4390800000000000000
+      internalID: -7833016949437126938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_23
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 348
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5a3aa5243bc42e20800000000000000
+      internalID: 3325005849736919644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 348
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3123311a9d82d00800000000000000
+      internalID: 948247007396500422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_25
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 348
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede4242f2de013d40800000000000000
+      internalID: 5562243313949626078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_26
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 348
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890fba29fd7881f70800000000000000
+      internalID: 9158219236566102168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_27
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 348
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d217a3dd729ac930800000000000000
+      internalID: 4164301874576954067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_28
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 348
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2808789d35862a180800000000000000
+      internalID: -9105600787248611198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_29
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 348
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a95fc29692c2d2a0800000000000000
+      internalID: -6714090142492042839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_30
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 348
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b3308dc3b629f0800000000000000
+      internalID: -493509413949951553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 348
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa64caae8d0c69f0800000000000000
+      internalID: -473988954379228429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_32
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 348
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f5f71ce00d177b0800000000000000
+      internalID: -5228168930605965410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_33
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 348
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d0290f75634dc20800000000000000
+      internalID: 3230266584057646452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_34
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 348
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec24a6d5b3ff055b0800000000000000
+      internalID: -5381520924272344370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_35
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 348
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4d662d317a7b480800000000000000
+      internalID: -8883448036388842298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_36
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 297
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324b6eb3b4c548c50800000000000000
+      internalID: 6666554826612454435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_37
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 296
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43b0758d2aeebf80800000000000000
+      internalID: -8088770399477648564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_38
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 298
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80256b87d2ae11dd0800000000000000
+      internalID: -2516973235703754232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_39
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 302
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c2349f9f0a70550800000000000000
+      internalID: 6127042813550079035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_40
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 296
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8810ddb7fb654d0e0800000000000000
+      internalID: -2246074933734211192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_41
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 299
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86e3222b6bdfc7b0800000000000000
+      internalID: -5201697791408871796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_42
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 297
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3a15e0d88187470800000000000000
+      internalID: 8392484899714605992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_43
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 301
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5e94cf2d7db4d20800000000000000
+      internalID: 3263939656135861685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_44
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 262
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4626a96f97e556fe0800000000000000
+      internalID: -1196446248075632028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_45
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 261
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6185a902f14b80bf0800000000000000
+      internalID: -357838124591982570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_46
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 262
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893fc30d9c4dcbc20800000000000000
+      internalID: 3223685396537602968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_47
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 261
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa36b3b5ec0411f70800000000000000
+      internalID: 9156170772458988458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_48
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 261
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024e19fd949972410800000000000000
+      internalID: 1452297947412816928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_49
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 261
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7feeec2975be8abc0800000000000000
+      internalID: -3771505926565073161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_50
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 262
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d37b4bd4ddbadc0800000000000000
+      internalID: -3626561749102674651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_51
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 261
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb89f1348dccb9c80800000000000000
+      internalID: -8314827057798342466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_52
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 262
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3489967989a0e120800000000000000
+      internalID: 2441137405900194878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_53
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 261
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df9b7cf936add2260800000000000000
+      internalID: 7074550711086201341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_54
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 261
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d356714913457a0800000000000000
+      internalID: -6389427459214459584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_55
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 261
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3072550c9395afa0800000000000000
+      internalID: -5790059447601434561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_56
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 261
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e450c6ea7957b9990800000000000000
+      internalID: -7378174270189599410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_57
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 261
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897e267ced5259470800000000000000
+      internalID: 8400662318687643544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_58
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 215
+        width: 47
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be15145aa40b60b0800000000000000
+      internalID: -5734484570924573003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_59
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 208
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2f816c74a0fa540800000000000000
+      internalID: 5021243412923871917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_60
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 217
+        width: 70
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7744a664a83c5d0800000000000000
+      internalID: -3043436888137107532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_61
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 217
+        width: 43
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32c82dae5ef0a550800000000000000
+      internalID: 6170211172083089978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_62
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 208
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25d6b218f147ca20800000000000000
+      internalID: 3082505003680060717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_63
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 218
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c95c50fedd5a110800000000000000
+      internalID: 1271666488465792119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_64
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 208
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be6b2abb8e310c30800000000000000
+      internalID: 4323805887097171636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_65
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 211
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdfd9520428467660800000000000000
+      internalID: 7383167958615973851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_66
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea213de4c5cfc2c0800000000000000
+      internalID: -4409088060588741905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_67
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 175
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02fd28fbd65dec1b0800000000000000
+      internalID: -5634331416452735200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_68
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa15cab8cc3f2ff90800000000000000
+      internalID: -6921201617472826966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_69
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 175
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ae5fc3d9c369770800000000000000
+      internalID: 8617141583050304158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_70
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 175
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242e3ecd49253ec00800000000000000
+      internalID: 928676747483013698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_71
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 175
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e521a37baf10b65d0800000000000000
+      internalID: -3068356544795372962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_72
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb06858f4f8925050800000000000000
+      internalID: 5787856649030492351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_73
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1fce605eaf606c0800000000000000
+      internalID: -4177375742768909908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_74
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 175
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37230d68a7b8604a0800000000000000
+      internalID: -6627456443265043853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_75
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997b06061f4b50b60800000000000000
+      internalID: 7711768885738911641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_76
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 175
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec75f440793a4d50800000000000000
+      internalID: 6722248548159945956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_77
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 175
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2776c7acc301c870800000000000000
+      internalID: 8701240132579522351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_78
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c01f8719dfa3d0c0800000000000000
+      internalID: -4552101451403423551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_79
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf7b218335875450800000000000000
+      internalID: 6077472678416711616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_80
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 175
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d4cbb2874c6e950800000000000000
+      internalID: 6478081134427917697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_81
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 120
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f52f5d0ad4d2c82d0800000000000000
+      internalID: -3275193017571085729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_contact_C_82
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 89
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d94fe3b0b05ec450800000000000000
+      internalID: 6110910464251611604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Temple_contact_C_0: -6037916860471705667
+      Temple_contact_C_1: -7331537318022944216
+      Temple_contact_C_10: -5842440471915776257
+      Temple_contact_C_11: 7850146283867158128
+      Temple_contact_C_12: -6392597914302644772
+      Temple_contact_C_13: 8120559899453111278
+      Temple_contact_C_14: -4309572059360980956
+      Temple_contact_C_15: 1191639322281274239
+      Temple_contact_C_16: 2147833398354331915
+      Temple_contact_C_17: 8947171972937939559
+      Temple_contact_C_18: 6744419585317505454
+      Temple_contact_C_19: -8157044316559610930
+      Temple_contact_C_2: 3790510113793151786
+      Temple_contact_C_20: -3778803669534333931
+      Temple_contact_C_21: -2291725902516374024
+      Temple_contact_C_22: -7833016949437126938
+      Temple_contact_C_23: 3325005849736919644
+      Temple_contact_C_24: 948247007396500422
+      Temple_contact_C_25: 5562243313949626078
+      Temple_contact_C_26: 9158219236566102168
+      Temple_contact_C_27: 4164301874576954067
+      Temple_contact_C_28: -9105600787248611198
+      Temple_contact_C_29: -6714090142492042839
+      Temple_contact_C_3: -371254315116900341
+      Temple_contact_C_30: -493509413949951553
+      Temple_contact_C_31: -473988954379228429
+      Temple_contact_C_32: -5228168930605965410
+      Temple_contact_C_33: 3230266584057646452
+      Temple_contact_C_34: -5381520924272344370
+      Temple_contact_C_35: -8883448036388842298
+      Temple_contact_C_36: 6666554826612454435
+      Temple_contact_C_37: -8088770399477648564
+      Temple_contact_C_38: -2516973235703754232
+      Temple_contact_C_39: 6127042813550079035
+      Temple_contact_C_4: 2684063958901729646
+      Temple_contact_C_40: -2246074933734211192
+      Temple_contact_C_41: -5201697791408871796
+      Temple_contact_C_42: 8392484899714605992
+      Temple_contact_C_43: 3263939656135861685
+      Temple_contact_C_44: -1196446248075632028
+      Temple_contact_C_45: -357838124591982570
+      Temple_contact_C_46: 3223685396537602968
+      Temple_contact_C_47: 9156170772458988458
+      Temple_contact_C_48: 1452297947412816928
+      Temple_contact_C_49: -3771505926565073161
+      Temple_contact_C_5: 3241078405308794278
+      Temple_contact_C_50: -3626561749102674651
+      Temple_contact_C_51: -8314827057798342466
+      Temple_contact_C_52: 2441137405900194878
+      Temple_contact_C_53: 7074550711086201341
+      Temple_contact_C_54: -6389427459214459584
+      Temple_contact_C_55: -5790059447601434561
+      Temple_contact_C_56: -7378174270189599410
+      Temple_contact_C_57: 8400662318687643544
+      Temple_contact_C_58: -5734484570924573003
+      Temple_contact_C_59: 5021243412923871917
+      Temple_contact_C_6: -6900747371118626639
+      Temple_contact_C_60: -3043436888137107532
+      Temple_contact_C_61: 6170211172083089978
+      Temple_contact_C_62: 3082505003680060717
+      Temple_contact_C_63: 1271666488465792119
+      Temple_contact_C_64: 4323805887097171636
+      Temple_contact_C_65: 7383167958615973851
+      Temple_contact_C_66: -4409088060588741905
+      Temple_contact_C_67: -5634331416452735200
+      Temple_contact_C_68: -6921201617472826966
+      Temple_contact_C_69: 8617141583050304158
+      Temple_contact_C_7: -3098719878383188659
+      Temple_contact_C_70: 928676747483013698
+      Temple_contact_C_71: -3068356544795372962
+      Temple_contact_C_72: 5787856649030492351
+      Temple_contact_C_73: -4177375742768909908
+      Temple_contact_C_74: -6627456443265043853
+      Temple_contact_C_75: 7711768885738911641
+      Temple_contact_C_76: 6722248548159945956
+      Temple_contact_C_77: 8701240132579522351
+      Temple_contact_C_78: -4552101451403423551
+      Temple_contact_C_79: 6077472678416711616
+      Temple_contact_C_8: 6122952764532561082
+      Temple_contact_C_80: 6478081134427917697
+      Temple_contact_C_81: -3275193017571085729
+      Temple_contact_C_82: 6110910464251611604
+      Temple_contact_C_9: -3151409591623306941
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

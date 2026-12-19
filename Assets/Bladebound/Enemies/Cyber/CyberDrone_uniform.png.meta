@@ -1,0 +1,1242 @@
+fileFormatVersion: 2
+guid: f346d7dc949449c478b2ed056d972cbd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6909285983536209958
+    second: CyberDrone_uniform_0
+  - first:
+      213: 5885121484479256721
+    second: CyberDrone_uniform_1
+  - first:
+      213: 3794782456289382022
+    second: CyberDrone_uniform_2
+  - first:
+      213: 8883417522263624542
+    second: CyberDrone_uniform_3
+  - first:
+      213: -220843788328764751
+    second: CyberDrone_uniform_4
+  - first:
+      213: -3993050771778209910
+    second: CyberDrone_uniform_5
+  - first:
+      213: -5517565978411641308
+    second: CyberDrone_uniform_6
+  - first:
+      213: 8702807112440350373
+    second: CyberDrone_uniform_7
+  - first:
+      213: -5411653776146644405
+    second: CyberDrone_uniform_8
+  - first:
+      213: 8035859782285317858
+    second: CyberDrone_uniform_9
+  - first:
+      213: 649377326744644383
+    second: CyberDrone_uniform_10
+  - first:
+      213: -8364633087173588783
+    second: CyberDrone_uniform_11
+  - first:
+      213: 6576480001348027645
+    second: CyberDrone_uniform_12
+  - first:
+      213: -7901457862684733724
+    second: CyberDrone_uniform_13
+  - first:
+      213: -1367539564076728188
+    second: CyberDrone_uniform_14
+  - first:
+      213: -6529767343175733543
+    second: CyberDrone_uniform_15
+  - first:
+      213: -868703330564079769
+    second: CyberDrone_uniform_16
+  - first:
+      213: -2943965575896156890
+    second: CyberDrone_uniform_17
+  - first:
+      213: 7150621975606898406
+    second: CyberDrone_uniform_18
+  - first:
+      213: 2790408336412674499
+    second: CyberDrone_uniform_19
+  - first:
+      213: 7965136577772119611
+    second: CyberDrone_uniform_20
+  - first:
+      213: 2052740078171112113
+    second: CyberDrone_uniform_21
+  - first:
+      213: 9167729769921008348
+    second: CyberDrone_uniform_22
+  - first:
+      213: 2246231163271415980
+    second: CyberDrone_uniform_23
+  - first:
+      213: -2100437478807338491
+    second: CyberDrone_uniform_24
+  - first:
+      213: 5847293831845765649
+    second: CyberDrone_uniform_25
+  - first:
+      213: 3921919109678235903
+    second: CyberDrone_uniform_26
+  - first:
+      213: -5094288790641931482
+    second: CyberDrone_uniform_27
+  - first:
+      213: 6635468209294964760
+    second: CyberDrone_uniform_28
+  - first:
+      213: -1978819124273923538
+    second: CyberDrone_uniform_29
+  - first:
+      213: -7413147507020849879
+    second: CyberDrone_uniform_30
+  - first:
+      213: -5546566245850629498
+    second: CyberDrone_uniform_31
+  - first:
+      213: 4635710482978384705
+    second: CyberDrone_uniform_32
+  - first:
+      213: 330185460516259212
+    second: CyberDrone_uniform_33
+  - first:
+      213: -333105729653418085
+    second: CyberDrone_uniform_34
+  - first:
+      213: 4466664009807827690
+    second: CyberDrone_uniform_35
+  - first:
+      213: -6694827256234748446
+    second: CyberDrone_uniform_36
+  - first:
+      213: 4031970253159683767
+    second: CyberDrone_uniform_37
+  - first:
+      213: -8158677312606070889
+    second: CyberDrone_uniform_38
+  - first:
+      213: -2357584369216408897
+    second: CyberDrone_uniform_39
+  - first:
+      213: 6492011792909562352
+    second: CyberDrone_uniform_40
+  - first:
+      213: -7902587625118529939
+    second: CyberDrone_uniform_41
+  - first:
+      213: -5376687902729490617
+    second: CyberDrone_uniform_42
+  - first:
+      213: 8121680928298957311
+    second: CyberDrone_uniform_43
+  - first:
+      213: -2404753066623842098
+    second: CyberDrone_uniform_44
+  - first:
+      213: -6584937254987854586
+    second: CyberDrone_uniform_45
+  - first:
+      213: 3342266815725068023
+    second: CyberDrone_uniform_46
+  - first:
+      213: 8963627211436767074
+    second: CyberDrone_uniform_47
+  - first:
+      213: -8024568800675912134
+    second: CyberDrone_uniform_48
+  - first:
+      213: -6276306605139597021
+    second: CyberDrone_uniform_49
+  - first:
+      213: -6960926814576068528
+    second: CyberDrone_uniform_50
+  - first:
+      213: 6174144319350396585
+    second: CyberDrone_uniform_51
+  - first:
+      213: -7108597603896472203
+    second: CyberDrone_uniform_52
+  - first:
+      213: 7802897389858140135
+    second: CyberDrone_uniform_53
+  - first:
+      213: 7973173391426149910
+    second: CyberDrone_uniform_54
+  - first:
+      213: 3305929416427646669
+    second: CyberDrone_uniform_55
+  - first:
+      213: 154081792089895795
+    second: CyberDrone_uniform_56
+  - first:
+      213: -6688002956734704419
+    second: CyberDrone_uniform_57
+  - first:
+      213: -6428216492217555459
+    second: CyberDrone_uniform_58
+  - first:
+      213: -89449711202423101
+    second: CyberDrone_uniform_59
+  - first:
+      213: -470171474023881020
+    second: CyberDrone_uniform_60
+  - first:
+      213: 1306435247797703818
+    second: CyberDrone_uniform_61
+  - first:
+      213: -4247586837783881490
+    second: CyberDrone_uniform_62
+  - first:
+      213: 2798703853284868664
+    second: CyberDrone_uniform_63
+  - first:
+      213: -2921741484691844273
+    second: CyberDrone_uniform_64
+  - first:
+      213: -7680223914520958766
+    second: CyberDrone_uniform_65
+  - first:
+      213: -7571387227619176867
+    second: CyberDrone_uniform_66
+  - first:
+      213: 5623162869212252819
+    second: CyberDrone_uniform_67
+  - first:
+      213: -8087026136201589929
+    second: CyberDrone_uniform_68
+  - first:
+      213: -3180674550795570331
+    second: CyberDrone_uniform_69
+  - first:
+      213: -7267223977966616805
+    second: CyberDrone_uniform_70
+  - first:
+      213: 795924934495744529
+    second: CyberDrone_uniform_71
+  - first:
+      213: -8472797538270299404
+    second: CyberDrone_uniform_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Drn_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8000242cb711f438f843ad3cd9309c
+      internalID: 1742800707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_idle_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f882b2f06128e254ca34bf5d1a222612
+      internalID: -358420233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_idle_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b54fb419c87ae624ead863e04d524e6e
+      internalID: 1059919244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_idle_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fcce11728bc5d4aae20b2f77a1f1a7
+      internalID: 1355308423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_idle_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8e23ee59ccf0446bf29aba8bd6f266
+      internalID: 196027305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_idle_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 855
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc16fc1319ab09444a2a70e54b9498d7
+      internalID: -1009037183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba83decea0eada4fabbc79d939e8e2c
+      internalID: 128415992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9085827422f6f4a95289c9d6ed562c
+      internalID: 564371100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba602c276589e0045a8aa9415b5cf858
+      internalID: -109033879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f8fe2cb52238e4ab72c01545aedeff
+      internalID: 1908755547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 668293856e0b44b478c357b0123ef965
+      internalID: 621165015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04efb2129c8d4564099c16852efc0942
+      internalID: -1004940144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_move_6
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 684
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1ccb7c8050d04840b0e8001cff2f5cf
+      internalID: 352427198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e1312e257768f4b984a6a4e5ce2f27
+      internalID: -1010915429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1d1318eefa6a540b0e390cdd010a7a
+      internalID: 1776259249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 237e6625ed2f67444a88d88ba9db177d
+      internalID: 1005011968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55004b87542b0c043acd36a13ac2e1a5
+      internalID: -601584447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c114a3a3649d3d24f8f0fe791bbe65d3
+      internalID: -1124832587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_plasma_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 513
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a12351f4ab103a41bd192e69b715d30
+      internalID: 1898053843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c73a4915bc94c848810b1743170f369
+      internalID: -1784517171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce081b2da7786f74aa956a47cce920f5
+      internalID: -459719606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369f8c463fe23dd458addccc78b5d8cf
+      internalID: 583075806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eefa4e362ae55ea419cbc7124c550dd4
+      internalID: 1070799417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c509c351498924688444639ca33013
+      internalID: 1840403246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_burst_5
+      rect:
+        serializedVersion: 2
+        x: 1360
+        y: 342
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d736407d992cac4b876b24db4a1c890
+      internalID: 1890128915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 171
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bceff2c227fda544f8c2a086ead890fc
+      internalID: 1598168161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_hit_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 171
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23842661d64c039429588181bb592be5
+      internalID: 949848089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_hit_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 171
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 139f1ab6e9efd5a4a9621f374482f52a
+      internalID: 1513964473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_hit_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 171
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd14ce7222bfbb4291a7b2e12ade008
+      internalID: -800719458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_hit_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 171
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937df7eb6229f9a4fb47041d83659bdf
+      internalID: -429669452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe760e9f52f35f4cae64f5ffe239643
+      internalID: 1376531623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_death_1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd7b216ba36af14898ee0aeefaa740d
+      internalID: 897119983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_death_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3fd2f91fa70dd24587f09f351196386
+      internalID: -1731283289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_death_3
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8adb11c8192c24391a5be4228e157a
+      internalID: 1812918640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drn_death_4
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 272
+        height: 171
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12865497}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ecd2efd6eafe043add2c64be6dfba4
+      internalID: -1268252294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc76652fcef21d44092b2b3a5dbba7ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CyberDrone_uniform_0: -6909285983536209958
+      CyberDrone_uniform_1: 5885121484479256721
+      CyberDrone_uniform_10: 649377326744644383
+      CyberDrone_uniform_11: -8364633087173588783
+      CyberDrone_uniform_12: 6576480001348027645
+      CyberDrone_uniform_13: -7901457862684733724
+      CyberDrone_uniform_14: -1367539564076728188
+      CyberDrone_uniform_15: -6529767343175733543
+      CyberDrone_uniform_16: -868703330564079769
+      CyberDrone_uniform_17: -2943965575896156890
+      CyberDrone_uniform_18: 7150621975606898406
+      CyberDrone_uniform_19: 2790408336412674499
+      CyberDrone_uniform_2: 3794782456289382022
+      CyberDrone_uniform_20: 7965136577772119611
+      CyberDrone_uniform_21: 2052740078171112113
+      CyberDrone_uniform_22: 9167729769921008348
+      CyberDrone_uniform_23: 2246231163271415980
+      CyberDrone_uniform_24: -2100437478807338491
+      CyberDrone_uniform_25: 5847293831845765649
+      CyberDrone_uniform_26: 3921919109678235903
+      CyberDrone_uniform_27: -5094288790641931482
+      CyberDrone_uniform_28: 6635468209294964760
+      CyberDrone_uniform_29: -1978819124273923538
+      CyberDrone_uniform_3: 8883417522263624542
+      CyberDrone_uniform_30: -7413147507020849879
+      CyberDrone_uniform_31: -5546566245850629498
+      CyberDrone_uniform_32: 4635710482978384705
+      CyberDrone_uniform_33: 330185460516259212
+      CyberDrone_uniform_34: -333105729653418085
+      CyberDrone_uniform_35: 4466664009807827690
+      CyberDrone_uniform_36: -6694827256234748446
+      CyberDrone_uniform_37: 4031970253159683767
+      CyberDrone_uniform_38: -8158677312606070889
+      CyberDrone_uniform_39: -2357584369216408897
+      CyberDrone_uniform_4: -220843788328764751
+      CyberDrone_uniform_40: 6492011792909562352
+      CyberDrone_uniform_41: -7902587625118529939
+      CyberDrone_uniform_42: -5376687902729490617
+      CyberDrone_uniform_43: 8121680928298957311
+      CyberDrone_uniform_44: -2404753066623842098
+      CyberDrone_uniform_45: -6584937254987854586
+      CyberDrone_uniform_46: 3342266815725068023
+      CyberDrone_uniform_47: 8963627211436767074
+      CyberDrone_uniform_48: -8024568800675912134
+      CyberDrone_uniform_49: -6276306605139597021
+      CyberDrone_uniform_5: -3993050771778209910
+      CyberDrone_uniform_50: -6960926814576068528
+      CyberDrone_uniform_51: 6174144319350396585
+      CyberDrone_uniform_52: -7108597603896472203
+      CyberDrone_uniform_53: 7802897389858140135
+      CyberDrone_uniform_54: 7973173391426149910
+      CyberDrone_uniform_55: 3305929416427646669
+      CyberDrone_uniform_56: 154081792089895795
+      CyberDrone_uniform_57: -6688002956734704419
+      CyberDrone_uniform_58: -6428216492217555459
+      CyberDrone_uniform_59: -89449711202423101
+      CyberDrone_uniform_6: -5517565978411641308
+      CyberDrone_uniform_60: -470171474023881020
+      CyberDrone_uniform_61: 1306435247797703818
+      CyberDrone_uniform_62: -4247586837783881490
+      CyberDrone_uniform_63: 2798703853284868664
+      CyberDrone_uniform_64: -2921741484691844273
+      CyberDrone_uniform_65: -7680223914520958766
+      CyberDrone_uniform_66: -7571387227619176867
+      CyberDrone_uniform_67: 5623162869212252819
+      CyberDrone_uniform_68: -8087026136201589929
+      CyberDrone_uniform_69: -3180674550795570331
+      CyberDrone_uniform_7: 8702807112440350373
+      CyberDrone_uniform_70: -7267223977966616805
+      CyberDrone_uniform_71: 795924934495744529
+      CyberDrone_uniform_72: -8472797538270299404
+      CyberDrone_uniform_8: -5411653776146644405
+      CyberDrone_uniform_9: 8035859782285317858
+      Drn_burst_0: -1784517171
+      Drn_burst_1: -459719606
+      Drn_burst_2: 583075806
+      Drn_burst_3: 1070799417
+      Drn_burst_4: 1840403246
+      Drn_burst_5: 1890128915
+      Drn_death_0: 1376531623
+      Drn_death_1: 897119983
+      Drn_death_2: -1731283289
+      Drn_death_3: 1812918640
+      Drn_death_4: -1268252294
+      Drn_death_5: -320068183
+      Drn_death_6: 863284674
+      Drn_hit_0: 1598168161
+      Drn_hit_1: 949848089
+      Drn_hit_2: 1513964473
+      Drn_hit_3: -800719458
+      Drn_hit_4: -429669452
+      Drn_idle_0: 1742800707
+      Drn_idle_1: -358420233
+      Drn_idle_2: 1059919244
+      Drn_idle_3: 1355308423
+      Drn_idle_4: 196027305
+      Drn_idle_5: -1009037183
+      Drn_move_0: 128415992
+      Drn_move_1: 564371100
+      Drn_move_2: -109033879
+      Drn_move_3: 1908755547
+      Drn_move_4: 621165015
+      Drn_move_5: -1004940144
+      Drn_move_6: 352427198
+      Drn_plasma_0: -1010915429
+      Drn_plasma_1: 1776259249
+      Drn_plasma_2: 1005011968
+      Drn_plasma_3: -601584447
+      Drn_plasma_4: -1124832587
+      Drn_plasma_5: 1898053843
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

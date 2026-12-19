@@ -1,0 +1,1178 @@
+fileFormatVersion: 2
+guid: fe6936f6baad54b44b7afb9664a83629
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1654331351924549981
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_0"
+  - first:
+      213: 3334970508942712260
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_1"
+  - first:
+      213: 5348127779882412206
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_2"
+  - first:
+      213: 1273485550809260244
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_3"
+  - first:
+      213: -5489830751942067591
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_4"
+  - first:
+      213: -7024230322573158768
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_5"
+  - first:
+      213: 5382363624600549528
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_6"
+  - first:
+      213: 6047960810283588477
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_7"
+  - first:
+      213: -1369031004241036372
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_8"
+  - first:
+      213: -4411399599559855803
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_9"
+  - first:
+      213: -8521411362798935846
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_10"
+  - first:
+      213: 2309750948967550227
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_11"
+  - first:
+      213: 1938685803746954965
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_12"
+  - first:
+      213: 5632488236205125625
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_13"
+  - first:
+      213: -8372242334058454275
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_14"
+  - first:
+      213: 5829076404113390394
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_15"
+  - first:
+      213: -3639050842087541821
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_16"
+  - first:
+      213: -4868154596915402405
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_17"
+  - first:
+      213: 5197281236790286608
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_18"
+  - first:
+      213: -4903047185218407351
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_19"
+  - first:
+      213: 2866925800871788912
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_20"
+  - first:
+      213: -1791645356963631945
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_21"
+  - first:
+      213: 5880976109763309611
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_22"
+  - first:
+      213: -3671256009947941740
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_23"
+  - first:
+      213: 7280021396460888023
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_24"
+  - first:
+      213: 1249744406017116171
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_25"
+  - first:
+      213: 8304703914915030645
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_26"
+  - first:
+      213: -7957086405686816089
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_27"
+  - first:
+      213: 1684881663396583478
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_28"
+  - first:
+      213: -5483385656760889485
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_29"
+  - first:
+      213: 7517427528984135923
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_30"
+  - first:
+      213: 8286008234197746374
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_31"
+  - first:
+      213: 391320333217523535
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_32"
+  - first:
+      213: 698436080594158036
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_33"
+  - first:
+      213: -8052543893899504588
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_34"
+  - first:
+      213: 6985528246403162342
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_35"
+  - first:
+      213: 4685382013458635923
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_36"
+  - first:
+      213: 1715405466444560916
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_37"
+  - first:
+      213: -7051073132905081675
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_38"
+  - first:
+      213: 3237901061889324741
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_39"
+  - first:
+      213: -3817546763172827772
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_40"
+  - first:
+      213: -6067052646657539040
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_41"
+  - first:
+      213: 3830358919487404105
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_42"
+  - first:
+      213: 2926336300572604724
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_43"
+  - first:
+      213: -2615777508199564111
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_44"
+  - first:
+      213: -1462735263581359010
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_45"
+  - first:
+      213: 7356810368780666919
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_46"
+  - first:
+      213: -5888501045194590318
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_47"
+  - first:
+      213: -6097646357857223586
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_48"
+  - first:
+      213: 4958780499204320777
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_49"
+  - first:
+      213: 2651553470618660935
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_50"
+  - first:
+      213: 2367619641155443933
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_51"
+  - first:
+      213: 8924515382726469842
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_52"
+  - first:
+      213: -591247391914883590
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_53"
+  - first:
+      213: 8109492853148411132
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_54"
+  - first:
+      213: 6383354494609259214
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_55"
+  - first:
+      213: -2671786934054780149
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_56"
+  - first:
+      213: 7433454865432107393
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_57"
+  - first:
+      213: -1651548840780878332
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_58"
+  - first:
+      213: 239097735664243497
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_59"
+  - first:
+      213: -6801937294948334950
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_60"
+  - first:
+      213: -765850564371284794
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_61"
+  - first:
+      213: 2296324630585042738
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_62"
+  - first:
+      213: 7778059449923386977
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_63"
+  - first:
+      213: 1747369760859312609
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_64"
+  - first:
+      213: 4248803870232519177
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_65"
+  - first:
+      213: 486903940583000747
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_66"
+  - first:
+      213: -6627446612501024970
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_67"
+  - first:
+      213: -7114015263829519102
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_68"
+  - first:
+      213: 4230312614922524326
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_69"
+  - first:
+      213: -990339398860221854
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_70"
+  - first:
+      213: -5704876535212906837
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_71"
+  - first:
+      213: 1663049179768029710
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_72"
+  - first:
+      213: -4341088785847906587
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_73"
+  - first:
+      213: -2282481234093371447
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_74"
+  - first:
+      213: -9210931168349542431
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_75"
+  - first:
+      213: -8928914206815340058
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_76"
+  - first:
+      213: -4380269300928619871
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_77"
+  - first:
+      213: 3530807299598765214
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_78"
+  - first:
+      213: 6590471576923244042
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_79"
+  - first:
+      213: -1022978466343160503
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_80"
+  - first:
+      213: 6773101243782566141
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_81"
+  - first:
+      213: -2959750123797251193
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_82"
+  - first:
+      213: -7872477521574255942
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_83"
+  - first:
+      213: 1965276310139152169
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_84"
+  - first:
+      213: -5088862725832745602
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_85"
+  - first:
+      213: -5632763127603325406
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_86"
+  - first:
+      213: 513708058189680347
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_87"
+  - first:
+      213: 3846062908899748799
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_88"
+  - first:
+      213: -3339346795079198992
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_89"
+  - first:
+      213: 3748931285580039385
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_90"
+  - first:
+      213: -8779754890338253022
+    second: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+      (1)_91"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_0"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1052
+        width: 158
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6deb38662aa09e0800000000000000
+      internalID: -1654331351924549981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_1"
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1052
+        width: 158
+        height: 228
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd1fe92202384e20800000000000000
+      internalID: 3334970508942712260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_2"
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 1054
+        width: 158
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea82a4551ed583a40800000000000000
+      internalID: 5348127779882412206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_3"
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 1054
+        width: 170
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0249a7c545ca110800000000000000
+      internalID: 1273485550809260244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_4"
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 1054
+        width: 216
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a3a79740430d3b0800000000000000
+      internalID: -5489830751942067591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_9"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 798
+        width: 224
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5413fe1df6f87c2c0800000000000000
+      internalID: -4411399599559855803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_10"
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 792
+        width: 238
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0646f838dddb980800000000000000
+      internalID: -8521411362798935846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_11"
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 792
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d05d02042ed0020800000000000000
+      internalID: 2309750948967550227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_13"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 792
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffa298653e9a2e40800000000000000
+      internalID: 5632488236205125625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_15"
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 791
+        width: 242
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b3ac31b1a05e050800000000000000
+      internalID: 5829076404113390394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_41"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 536
+        width: 250
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024426233cf7dcba0800000000000000
+      internalID: -6067052646657539040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_54"
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 535
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4ea74b8c4ba8070800000000000000
+      internalID: 8109492853148411132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_55"
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 534
+        width: 242
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaf396a71b369850800000000000000
+      internalID: 6383354494609259214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_57"
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 533
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189daf3e0dfe82760800000000000000
+      internalID: 7433454865432107393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_59"
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 534
+        width: 240
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9231ed0bf12715300800000000000000
+      internalID: 239097735664243497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_63"
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 280
+        width: 250
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ebd8a1cd731fb60800000000000000
+      internalID: 7778059449923386977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_69"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 280
+        width: 256
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a69f4df8e615ba30800000000000000
+      internalID: 4230312614922524326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_71"
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 280
+        width: 250
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba66c27540534d0b0800000000000000
+      internalID: -5704876535212906837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_73"
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 280
+        width: 248
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee8a15dfba51c3c0800000000000000
+      internalID: -4341088785847906587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_78"
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 280
+        width: 228
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cc0fe2882fff030800000000000000
+      internalID: 3530807299598765214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_85"
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 30
+        width: 188
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7d5304105ab069b0800000000000000
+      internalID: -5088862725832745602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_86"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 28
+        width: 164
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226194377c764d1b0800000000000000
+      internalID: -5632763127603325406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_87"
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 28
+        width: 158
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdec6a6d1ce012700800000000000000
+      internalID: 513708058189680347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_88"
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 28
+        width: 158
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb66cc96d5ff5530800000000000000
+      internalID: 3846062908899748799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1
+        (1)_89"
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 30
+        width: 216
+        height: 232
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6177158c148a1d0800000000000000
+      internalID: -3339346795079198992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: af6752ff0ace67446a603dc199e48efd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_0": -1654331351924549981
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_1": 3334970508942712260
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_10": -8521411362798935846
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_11": 2309750948967550227
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_12": 1938685803746954965
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_13": 5632488236205125625
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_14": -8372242334058454275
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_15": 5829076404113390394
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_16": -3639050842087541821
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_17": -4868154596915402405
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_18": 5197281236790286608
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_19": -4903047185218407351
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_2": 5348127779882412206
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_20": 2866925800871788912
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_21": -1791645356963631945
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_22": 5880976109763309611
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_23": -3671256009947941740
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_24": 7280021396460888023
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_25": 1249744406017116171
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_26": 8304703914915030645
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_27": -7957086405686816089
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_28": 1684881663396583478
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_29": -5483385656760889485
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_3": 1273485550809260244
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_30": 7517427528984135923
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_31": 8286008234197746374
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_32": 391320333217523535
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_33": 698436080594158036
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_34": -8052543893899504588
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_35": 6985528246403162342
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_36": 4685382013458635923
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_37": 1715405466444560916
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_38": -7051073132905081675
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_39": 3237901061889324741
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_4": -5489830751942067591
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_40": -3817546763172827772
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_41": -6067052646657539040
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_42": 3830358919487404105
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_43": 2926336300572604724
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_44": -2615777508199564111
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_45": -1462735263581359010
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_46": 7356810368780666919
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_47": -5888501045194590318
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_48": -6097646357857223586
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_49": 4958780499204320777
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_5": -7024230322573158768
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_50": 2651553470618660935
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_51": 2367619641155443933
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_52": 8924515382726469842
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_53": -591247391914883590
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_54": 8109492853148411132
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_55": 6383354494609259214
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_56": -2671786934054780149
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_57": 7433454865432107393
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_58": -1651548840780878332
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_59": 239097735664243497
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_6": 5382363624600549528
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_60": -6801937294948334950
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_61": -765850564371284794
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_62": 2296324630585042738
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_63": 7778059449923386977
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_64": 1747369760859312609
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_65": 4248803870232519177
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_66": 486903940583000747
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_67": -6627446612501024970
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_68": -7114015263829519102
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_69": 4230312614922524326
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_7": 6047960810283588477
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_70": -990339398860221854
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_71": -5704876535212906837
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_72": 1663049179768029710
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_73": -4341088785847906587
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_74": -2282481234093371447
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_75": -9210931168349542431
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_76": -8928914206815340058
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_77": -4380269300928619871
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_78": 3530807299598765214
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_79": 6590471576923244042
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_8": -1369031004241036372
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_80": -1022978466343160503
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_81": 6773101243782566141
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_82": -2959750123797251193
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_83": -7872477521574255942
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_84": 1965276310139152169
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_85": -5088862725832745602
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_86": -5632763127603325406
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_87": 513708058189680347
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_88": 3846062908899748799
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_89": -3339346795079198992
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_9": -4411399599559855803
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_90": 3748931285580039385
+      "FrostWitch-rost_nova_\u2014_frostwitch_frostnova_this_should_be_her_big_def-v1 (1)_91": -8779754890338253022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

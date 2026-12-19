@@ -1,0 +1,5473 @@
+fileFormatVersion: 2
+guid: 07c8ead6c78b2f34bb676bdd9d73179d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2308812833503919941
+    second: UISheet_pause_0
+  - first:
+      213: -2533620670747680972
+    second: UISheet_pause_1
+  - first:
+      213: 2707254632203354135
+    second: UISheet_pause_2
+  - first:
+      213: -5683212963970660668
+    second: UISheet_pause_3
+  - first:
+      213: 5319651855258994605
+    second: UISheet_pause_4
+  - first:
+      213: 6485745410614289688
+    second: UISheet_pause_5
+  - first:
+      213: 2905280719445687538
+    second: UISheet_pause_6
+  - first:
+      213: 1456782063123175783
+    second: UISheet_pause_7
+  - first:
+      213: -8287924976507072589
+    second: UISheet_pause_8
+  - first:
+      213: -7760408073044309164
+    second: UISheet_pause_9
+  - first:
+      213: -1368521096301826476
+    second: UISheet_pause_10
+  - first:
+      213: 4102495099345197363
+    second: UISheet_pause_11
+  - first:
+      213: -8927819099740212690
+    second: UISheet_pause_12
+  - first:
+      213: 4139901599688979558
+    second: UISheet_pause_13
+  - first:
+      213: 1071354213746127453
+    second: UISheet_pause_14
+  - first:
+      213: 731579895288891808
+    second: UISheet_pause_15
+  - first:
+      213: -5619555268962736266
+    second: UISheet_pause_16
+  - first:
+      213: -3545648447556321413
+    second: UISheet_pause_17
+  - first:
+      213: -6687607440610450527
+    second: UISheet_pause_18
+  - first:
+      213: -7786787196722698999
+    second: UISheet_pause_19
+  - first:
+      213: 7970977132962628405
+    second: UISheet_pause_20
+  - first:
+      213: -2511430957449496413
+    second: UISheet_pause_21
+  - first:
+      213: 8936549596553995308
+    second: UISheet_pause_22
+  - first:
+      213: 1369971622271271358
+    second: UISheet_pause_23
+  - first:
+      213: 2477181517565423479
+    second: UISheet_pause_24
+  - first:
+      213: 8976962808637205299
+    second: UISheet_pause_25
+  - first:
+      213: -2428668621380208444
+    second: UISheet_pause_26
+  - first:
+      213: 68100926104983338
+    second: UISheet_pause_27
+  - first:
+      213: -6266868484028613386
+    second: UISheet_pause_28
+  - first:
+      213: -7478335208902013035
+    second: UISheet_pause_29
+  - first:
+      213: -8336053426121258565
+    second: UISheet_pause_30
+  - first:
+      213: 3700240569735413088
+    second: UISheet_pause_31
+  - first:
+      213: -6696609316401169269
+    second: UISheet_pause_32
+  - first:
+      213: -6794848229160228765
+    second: UISheet_pause_33
+  - first:
+      213: 8173155701079055935
+    second: UISheet_pause_34
+  - first:
+      213: 8523262916361464618
+    second: UISheet_pause_35
+  - first:
+      213: 5638939863842452738
+    second: UISheet_pause_36
+  - first:
+      213: -4042849615872876075
+    second: UISheet_pause_37
+  - first:
+      213: 4801039483764243684
+    second: UISheet_pause_38
+  - first:
+      213: 4781091374062725324
+    second: UISheet_pause_39
+  - first:
+      213: -5374772832622027231
+    second: UISheet_pause_40
+  - first:
+      213: 1442881529078120167
+    second: UISheet_pause_41
+  - first:
+      213: 8595464882838523784
+    second: UISheet_pause_42
+  - first:
+      213: 2244566948336964149
+    second: UISheet_pause_43
+  - first:
+      213: 3858225478635054131
+    second: UISheet_pause_44
+  - first:
+      213: -4180150538292833389
+    second: UISheet_pause_45
+  - first:
+      213: 6230232720575129707
+    second: UISheet_pause_46
+  - first:
+      213: -5031161568805302357
+    second: UISheet_pause_47
+  - first:
+      213: -826597700428441627
+    second: UISheet_pause_48
+  - first:
+      213: -4110636069347799212
+    second: UISheet_pause_49
+  - first:
+      213: -4262322031452699169
+    second: UISheet_pause_50
+  - first:
+      213: -3861117289943687917
+    second: UISheet_pause_51
+  - first:
+      213: 6297583173643395915
+    second: UISheet_pause_52
+  - first:
+      213: -7507647571362033100
+    second: UISheet_pause_53
+  - first:
+      213: 7120740057983213266
+    second: UISheet_pause_54
+  - first:
+      213: 3558213523372602250
+    second: UISheet_pause_55
+  - first:
+      213: -487972757629614075
+    second: UISheet_pause_56
+  - first:
+      213: 8963694441308388239
+    second: UISheet_pause_57
+  - first:
+      213: -7998862186165708515
+    second: UISheet_pause_58
+  - first:
+      213: -5090943278327320811
+    second: UISheet_pause_59
+  - first:
+      213: 50274192726293697
+    second: UISheet_pause_60
+  - first:
+      213: 1424438543813932817
+    second: UISheet_pause_61
+  - first:
+      213: -5030187319177452691
+    second: UISheet_pause_62
+  - first:
+      213: -1480256213655948389
+    second: UISheet_pause_63
+  - first:
+      213: 3782030174323923411
+    second: UISheet_pause_64
+  - first:
+      213: 4508794086161818139
+    second: UISheet_pause_65
+  - first:
+      213: -2196209241572846749
+    second: UISheet_pause_66
+  - first:
+      213: 7255126697649591085
+    second: UISheet_pause_67
+  - first:
+      213: 8091504839335002188
+    second: UISheet_pause_68
+  - first:
+      213: -6429313878518858086
+    second: UISheet_pause_69
+  - first:
+      213: 1115302640352673938
+    second: UISheet_pause_70
+  - first:
+      213: 153797920679500733
+    second: UISheet_pause_71
+  - first:
+      213: -7587234439921725476
+    second: UISheet_pause_72
+  - first:
+      213: 5003714565736379905
+    second: UISheet_pause_73
+  - first:
+      213: -1544492584977008465
+    second: UISheet_pause_74
+  - first:
+      213: 7560187253215759706
+    second: UISheet_pause_75
+  - first:
+      213: -4906569401110274632
+    second: UISheet_pause_76
+  - first:
+      213: -2326450109832900812
+    second: UISheet_pause_77
+  - first:
+      213: -8904288869818138136
+    second: UISheet_pause_78
+  - first:
+      213: -4952141057728709250
+    second: UISheet_pause_79
+  - first:
+      213: -4852106024996294054
+    second: UISheet_pause_80
+  - first:
+      213: -1238261496151748169
+    second: UISheet_pause_81
+  - first:
+      213: -2400105170909199104
+    second: UISheet_pause_82
+  - first:
+      213: -4551549043827187071
+    second: UISheet_pause_83
+  - first:
+      213: 65130131160292853
+    second: UISheet_pause_84
+  - first:
+      213: -1653237071455001977
+    second: UISheet_pause_85
+  - first:
+      213: 4673970614717939697
+    second: UISheet_pause_86
+  - first:
+      213: 3501159288926883503
+    second: UISheet_pause_87
+  - first:
+      213: -1387120636176008638
+    second: UISheet_pause_88
+  - first:
+      213: 1854704892016071982
+    second: UISheet_pause_89
+  - first:
+      213: 9026390617817251767
+    second: UISheet_pause_90
+  - first:
+      213: 2414383723862065378
+    second: UISheet_pause_91
+  - first:
+      213: 7687755888660492483
+    second: UISheet_pause_92
+  - first:
+      213: -3908348938734476615
+    second: UISheet_pause_93
+  - first:
+      213: 4651040787786677045
+    second: UISheet_pause_94
+  - first:
+      213: -3725707978213645176
+    second: UISheet_pause_95
+  - first:
+      213: -1420559758740514588
+    second: UISheet_pause_96
+  - first:
+      213: 1617331158429394983
+    second: UISheet_pause_97
+  - first:
+      213: 1185578459926772858
+    second: UISheet_pause_98
+  - first:
+      213: -5832102456985382683
+    second: UISheet_pause_99
+  - first:
+      213: -7728335005869903333
+    second: UISheet_pause_100
+  - first:
+      213: -2744778254645106619
+    second: UISheet_pause_101
+  - first:
+      213: 5366906308215719527
+    second: UISheet_pause_102
+  - first:
+      213: -7707980425052180813
+    second: UISheet_pause_103
+  - first:
+      213: -2778493040514674461
+    second: UISheet_pause_104
+  - first:
+      213: -1167194155244434926
+    second: UISheet_pause_105
+  - first:
+      213: 6149272984077501793
+    second: UISheet_pause_106
+  - first:
+      213: 4633231672725938521
+    second: UISheet_pause_107
+  - first:
+      213: -4808276065206319279
+    second: UISheet_pause_108
+  - first:
+      213: -4448532670722359292
+    second: UISheet_pause_109
+  - first:
+      213: -8073675270162642446
+    second: UISheet_pause_110
+  - first:
+      213: 752881963248680342
+    second: UISheet_pause_111
+  - first:
+      213: 3582302955073884864
+    second: UISheet_pause_112
+  - first:
+      213: 6239158664545855314
+    second: UISheet_pause_113
+  - first:
+      213: 2827700392604439963
+    second: UISheet_pause_114
+  - first:
+      213: 478576487883935277
+    second: UISheet_pause_115
+  - first:
+      213: -7279875274390794185
+    second: UISheet_pause_116
+  - first:
+      213: -2344019540979749074
+    second: UISheet_pause_117
+  - first:
+      213: -8415260080868272662
+    second: UISheet_pause_118
+  - first:
+      213: 4472807351090572341
+    second: UISheet_pause_119
+  - first:
+      213: 5755104373831928197
+    second: UISheet_pause_120
+  - first:
+      213: 8326530881961208753
+    second: UISheet_pause_121
+  - first:
+      213: 373142228704716644
+    second: UISheet_pause_122
+  - first:
+      213: 3001104384783746369
+    second: UISheet_pause_123
+  - first:
+      213: 3315140453967403045
+    second: UISheet_pause_124
+  - first:
+      213: 7623254939378444642
+    second: UISheet_pause_125
+  - first:
+      213: -6021479830445966844
+    second: UISheet_pause_126
+  - first:
+      213: 7396068145151241360
+    second: UISheet_pause_127
+  - first:
+      213: -5612546548993207644
+    second: UISheet_pause_128
+  - first:
+      213: -508251963180986444
+    second: UISheet_pause_129
+  - first:
+      213: 5889033452407853509
+    second: UISheet_pause_130
+  - first:
+      213: 7730775043042953385
+    second: UISheet_pause_131
+  - first:
+      213: 5967387424588405690
+    second: UISheet_pause_132
+  - first:
+      213: 5650476596997557755
+    second: UISheet_pause_133
+  - first:
+      213: 6833727890645260969
+    second: UISheet_pause_134
+  - first:
+      213: 4391208528060216251
+    second: UISheet_pause_135
+  - first:
+      213: -2287649658885174071
+    second: UISheet_pause_136
+  - first:
+      213: -668896488391902737
+    second: UISheet_pause_137
+  - first:
+      213: 416084815415260175
+    second: UISheet_pause_138
+  - first:
+      213: -1566861150440853770
+    second: UISheet_pause_139
+  - first:
+      213: 1365099421904531748
+    second: UISheet_pause_140
+  - first:
+      213: 2784016994053284867
+    second: UISheet_pause_141
+  - first:
+      213: 8517895301240300378
+    second: UISheet_pause_142
+  - first:
+      213: 2775656424806518898
+    second: UISheet_pause_143
+  - first:
+      213: 7112350305388313153
+    second: UISheet_pause_144
+  - first:
+      213: 7914202089810660128
+    second: UISheet_pause_145
+  - first:
+      213: -5649407607847190153
+    second: UISheet_pause_146
+  - first:
+      213: -951000348831531213
+    second: UISheet_pause_147
+  - first:
+      213: 664810481583124844
+    second: UISheet_pause_148
+  - first:
+      213: 5145201216261190331
+    second: UISheet_pause_149
+  - first:
+      213: -8322482953892408485
+    second: UISheet_pause_150
+  - first:
+      213: 2993510197061831632
+    second: UISheet_pause_151
+  - first:
+      213: -4416909025857741706
+    second: UISheet_pause_152
+  - first:
+      213: 8610435778452620831
+    second: UISheet_pause_153
+  - first:
+      213: 546123429098564266
+    second: UISheet_pause_154
+  - first:
+      213: -9193681746771298639
+    second: UISheet_pause_155
+  - first:
+      213: 3275580188776247061
+    second: UISheet_pause_156
+  - first:
+      213: -6137861152861642803
+    second: UISheet_pause_157
+  - first:
+      213: 5038480470597581088
+    second: UISheet_pause_158
+  - first:
+      213: -2033963892875827253
+    second: UISheet_pause_159
+  - first:
+      213: 5628104617991780725
+    second: UISheet_pause_160
+  - first:
+      213: 3231774361641299490
+    second: UISheet_pause_161
+  - first:
+      213: 5461638372513593031
+    second: UISheet_pause_162
+  - first:
+      213: 8476304658070548066
+    second: UISheet_pause_163
+  - first:
+      213: 1330817443800894579
+    second: UISheet_pause_164
+  - first:
+      213: 8962215716250836266
+    second: UISheet_pause_165
+  - first:
+      213: -6402200520154214467
+    second: UISheet_pause_166
+  - first:
+      213: -902037110139619106
+    second: UISheet_pause_167
+  - first:
+      213: 7060595969295806039
+    second: UISheet_pause_168
+  - first:
+      213: -1439254537358786425
+    second: UISheet_pause_169
+  - first:
+      213: 1798604817008125144
+    second: UISheet_pause_170
+  - first:
+      213: -758506029209035949
+    second: UISheet_pause_171
+  - first:
+      213: 1994643225089826924
+    second: UISheet_pause_172
+  - first:
+      213: 3267889711959180265
+    second: UISheet_pause_173
+  - first:
+      213: 2668279647507253897
+    second: UISheet_pause_174
+  - first:
+      213: 7560274975818996547
+    second: UISheet_pause_175
+  - first:
+      213: -7524853498261781840
+    second: UISheet_pause_176
+  - first:
+      213: -3669344772003671463
+    second: UISheet_pause_177
+  - first:
+      213: 546974453285988931
+    second: UISheet_pause_178
+  - first:
+      213: -3642065259958620983
+    second: UISheet_pause_179
+  - first:
+      213: -3630296792832456568
+    second: UISheet_pause_180
+  - first:
+      213: 6928312046595102932
+    second: UISheet_pause_181
+  - first:
+      213: -3279007733518045874
+    second: UISheet_pause_182
+  - first:
+      213: -5192389607501917820
+    second: UISheet_pause_183
+  - first:
+      213: 9205285115061290341
+    second: UISheet_pause_184
+  - first:
+      213: -475233043517533438
+    second: UISheet_pause_185
+  - first:
+      213: -7171196340803195499
+    second: UISheet_pause_186
+  - first:
+      213: -1532723774179096553
+    second: UISheet_pause_187
+  - first:
+      213: -2329583461462251269
+    second: UISheet_pause_188
+  - first:
+      213: 4925396534809618028
+    second: UISheet_pause_189
+  - first:
+      213: -8358324062197852472
+    second: UISheet_pause_190
+  - first:
+      213: -1421567679247120999
+    second: UISheet_pause_191
+  - first:
+      213: -4752534513621585473
+    second: UISheet_pause_192
+  - first:
+      213: -304031841454967648
+    second: UISheet_pause_193
+  - first:
+      213: 6253399113126345885
+    second: UISheet_pause_194
+  - first:
+      213: -5664069418280201757
+    second: UISheet_pause_195
+  - first:
+      213: -1390621926869744420
+    second: UISheet_pause_196
+  - first:
+      213: 871082243280653393
+    second: UISheet_pause_197
+  - first:
+      213: 6587799322516607838
+    second: UISheet_pause_198
+  - first:
+      213: 3579956840872305269
+    second: UISheet_pause_199
+  - first:
+      213: 4479112701875319295
+    second: UISheet_pause_200
+  - first:
+      213: -4478665512273711049
+    second: UISheet_pause_201
+  - first:
+      213: -1952578819798875981
+    second: UISheet_pause_202
+  - first:
+      213: 5984734097994287918
+    second: UISheet_pause_203
+  - first:
+      213: -5961210661665614222
+    second: UISheet_pause_204
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UISheet_pause_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 471
+        width: 143
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f3dd91a0d8a0020800000000000000
+      internalID: 2308812833503919941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_1
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 471
+        width: 182
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f5f747c65c6dcd0800000000000000
+      internalID: -2533620670747680972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 471
+        width: 132
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710030d8eb9129520800000000000000
+      internalID: 2707254632203354135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_3
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 471
+        width: 142
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c642a39beb2121b0800000000000000
+      internalID: -5683212963970660668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7c5797d2333d940800000000000000
+      internalID: 5319651855258994605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_5
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 444
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815e847861ff10a50800000000000000
+      internalID: 6485745410614289688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 449
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcf957eb61a15820800000000000000
+      internalID: 2905280719445687538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_7
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7691e9b6197873410800000000000000
+      internalID: 1456782063123175783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_8
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf453a25206bfc80800000000000000
+      internalID: -8287924976507072589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_9
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 449
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bce1659fd7d4490800000000000000
+      internalID: -7760408073044309164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_10
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e2d4b4059020de0800000000000000
+      internalID: -1368521096301826476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_11
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33950419e8dfee830800000000000000
+      internalID: 4102495099345197363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_12
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22790594d30a1480800000000000000
+      internalID: -8927819099740212690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_13
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 444
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664788e1292e37930800000000000000
+      internalID: 4139901599688979558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_14
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52b4fa2bf63ede00800000000000000
+      internalID: 1071354213746127453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_15
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 444
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a90387e908172a00800000000000000
+      internalID: 731579895288891808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_16
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 449
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6772dcda1445302b0800000000000000
+      internalID: -5619555268962736266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_17
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 449
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f7df8c5835bcec0800000000000000
+      internalID: -3545648447556321413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_18
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 449
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3a7291778d033a0800000000000000
+      internalID: -6687607440610450527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_19
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905a8cdfc46cfe390800000000000000
+      internalID: -7786787196722698999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_20
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533cffa68799e9e60800000000000000
+      internalID: 7970977132962628405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_21
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8bd4fa9da952dd0800000000000000
+      internalID: -2511430957449496413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_22
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 444
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24e24c9280050c70800000000000000
+      internalID: 8936549596553995308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_23
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb148d99eed130310800000000000000
+      internalID: 1369971622271271358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_24
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 444
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f66ae2777b06220800000000000000
+      internalID: 2477181517565423479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_25
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ba6bacc14949c70800000000000000
+      internalID: 8976962808637205299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_26
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8be79a1c2ab4ed0800000000000000
+      internalID: -2428668621380208444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_27
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a27dc557e61f1f000800000000000000
+      internalID: 68100926104983338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_28
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 449
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc326b215c9709a0800000000000000
+      internalID: -6266868484028613386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_29
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f491adfbd973890800000000000000
+      internalID: -7478335208902013035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_30
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb94d534393605c80800000000000000
+      internalID: -8336053426121258565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_31
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d71968135e95330800000000000000
+      internalID: 3700240569735413088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_32
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 444
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c36509e4dd013a0800000000000000
+      internalID: -6696609316401169269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_33
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36866364989d3b1a0800000000000000
+      internalID: -6794848229160228765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_34
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 444
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e96c09ec1ec6170800000000000000
+      internalID: 8173155701079055935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_35
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b2cf8d676b84670800000000000000
+      internalID: 8523262916361464618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_36
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 449
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2057e160ee9814e40800000000000000
+      internalID: 5638939863842452738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_37
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a29db1b9e4e7c0800000000000000
+      internalID: -4042849615872876075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_38
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 449
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec746639f7b0a240800000000000000
+      internalID: 4801039483764243684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_39
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 449
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc861bdf549d95240800000000000000
+      internalID: 4781091374062725324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_40
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 449
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ed423e598f865b0800000000000000
+      internalID: -5374772832622027231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_41
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 444
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee7ca12b15260410800000000000000
+      internalID: 1442881529078120167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_42
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 372
+        width: 188
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f4fec25c9394770800000000000000
+      internalID: 8595464882838523784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_43
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 379
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532153e4fbd462f10800000000000000
+      internalID: 2244566948336964149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_44
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 379
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 334676d81ab2b8530800000000000000
+      internalID: 3858225478635054131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_45
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 376
+        width: 48
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393d5699b3f1df5c0800000000000000
+      internalID: -4180150538292833389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_46
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 347
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6865e176ab367650800000000000000
+      internalID: 6230232720575129707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_47
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 342
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf43cb9539bd2ab0800000000000000
+      internalID: -5031161568805302357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_48
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7decd55c55784f0800000000000000
+      internalID: -826597700428441627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_49
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 346
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fcd95264614f6c0800000000000000
+      internalID: -4110636069347799212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_50
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 347
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5c0f4f1b039d4c0800000000000000
+      internalID: -4262322031452699169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_51
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 347
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d99c8284e8a6ac0800000000000000
+      internalID: -3861117289943687917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_52
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 347
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43ed78c782856750800000000000000
+      internalID: 6297583173643395915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_53
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 347
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4325422af4a7fc790800000000000000
+      internalID: -7507647571362033100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_54
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 342
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dedbfdfa53f1d260800000000000000
+      internalID: 7120740057983213266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_55
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a837d97e850516130800000000000000
+      internalID: 3558213523372602250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_56
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 342
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5084b61cc5f5a39f0800000000000000
+      internalID: -487972757629614075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_57
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 346
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b74594a90756c70800000000000000
+      internalID: 8963694441308388239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_58
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 346
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19d942b8355ef090800000000000000
+      internalID: -7998862186165708515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_59
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 342
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f23a3bf065959b0800000000000000
+      internalID: -5090943278327320811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_60
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ccf1d6ac1c92b000800000000000000
+      internalID: 50274192726293697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_61
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 342
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11777600f4f94c310800000000000000
+      internalID: 1424438543813932817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_62
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 346
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63e0c6c84f213ab0800000000000000
+      internalID: -5030187319177452691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_63
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 347
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93f87001d2157be0800000000000000
+      internalID: -1480256213655948389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_64
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 346
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9d26ec7687c7430800000000000000
+      internalID: 3782030174323923411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_65
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 347
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12ae0f2554729e30800000000000000
+      internalID: 4508794086161818139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_66
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 342
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363de9fa45f7581e0800000000000000
+      internalID: -2196209241572846749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_67
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 347
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d235bddca436fa460800000000000000
+      internalID: 7255126697649591085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_68
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 342
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40caeed7ccca4070800000000000000
+      internalID: 8091504839335002188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_69
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ef469671d76c6a0800000000000000
+      internalID: -6429313878518858086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_70
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 346
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290c64f97d95a7f00800000000000000
+      internalID: 1115302640352673938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_71
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 347
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb9b4dd466622200800000000000000
+      internalID: 153797920679500733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_72
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 347
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf0bdcc97ab4b690800000000000000
+      internalID: -7587234439921725476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_73
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1063a2003e3c07540800000000000000
+      internalID: 5003714565736379905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_74
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 346
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa878325d2cd09ae0800000000000000
+      internalID: -1544492584977008465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_75
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 342
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d8c5f404e2be860800000000000000
+      internalID: 7560187253215759706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_76
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 274
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd5505302d58ebb0800000000000000
+      internalID: -4906569401110274632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_77
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 266
+        width: 122
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fcdbf73f9c6bfd0800000000000000
+      internalID: -2326450109832900812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_78
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 277
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e18609237c9d6480800000000000000
+      internalID: -8904288869818138136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_79
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 291
+        width: 54
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7df37012f5764bb0800000000000000
+      internalID: -4952141057728709250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_80
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52309f174bd9acb0800000000000000
+      internalID: -4852106024996294054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_81
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1d4d6dabfc0dee0800000000000000
+      internalID: -1238261496151748169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_82
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0050168301d11bed0800000000000000
+      internalID: -2400105170909199104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_83
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18269e08246a5d0c0800000000000000
+      internalID: -4551549043827187071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_84
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 245
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fddbfb528367e000800000000000000
+      internalID: 65130131160292853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_85
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 245
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782ea6a84a58e09e0800000000000000
+      internalID: -1653237071455001977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_86
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 244
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff70e4a2874dd040800000000000000
+      internalID: 4673970614717939697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_87
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faecb86c2dd969030800000000000000
+      internalID: 3501159288926883503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_88
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a7d147125ffbce0800000000000000
+      internalID: -1387120636176008638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_89
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e251ccbc54c3db910800000000000000
+      internalID: 1854704892016071982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_90
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf7aea617e244d70800000000000000
+      internalID: 9026390617817251767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_91
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e08844743d918120800000000000000
+      internalID: 2414383723862065378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_92
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0b68fcf3560ba60800000000000000
+      internalID: 7687755888660492483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_93
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 245
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2e478f851c2c9c0800000000000000
+      internalID: -3908348938734476615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_94
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53bb0e744f0db8040800000000000000
+      internalID: 4651040787786677045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_95
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884acbd5550ab4cc0800000000000000
+      internalID: -3725707978213645176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_96
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e89e060d68294ce0800000000000000
+      internalID: -1420559758740514588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_97
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 245
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728ea5e9e1ae17610800000000000000
+      internalID: 1617331158429394983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_98
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c3a4de355047010800000000000000
+      internalID: 1185578459926772858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_99
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 240
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e014b517b5301fa0800000000000000
+      internalID: -5832102456985382683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_100
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1278e532407fb490800000000000000
+      internalID: -7728335005869903333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_101
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54869a848b698e9d0800000000000000
+      internalID: -2744778254645106619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_102
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 245
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766400c2ad41b7a40800000000000000
+      internalID: 5366906308215719527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_103
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bea91d54a0c70590800000000000000
+      internalID: -7707980425052180813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_104
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e05a3dfc4fc079d0800000000000000
+      internalID: -2778493040514674461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_105
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 240
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a4eb0991b4dcfe0800000000000000
+      internalID: -1167194155244434926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_106
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 245
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16588d2e23b965550800000000000000
+      internalID: 6149272984077501793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_107
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 245
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9512bee88ab8c4040800000000000000
+      internalID: 4633231672725938521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_108
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1574d5fd462954db0800000000000000
+      internalID: -4808276065206319279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_109
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 245
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400cfd5fa13a342c0800000000000000
+      internalID: -4448532670722359292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_110
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f989123e1b84ff80800000000000000
+      internalID: -8073675270162642446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_111
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 244
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d7c391826c27a00800000000000000
+      internalID: 752881963248680342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_112
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 245
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2d20bce85e6b130800000000000000
+      internalID: 3582302955073884864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_113
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2576e89bfb1f59650800000000000000
+      internalID: 6239158664545855314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_114
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 244
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b959b6876820e3720800000000000000
+      internalID: 2827700392604439963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_115
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 240
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2e0d26b7ce34a600800000000000000
+      internalID: 478576487883935277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_116
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 172
+        width: 207
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73099c42200b8fa90800000000000000
+      internalID: -7279875274390794185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_117
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 188
+        width: 56
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fe35985ae587fd0800000000000000
+      internalID: -2344019540979749074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_118
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 174
+        width: 104
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5525bda8df63b80800000000000000
+      internalID: -8415260080868272662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_119
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 164
+        width: 158
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c628e769a921e30800000000000000
+      internalID: 4472807351090572341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_120
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 142
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5898c87afec3edf40800000000000000
+      internalID: 5755104373831928197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_121
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb2e96a8b7cd8370800000000000000
+      internalID: 8326530881961208753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_122
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 138
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46764a841eaad2500800000000000000
+      internalID: 373142228704716644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_123
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14507e4998016a920800000000000000
+      internalID: 3001104384783746369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_124
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 142
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5281143bdaeb10e20800000000000000
+      internalID: 3315140453967403045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_125
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269e4e54afd3bc960800000000000000
+      internalID: 7623254939378444642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_126
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 142
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ab6145ff76f6ca0800000000000000
+      internalID: -6021479830445966844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_127
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09c625ebacc14a660800000000000000
+      internalID: 7396068145151241360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_128
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a25ae576aa3c12b0800000000000000
+      internalID: -5612546548993207644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_129
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfc336488352f8f0800000000000000
+      internalID: -508251963180986444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_130
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 138
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1992939bc0ab150800000000000000
+      internalID: 5889033452407853509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_131
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 142
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8c70731fa394b60800000000000000
+      internalID: 7730775043042953385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_132
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb99bffe3b60d250800000000000000
+      internalID: 5967387424588405690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_133
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 138
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd82b707868a6e40800000000000000
+      internalID: 5650476596997557755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_134
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 142
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa17955f4746de50800000000000000
+      internalID: 6833727890645260969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_135
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3f1b104e4b0fc30800000000000000
+      internalID: 4391208528060216251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_136
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 142
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc0b9771c2a040e0800000000000000
+      internalID: -2287649658885174071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_137
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 142
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9f4e1103a97b6f0800000000000000
+      internalID: -668896488391902737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_138
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04b2436fea36c500800000000000000
+      internalID: 416084815415260175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_139
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6feec93d514614ae0800000000000000
+      internalID: -1566861150440853770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_140
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 138
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421f5bd01bec1f210800000000000000
+      internalID: 1365099421904531748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_141
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304623ba4b0d2a620800000000000000
+      internalID: 2784016994053284867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_142
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 142
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53a56095a4a53670800000000000000
+      internalID: 8517895301240300378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_143
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 138
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2709f13ffcc158620800000000000000
+      internalID: 2775656424806518898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_144
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 142
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14abfce7be424b260800000000000000
+      internalID: 7112350305388313153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_145
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b81d39ed4e4dd60800000000000000
+      internalID: 7914202089810660128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_146
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 142
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77101e666b54991b0800000000000000
+      internalID: -5649407607847190153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_147
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33fbf9aa83e5dc2f0800000000000000
+      internalID: -951000348831531213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_148
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61f7b55c91e93900800000000000000
+      internalID: 664810481583124844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_149
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 138
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2f729ee3d676740800000000000000
+      internalID: 5145201216261190331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_150
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53dffb09d9908c80800000000000000
+      internalID: -8322482953892408485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_151
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db4167f9a51b8920800000000000000
+      internalID: 2993510197061831632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_152
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 138
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c588c84acf3b2c0800000000000000
+      internalID: -4416909025857741706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_153
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f168bff68b96e7770800000000000000
+      internalID: 8610435778452620831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_154
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa20f28d58349700800000000000000
+      internalID: 546123429098564266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_155
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b634b9592b796080800000000000000
+      internalID: -9193681746771298639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_156
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 142
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fa051b3d2357d20800000000000000
+      internalID: 3275580188776247061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_157
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 142
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf130f1dcfe1daa0800000000000000
+      internalID: -6137861152861642803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_158
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 142
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02936b10b474ce540800000000000000
+      internalID: 5038480470597581088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_159
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 138
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc76a27ad98e5c3e0800000000000000
+      internalID: -2033963892875827253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_160
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 62
+        width: 61
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579b222c45b0b1e40800000000000000
+      internalID: 5628104617991780725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_161
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 62
+        width: 61
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e28d3c8a199dc20800000000000000
+      internalID: 3231774361641299490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_162
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 74
+        width: 54
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6b05da923abcb40800000000000000
+      internalID: 5461638372513593031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_163
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 75
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ea8485d22e1a570800000000000000
+      internalID: 8476304658070548066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_164
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 40
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c45a60a63087210800000000000000
+      internalID: 1330817443800894579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_165
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ddd87c5bf206c70800000000000000
+      internalID: 8962215716250836266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_166
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 35
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf03671c80d627a0800000000000000
+      internalID: -6402200520154214467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_167
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 40
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed878eb07025b73f0800000000000000
+      internalID: -902037110139619106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_168
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e6e6c10a64cf160800000000000000
+      internalID: 7060595969295806039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_169
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7804c5faf9db60ce0800000000000000
+      internalID: -1439254537358786425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_170
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 40
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d463193d8de5f810800000000000000
+      internalID: 1798604817008125144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_171
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 40
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bd00109ce3975f0800000000000000
+      internalID: -758506029209035949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_172
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c606e15f1756eab10800000000000000
+      internalID: 1994643225089826924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_173
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e30b760160e95d20800000000000000
+      internalID: 3267889711959180265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_174
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 35
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a0317c332a70520800000000000000
+      internalID: 2668279647507253897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_175
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 40
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b57f1d80e7be860800000000000000
+      internalID: 7560274975818996547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_176
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 40
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b240499c99529790800000000000000
+      internalID: -7524853498261781840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_177
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 35
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952d842fe5ed31dc0800000000000000
+      internalID: -3669344772003671463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_178
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 40
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a23550e5e379700800000000000000
+      internalID: 546974453285988931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_179
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc206b41f8c47dc0800000000000000
+      internalID: -3642065259958620983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_180
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 40
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8884bf11d489e9dc0800000000000000
+      internalID: -3630296792832456568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_181
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d85c5e391f462060800000000000000
+      internalID: 6928312046595102932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_182
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 40
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de5ebd6df9e72d0800000000000000
+      internalID: -3279007733518045874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_183
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4811b65992de0f7b0800000000000000
+      internalID: -5192389607501917820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_184
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5654b6b5a0ebfbf70800000000000000
+      internalID: 9205285115061290341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_185
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 35
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2031c979012a769f0800000000000000
+      internalID: -475233043517533438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_186
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 40
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d28d33ceaca7c90800000000000000
+      internalID: -7171196340803195499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_187
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 718424d19dbaabae0800000000000000
+      internalID: -1532723774179096553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_188
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 35
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8eae83f28abafd0800000000000000
+      internalID: -2329583461462251269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_189
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 40
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6664437d068a5440800000000000000
+      internalID: 4925396534809618028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_190
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6d81bbc84410c80800000000000000
+      internalID: -8358324062197852472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_191
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9958c4e3ab3954ce0800000000000000
+      internalID: -1421567679247120999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_192
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 40
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb13dc43a0b9b0eb0800000000000000
+      internalID: -4752534513621585473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_193
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a43ba9a6acd7cbf0800000000000000
+      internalID: -304031841454967648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_194
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9c73a88c5988c650800000000000000
+      internalID: 6253399113126345885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_195
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 35
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e15144afde2561b0800000000000000
+      internalID: -5664069418280201757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_196
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 40
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd44f00b9b483bce0800000000000000
+      internalID: -1390621926869744420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_197
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 40
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cc4e06fa4b61c00800000000000000
+      internalID: 871082243280653393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_198
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 35
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53592684909c6b50800000000000000
+      internalID: 6587799322516607838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_199
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5726c6387cf8ea130800000000000000
+      internalID: 3579956840872305269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_200
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1f7306541092e30800000000000000
+      internalID: 4479112701875319295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_201
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 40
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730f121127598d1c0800000000000000
+      internalID: -4478665512273711049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_202
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b0cfe998eb07e4e0800000000000000
+      internalID: -1952578819798875981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_203
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 40
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b0e1224fb0e0350800000000000000
+      internalID: 5984734097994287918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UISheet_pause_204
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 35
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2765620bc76854da0800000000000000
+      internalID: -5961210661665614222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      UISheet_pause_0: 2308812833503919941
+      UISheet_pause_1: -2533620670747680972
+      UISheet_pause_10: -1368521096301826476
+      UISheet_pause_100: -7728335005869903333
+      UISheet_pause_101: -2744778254645106619
+      UISheet_pause_102: 5366906308215719527
+      UISheet_pause_103: -7707980425052180813
+      UISheet_pause_104: -2778493040514674461
+      UISheet_pause_105: -1167194155244434926
+      UISheet_pause_106: 6149272984077501793
+      UISheet_pause_107: 4633231672725938521
+      UISheet_pause_108: -4808276065206319279
+      UISheet_pause_109: -4448532670722359292
+      UISheet_pause_11: 4102495099345197363
+      UISheet_pause_110: -8073675270162642446
+      UISheet_pause_111: 752881963248680342
+      UISheet_pause_112: 3582302955073884864
+      UISheet_pause_113: 6239158664545855314
+      UISheet_pause_114: 2827700392604439963
+      UISheet_pause_115: 478576487883935277
+      UISheet_pause_116: -7279875274390794185
+      UISheet_pause_117: -2344019540979749074
+      UISheet_pause_118: -8415260080868272662
+      UISheet_pause_119: 4472807351090572341
+      UISheet_pause_12: -8927819099740212690
+      UISheet_pause_120: 5755104373831928197
+      UISheet_pause_121: 8326530881961208753
+      UISheet_pause_122: 373142228704716644
+      UISheet_pause_123: 3001104384783746369
+      UISheet_pause_124: 3315140453967403045
+      UISheet_pause_125: 7623254939378444642
+      UISheet_pause_126: -6021479830445966844
+      UISheet_pause_127: 7396068145151241360
+      UISheet_pause_128: -5612546548993207644
+      UISheet_pause_129: -508251963180986444
+      UISheet_pause_13: 4139901599688979558
+      UISheet_pause_130: 5889033452407853509
+      UISheet_pause_131: 7730775043042953385
+      UISheet_pause_132: 5967387424588405690
+      UISheet_pause_133: 5650476596997557755
+      UISheet_pause_134: 6833727890645260969
+      UISheet_pause_135: 4391208528060216251
+      UISheet_pause_136: -2287649658885174071
+      UISheet_pause_137: -668896488391902737
+      UISheet_pause_138: 416084815415260175
+      UISheet_pause_139: -1566861150440853770
+      UISheet_pause_14: 1071354213746127453
+      UISheet_pause_140: 1365099421904531748
+      UISheet_pause_141: 2784016994053284867
+      UISheet_pause_142: 8517895301240300378
+      UISheet_pause_143: 2775656424806518898
+      UISheet_pause_144: 7112350305388313153
+      UISheet_pause_145: 7914202089810660128
+      UISheet_pause_146: -5649407607847190153
+      UISheet_pause_147: -951000348831531213
+      UISheet_pause_148: 664810481583124844
+      UISheet_pause_149: 5145201216261190331
+      UISheet_pause_15: 731579895288891808
+      UISheet_pause_150: -8322482953892408485
+      UISheet_pause_151: 2993510197061831632
+      UISheet_pause_152: -4416909025857741706
+      UISheet_pause_153: 8610435778452620831
+      UISheet_pause_154: 546123429098564266
+      UISheet_pause_155: -9193681746771298639
+      UISheet_pause_156: 3275580188776247061
+      UISheet_pause_157: -6137861152861642803
+      UISheet_pause_158: 5038480470597581088
+      UISheet_pause_159: -2033963892875827253
+      UISheet_pause_16: -5619555268962736266
+      UISheet_pause_160: 5628104617991780725
+      UISheet_pause_161: 3231774361641299490
+      UISheet_pause_162: 5461638372513593031
+      UISheet_pause_163: 8476304658070548066
+      UISheet_pause_164: 1330817443800894579
+      UISheet_pause_165: 8962215716250836266
+      UISheet_pause_166: -6402200520154214467
+      UISheet_pause_167: -902037110139619106
+      UISheet_pause_168: 7060595969295806039
+      UISheet_pause_169: -1439254537358786425
+      UISheet_pause_17: -3545648447556321413
+      UISheet_pause_170: 1798604817008125144
+      UISheet_pause_171: -758506029209035949
+      UISheet_pause_172: 1994643225089826924
+      UISheet_pause_173: 3267889711959180265
+      UISheet_pause_174: 2668279647507253897
+      UISheet_pause_175: 7560274975818996547
+      UISheet_pause_176: -7524853498261781840
+      UISheet_pause_177: -3669344772003671463
+      UISheet_pause_178: 546974453285988931
+      UISheet_pause_179: -3642065259958620983
+      UISheet_pause_18: -6687607440610450527
+      UISheet_pause_180: -3630296792832456568
+      UISheet_pause_181: 6928312046595102932
+      UISheet_pause_182: -3279007733518045874
+      UISheet_pause_183: -5192389607501917820
+      UISheet_pause_184: 9205285115061290341
+      UISheet_pause_185: -475233043517533438
+      UISheet_pause_186: -7171196340803195499
+      UISheet_pause_187: -1532723774179096553
+      UISheet_pause_188: -2329583461462251269
+      UISheet_pause_189: 4925396534809618028
+      UISheet_pause_19: -7786787196722698999
+      UISheet_pause_190: -8358324062197852472
+      UISheet_pause_191: -1421567679247120999
+      UISheet_pause_192: -4752534513621585473
+      UISheet_pause_193: -304031841454967648
+      UISheet_pause_194: 6253399113126345885
+      UISheet_pause_195: -5664069418280201757
+      UISheet_pause_196: -1390621926869744420
+      UISheet_pause_197: 871082243280653393
+      UISheet_pause_198: 6587799322516607838
+      UISheet_pause_199: 3579956840872305269
+      UISheet_pause_2: 2707254632203354135
+      UISheet_pause_20: 7970977132962628405
+      UISheet_pause_200: 4479112701875319295
+      UISheet_pause_201: -4478665512273711049
+      UISheet_pause_202: -1952578819798875981
+      UISheet_pause_203: 5984734097994287918
+      UISheet_pause_204: -5961210661665614222
+      UISheet_pause_21: -2511430957449496413
+      UISheet_pause_22: 8936549596553995308
+      UISheet_pause_23: 1369971622271271358
+      UISheet_pause_24: 2477181517565423479
+      UISheet_pause_25: 8976962808637205299
+      UISheet_pause_26: -2428668621380208444
+      UISheet_pause_27: 68100926104983338
+      UISheet_pause_28: -6266868484028613386
+      UISheet_pause_29: -7478335208902013035
+      UISheet_pause_3: -5683212963970660668
+      UISheet_pause_30: -8336053426121258565
+      UISheet_pause_31: 3700240569735413088
+      UISheet_pause_32: -6696609316401169269
+      UISheet_pause_33: -6794848229160228765
+      UISheet_pause_34: 8173155701079055935
+      UISheet_pause_35: 8523262916361464618
+      UISheet_pause_36: 5638939863842452738
+      UISheet_pause_37: -4042849615872876075
+      UISheet_pause_38: 4801039483764243684
+      UISheet_pause_39: 4781091374062725324
+      UISheet_pause_4: 5319651855258994605
+      UISheet_pause_40: -5374772832622027231
+      UISheet_pause_41: 1442881529078120167
+      UISheet_pause_42: 8595464882838523784
+      UISheet_pause_43: 2244566948336964149
+      UISheet_pause_44: 3858225478635054131
+      UISheet_pause_45: -4180150538292833389
+      UISheet_pause_46: 6230232720575129707
+      UISheet_pause_47: -5031161568805302357
+      UISheet_pause_48: -826597700428441627
+      UISheet_pause_49: -4110636069347799212
+      UISheet_pause_5: 6485745410614289688
+      UISheet_pause_50: -4262322031452699169
+      UISheet_pause_51: -3861117289943687917
+      UISheet_pause_52: 6297583173643395915
+      UISheet_pause_53: -7507647571362033100
+      UISheet_pause_54: 7120740057983213266
+      UISheet_pause_55: 3558213523372602250
+      UISheet_pause_56: -487972757629614075
+      UISheet_pause_57: 8963694441308388239
+      UISheet_pause_58: -7998862186165708515
+      UISheet_pause_59: -5090943278327320811
+      UISheet_pause_6: 2905280719445687538
+      UISheet_pause_60: 50274192726293697
+      UISheet_pause_61: 1424438543813932817
+      UISheet_pause_62: -5030187319177452691
+      UISheet_pause_63: -1480256213655948389
+      UISheet_pause_64: 3782030174323923411
+      UISheet_pause_65: 4508794086161818139
+      UISheet_pause_66: -2196209241572846749
+      UISheet_pause_67: 7255126697649591085
+      UISheet_pause_68: 8091504839335002188
+      UISheet_pause_69: -6429313878518858086
+      UISheet_pause_7: 1456782063123175783
+      UISheet_pause_70: 1115302640352673938
+      UISheet_pause_71: 153797920679500733
+      UISheet_pause_72: -7587234439921725476
+      UISheet_pause_73: 5003714565736379905
+      UISheet_pause_74: -1544492584977008465
+      UISheet_pause_75: 7560187253215759706
+      UISheet_pause_76: -4906569401110274632
+      UISheet_pause_77: -2326450109832900812
+      UISheet_pause_78: -8904288869818138136
+      UISheet_pause_79: -4952141057728709250
+      UISheet_pause_8: -8287924976507072589
+      UISheet_pause_80: -4852106024996294054
+      UISheet_pause_81: -1238261496151748169
+      UISheet_pause_82: -2400105170909199104
+      UISheet_pause_83: -4551549043827187071
+      UISheet_pause_84: 65130131160292853
+      UISheet_pause_85: -1653237071455001977
+      UISheet_pause_86: 4673970614717939697
+      UISheet_pause_87: 3501159288926883503
+      UISheet_pause_88: -1387120636176008638
+      UISheet_pause_89: 1854704892016071982
+      UISheet_pause_9: -7760408073044309164
+      UISheet_pause_90: 9026390617817251767
+      UISheet_pause_91: 2414383723862065378
+      UISheet_pause_92: 7687755888660492483
+      UISheet_pause_93: -3908348938734476615
+      UISheet_pause_94: 4651040787786677045
+      UISheet_pause_95: -3725707978213645176
+      UISheet_pause_96: -1420559758740514588
+      UISheet_pause_97: 1617331158429394983
+      UISheet_pause_98: 1185578459926772858
+      UISheet_pause_99: -5832102456985382683
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

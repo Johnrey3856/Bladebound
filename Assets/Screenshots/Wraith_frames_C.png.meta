@@ -1,0 +1,5499 @@
+fileFormatVersion: 2
+guid: b1f76525707e3064f82ff30334a8ac13
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7404559161577187247
+    second: Wraith_frames_C_0
+  - first:
+      213: 7661349177092321626
+    second: Wraith_frames_C_1
+  - first:
+      213: -8593143071798767915
+    second: Wraith_frames_C_2
+  - first:
+      213: 7571141626818020686
+    second: Wraith_frames_C_3
+  - first:
+      213: -1025483787218937228
+    second: Wraith_frames_C_4
+  - first:
+      213: -2432626598310332927
+    second: Wraith_frames_C_5
+  - first:
+      213: -3813053810447552051
+    second: Wraith_frames_C_6
+  - first:
+      213: -7319775224720411855
+    second: Wraith_frames_C_7
+  - first:
+      213: -4492965346427977944
+    second: Wraith_frames_C_8
+  - first:
+      213: 5972486301153484206
+    second: Wraith_frames_C_9
+  - first:
+      213: 2980890753375404633
+    second: Wraith_frames_C_10
+  - first:
+      213: 5867120261551310172
+    second: Wraith_frames_C_11
+  - first:
+      213: 8254038706429435609
+    second: Wraith_frames_C_12
+  - first:
+      213: -7917703901769862098
+    second: Wraith_frames_C_13
+  - first:
+      213: -4493785473019621677
+    second: Wraith_frames_C_14
+  - first:
+      213: 7454336082012422037
+    second: Wraith_frames_C_15
+  - first:
+      213: 1076941693767662786
+    second: Wraith_frames_C_16
+  - first:
+      213: -3805975837006864703
+    second: Wraith_frames_C_17
+  - first:
+      213: 1731616916164509386
+    second: Wraith_frames_C_18
+  - first:
+      213: 9181992518662105298
+    second: Wraith_frames_C_19
+  - first:
+      213: -1851907988131648792
+    second: Wraith_frames_C_20
+  - first:
+      213: 6466466500212412808
+    second: Wraith_frames_C_21
+  - first:
+      213: -2684430637111004825
+    second: Wraith_frames_C_22
+  - first:
+      213: 8684293896670806795
+    second: Wraith_frames_C_23
+  - first:
+      213: -6173716873866752795
+    second: Wraith_frames_C_24
+  - first:
+      213: 3154120371075640419
+    second: Wraith_frames_C_25
+  - first:
+      213: 1779651445227891601
+    second: Wraith_frames_C_26
+  - first:
+      213: 4715888130967082590
+    second: Wraith_frames_C_27
+  - first:
+      213: -6350449160831398008
+    second: Wraith_frames_C_28
+  - first:
+      213: 452262929956194648
+    second: Wraith_frames_C_29
+  - first:
+      213: -5359503837552784879
+    second: Wraith_frames_C_30
+  - first:
+      213: -9046983161402583173
+    second: Wraith_frames_C_31
+  - first:
+      213: -3120397981681507554
+    second: Wraith_frames_C_32
+  - first:
+      213: -1948989714264127448
+    second: Wraith_frames_C_33
+  - first:
+      213: -5855247728254428789
+    second: Wraith_frames_C_34
+  - first:
+      213: -4695964748463366506
+    second: Wraith_frames_C_35
+  - first:
+      213: 3797030945919247067
+    second: Wraith_frames_C_36
+  - first:
+      213: -7855603938784403706
+    second: Wraith_frames_C_37
+  - first:
+      213: 8871812201716124265
+    second: Wraith_frames_C_38
+  - first:
+      213: 5461499711823105101
+    second: Wraith_frames_C_39
+  - first:
+      213: -5879551109301550385
+    second: Wraith_frames_C_40
+  - first:
+      213: 4930912893893075207
+    second: Wraith_frames_C_41
+  - first:
+      213: -8713581785240757610
+    second: Wraith_frames_C_42
+  - first:
+      213: 6480513498845129765
+    second: Wraith_frames_C_43
+  - first:
+      213: 7939443956616414861
+    second: Wraith_frames_C_44
+  - first:
+      213: 5326443654297125933
+    second: Wraith_frames_C_45
+  - first:
+      213: -5476512773649129361
+    second: Wraith_frames_C_46
+  - first:
+      213: 8523086651558998973
+    second: Wraith_frames_C_47
+  - first:
+      213: 3399267791416999552
+    second: Wraith_frames_C_48
+  - first:
+      213: -2770035624608019307
+    second: Wraith_frames_C_49
+  - first:
+      213: -2589623335511674835
+    second: Wraith_frames_C_50
+  - first:
+      213: 7699352607742592480
+    second: Wraith_frames_C_51
+  - first:
+      213: 3129893405342460717
+    second: Wraith_frames_C_52
+  - first:
+      213: -3659832401362228802
+    second: Wraith_frames_C_53
+  - first:
+      213: 6844681377574057327
+    second: Wraith_frames_C_54
+  - first:
+      213: -4787538612189234673
+    second: Wraith_frames_C_55
+  - first:
+      213: 7558192742005661288
+    second: Wraith_frames_C_56
+  - first:
+      213: 7423531728058668565
+    second: Wraith_frames_C_57
+  - first:
+      213: 4043592090739092959
+    second: Wraith_frames_C_58
+  - first:
+      213: 7489179765409699057
+    second: Wraith_frames_C_59
+  - first:
+      213: -2146043813216181100
+    second: Wraith_frames_C_60
+  - first:
+      213: -5697427060807676983
+    second: Wraith_frames_C_61
+  - first:
+      213: 7019572761664685182
+    second: Wraith_frames_C_62
+  - first:
+      213: -8432053749292910007
+    second: Wraith_frames_C_63
+  - first:
+      213: 1865821773801512065
+    second: Wraith_frames_C_64
+  - first:
+      213: 6217816901782705008
+    second: Wraith_frames_C_65
+  - first:
+      213: -9184345275722657785
+    second: Wraith_frames_C_66
+  - first:
+      213: -3525194473580676211
+    second: Wraith_frames_C_67
+  - first:
+      213: 4604498754722952296
+    second: Wraith_frames_C_68
+  - first:
+      213: 1248804107530509889
+    second: Wraith_frames_C_69
+  - first:
+      213: 7200051523228425524
+    second: Wraith_frames_C_70
+  - first:
+      213: -3239981792018957361
+    second: Wraith_frames_C_71
+  - first:
+      213: 2714187045378043741
+    second: Wraith_frames_C_72
+  - first:
+      213: -2744565378940731384
+    second: Wraith_frames_C_73
+  - first:
+      213: 8301633473923119116
+    second: Wraith_frames_C_74
+  - first:
+      213: -5273219663217867063
+    second: Wraith_frames_C_75
+  - first:
+      213: 5520417432786426430
+    second: Wraith_frames_C_76
+  - first:
+      213: 6729286009482560235
+    second: Wraith_frames_C_77
+  - first:
+      213: -8191527205697543992
+    second: Wraith_frames_C_78
+  - first:
+      213: -1406567870894436471
+    second: Wraith_frames_C_79
+  - first:
+      213: 5408053385210378883
+    second: Wraith_frames_C_80
+  - first:
+      213: 3827899090755450102
+    second: Wraith_frames_C_81
+  - first:
+      213: -465692945927586385
+    second: Wraith_frames_C_82
+  - first:
+      213: -6355043831161878753
+    second: Wraith_frames_C_83
+  - first:
+      213: -1897734195272490670
+    second: Wraith_frames_C_84
+  - first:
+      213: -8292895449808133020
+    second: Wraith_frames_C_85
+  - first:
+      213: -4866807522436478765
+    second: Wraith_frames_C_86
+  - first:
+      213: 2730266576391299934
+    second: Wraith_frames_C_87
+  - first:
+      213: -2465382222605292518
+    second: Wraith_frames_C_88
+  - first:
+      213: 1822084683945111748
+    second: Wraith_frames_C_89
+  - first:
+      213: -5343392550758335158
+    second: Wraith_frames_C_90
+  - first:
+      213: -1171084077511196585
+    second: Wraith_frames_C_91
+  - first:
+      213: -1698770981371126351
+    second: Wraith_frames_C_92
+  - first:
+      213: 3946700968077755382
+    second: Wraith_frames_C_93
+  - first:
+      213: 7164419471754762152
+    second: Wraith_frames_C_94
+  - first:
+      213: 4152954047315141349
+    second: Wraith_frames_C_95
+  - first:
+      213: -8294615070645741151
+    second: Wraith_frames_C_96
+  - first:
+      213: 4826584800739545791
+    second: Wraith_frames_C_97
+  - first:
+      213: 1077283512943881289
+    second: Wraith_frames_C_98
+  - first:
+      213: -6866581520726747925
+    second: Wraith_frames_C_99
+  - first:
+      213: 670937354641542882
+    second: Wraith_frames_C_100
+  - first:
+      213: 6123919379530574726
+    second: Wraith_frames_C_101
+  - first:
+      213: -1391916431374159965
+    second: Wraith_frames_C_102
+  - first:
+      213: 7923799342587521921
+    second: Wraith_frames_C_103
+  - first:
+      213: -141921009308669000
+    second: Wraith_frames_C_104
+  - first:
+      213: -4079475064347480104
+    second: Wraith_frames_C_105
+  - first:
+      213: -6729835313857590670
+    second: Wraith_frames_C_106
+  - first:
+      213: -3465175376520190900
+    second: Wraith_frames_C_107
+  - first:
+      213: -6418264006310254764
+    second: Wraith_frames_C_108
+  - first:
+      213: -3681901994723178533
+    second: Wraith_frames_C_109
+  - first:
+      213: 3836685092907555700
+    second: Wraith_frames_C_110
+  - first:
+      213: -3425946149308871695
+    second: Wraith_frames_C_111
+  - first:
+      213: -5164459249407952877
+    second: Wraith_frames_C_112
+  - first:
+      213: 6115283495583754289
+    second: Wraith_frames_C_113
+  - first:
+      213: 3170760093147906749
+    second: Wraith_frames_C_114
+  - first:
+      213: -4463447957760605738
+    second: Wraith_frames_C_115
+  - first:
+      213: -7440877082054227881
+    second: Wraith_frames_C_116
+  - first:
+      213: 6102677244249967280
+    second: Wraith_frames_C_117
+  - first:
+      213: 8502371353474761653
+    second: Wraith_frames_C_118
+  - first:
+      213: -3642266630507079286
+    second: Wraith_frames_C_119
+  - first:
+      213: 3318821010281357130
+    second: Wraith_frames_C_120
+  - first:
+      213: 4968588259451371904
+    second: Wraith_frames_C_121
+  - first:
+      213: 7851346232011907260
+    second: Wraith_frames_C_122
+  - first:
+      213: 2007588341535225540
+    second: Wraith_frames_C_123
+  - first:
+      213: -6613031145742720483
+    second: Wraith_frames_C_124
+  - first:
+      213: 3484885138457145405
+    second: Wraith_frames_C_125
+  - first:
+      213: -2823107627065434921
+    second: Wraith_frames_C_126
+  - first:
+      213: -3045440769740443032
+    second: Wraith_frames_C_127
+  - first:
+      213: 2423665363891894999
+    second: Wraith_frames_C_128
+  - first:
+      213: -6460254494048860579
+    second: Wraith_frames_C_129
+  - first:
+      213: 6279476463598919970
+    second: Wraith_frames_C_130
+  - first:
+      213: -7055875078549774051
+    second: Wraith_frames_C_131
+  - first:
+      213: 2294819286049165074
+    second: Wraith_frames_C_132
+  - first:
+      213: -462132027722333447
+    second: Wraith_frames_C_133
+  - first:
+      213: -8801753632426306028
+    second: Wraith_frames_C_134
+  - first:
+      213: -1205910969063668622
+    second: Wraith_frames_C_135
+  - first:
+      213: -2797863152210015326
+    second: Wraith_frames_C_136
+  - first:
+      213: 1845309611649163600
+    second: Wraith_frames_C_137
+  - first:
+      213: 1882741925528294806
+    second: Wraith_frames_C_138
+  - first:
+      213: -1522259297595659896
+    second: Wraith_frames_C_139
+  - first:
+      213: -6277764487239821765
+    second: Wraith_frames_C_140
+  - first:
+      213: -1416777602958287498
+    second: Wraith_frames_C_141
+  - first:
+      213: 4926226938186495349
+    second: Wraith_frames_C_142
+  - first:
+      213: -5258883331644124938
+    second: Wraith_frames_C_143
+  - first:
+      213: -1646580557801601382
+    second: Wraith_frames_C_144
+  - first:
+      213: 2961168151444785668
+    second: Wraith_frames_C_145
+  - first:
+      213: -3530468121718833231
+    second: Wraith_frames_C_146
+  - first:
+      213: 6926107720330672072
+    second: Wraith_frames_C_147
+  - first:
+      213: 4076356367952423089
+    second: Wraith_frames_C_148
+  - first:
+      213: 5732414622761360625
+    second: Wraith_frames_C_149
+  - first:
+      213: -6183601285937957507
+    second: Wraith_frames_C_150
+  - first:
+      213: 4162670082173658636
+    second: Wraith_frames_C_151
+  - first:
+      213: 8529907809235059784
+    second: Wraith_frames_C_152
+  - first:
+      213: 4299892717027364655
+    second: Wraith_frames_C_153
+  - first:
+      213: -1414257517108402570
+    second: Wraith_frames_C_154
+  - first:
+      213: 7979453748195366227
+    second: Wraith_frames_C_155
+  - first:
+      213: -3699834523254383292
+    second: Wraith_frames_C_156
+  - first:
+      213: 3992475100122458810
+    second: Wraith_frames_C_157
+  - first:
+      213: 380990743470051977
+    second: Wraith_frames_C_158
+  - first:
+      213: -6117349803949432824
+    second: Wraith_frames_C_159
+  - first:
+      213: -7380392901759415673
+    second: Wraith_frames_C_160
+  - first:
+      213: 8909380105094802040
+    second: Wraith_frames_C_161
+  - first:
+      213: 3228694998117490096
+    second: Wraith_frames_C_162
+  - first:
+      213: 2644696786099493150
+    second: Wraith_frames_C_163
+  - first:
+      213: -6205221536944158115
+    second: Wraith_frames_C_164
+  - first:
+      213: -8776424167589100746
+    second: Wraith_frames_C_165
+  - first:
+      213: 4677129808079817632
+    second: Wraith_frames_C_166
+  - first:
+      213: -8808415018310739970
+    second: Wraith_frames_C_167
+  - first:
+      213: 3085878414823990893
+    second: Wraith_frames_C_168
+  - first:
+      213: -9087142250428924874
+    second: Wraith_frames_C_169
+  - first:
+      213: -7741037367081264614
+    second: Wraith_frames_C_170
+  - first:
+      213: 8408856645445955360
+    second: Wraith_frames_C_171
+  - first:
+      213: -8955245029192146894
+    second: Wraith_frames_C_172
+  - first:
+      213: 2668556142487511940
+    second: Wraith_frames_C_173
+  - first:
+      213: 3182777928352276404
+    second: Wraith_frames_C_174
+  - first:
+      213: -8125849850909690099
+    second: Wraith_frames_C_175
+  - first:
+      213: -4770520970295986646
+    second: Wraith_frames_C_176
+  - first:
+      213: 395286376083135617
+    second: Wraith_frames_C_177
+  - first:
+      213: 7445384544496050662
+    second: Wraith_frames_C_178
+  - first:
+      213: 5208529289124626595
+    second: Wraith_frames_C_179
+  - first:
+      213: 632364742243182563
+    second: Wraith_frames_C_180
+  - first:
+      213: 5576601918035895568
+    second: Wraith_frames_C_181
+  - first:
+      213: 5031809839688241391
+    second: Wraith_frames_C_182
+  - first:
+      213: -9098676705556310009
+    second: Wraith_frames_C_183
+  - first:
+      213: 2453734452306890481
+    second: Wraith_frames_C_184
+  - first:
+      213: 9214310119342842036
+    second: Wraith_frames_C_185
+  - first:
+      213: -8557739647743461256
+    second: Wraith_frames_C_186
+  - first:
+      213: -1840279444742833205
+    second: Wraith_frames_C_187
+  - first:
+      213: 3842514477638328386
+    second: Wraith_frames_C_188
+  - first:
+      213: -5260891577694017207
+    second: Wraith_frames_C_189
+  - first:
+      213: -2512183381303269273
+    second: Wraith_frames_C_190
+  - first:
+      213: -5354682881812871452
+    second: Wraith_frames_C_191
+  - first:
+      213: 2224376549468795991
+    second: Wraith_frames_C_192
+  - first:
+      213: 3909756354572702521
+    second: Wraith_frames_C_193
+  - first:
+      213: 6441611894953849577
+    second: Wraith_frames_C_194
+  - first:
+      213: -7401627933159742433
+    second: Wraith_frames_C_195
+  - first:
+      213: -1519952903776963798
+    second: Wraith_frames_C_196
+  - first:
+      213: 5428363775008511234
+    second: Wraith_frames_C_197
+  - first:
+      213: -2531881925074570779
+    second: Wraith_frames_C_198
+  - first:
+      213: -2278600011258888966
+    second: Wraith_frames_C_199
+  - first:
+      213: 2448204288791503634
+    second: Wraith_frames_C_200
+  - first:
+      213: 6939454627980699667
+    second: Wraith_frames_C_201
+  - first:
+      213: -7714429240243443754
+    second: Wraith_frames_C_202
+  - first:
+      213: 5128287102294766693
+    second: Wraith_frames_C_203
+  - first:
+      213: -4316118204893161382
+    second: Wraith_frames_C_204
+  - first:
+      213: -7333867380005940786
+    second: Wraith_frames_C_205
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wraith_frames_C_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 434
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa72c20935742c660800000000000000
+      internalID: 7404559161577187247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 434
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51b1d82c74925a60800000000000000
+      internalID: 7661349177092321626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_2
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 434
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de435597e50fb880800000000000000
+      internalID: -8593143071798767915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_3
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 434
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4549aa2239121960800000000000000
+      internalID: 7571141626818020686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_4
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 434
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a94e3cdefb4c1f0800000000000000
+      internalID: -1025483787218937228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_5
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 421
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106bb885ff29d3ed0800000000000000
+      internalID: -2432626598310332927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_6
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 421
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1f2d603cf451bc0800000000000000
+      internalID: -3813053810447552051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_7
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 419
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133b5d6073fea6a90800000000000000
+      internalID: -7319775224720411855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_8
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 419
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f350a72d7c5a1c0800000000000000
+      internalID: -4492965346427977944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_9
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 417
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadd326b5a882e250800000000000000
+      internalID: 5972486301153484206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_10
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 420
+        width: 54
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9520035c8504e5920800000000000000
+      internalID: 2980890753375404633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_11
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c554344eac23c6150800000000000000
+      internalID: 5867120261551310172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_12
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de1d03c87c3c8270800000000000000
+      internalID: 8254038706429435609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_13
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 396
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24784a404aae1290800000000000000
+      internalID: -7917703901769862098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_14
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3decadfdbedd2a1c0800000000000000
+      internalID: -4493785473019621677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_15
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f3abcfb2f137760800000000000000
+      internalID: 7454336082012422037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_16
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 396
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc34dcb3c012fe00800000000000000
+      internalID: 1076941693767662786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_17
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce5c7324257e2bc0800000000000000
+      internalID: -3805975837006864703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_18
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 396
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acefa072960f70810800000000000000
+      internalID: 1731616916164509386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_19
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 396
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d826252c8dfc6f70800000000000000
+      internalID: 9181992518662105298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 396
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea64b22f73bc46e0800000000000000
+      internalID: -1851907988131648792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_21
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 396
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881df1965018db950800000000000000
+      internalID: 6466466500212412808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_22
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 396
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761b2daee8cfebad0800000000000000
+      internalID: -2684430637111004825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_23
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b030824a94fc48870800000000000000
+      internalID: 8684293896670806795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_24
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec4655863d825aa0800000000000000
+      internalID: -6173716873866752795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c69c824cfa5cb20800000000000000
+      internalID: 3154120371075640419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_26
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ba1d87f8792b810800000000000000
+      internalID: 1779651445227891601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_27
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 396
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5616cee443327140800000000000000
+      internalID: 4715888130967082590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_28
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f8774622caed7a0800000000000000
+      internalID: -6350449160831398008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_29
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 859cd151db2c64600800000000000000
+      internalID: 452262929956194648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_30
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ac256d7a73f95b0800000000000000
+      internalID: -5359503837552784879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_31
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7798a76fb8a27280800000000000000
+      internalID: -9046983161402583173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_32
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e132708719e12b4d0800000000000000
+      internalID: -3120397981681507554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_33
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828856a5e2cc3f4e0800000000000000
+      internalID: -1948989714264127448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_34
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b895b7da63bfdbea0800000000000000
+      internalID: -5855247728254428789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_35
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 396
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e951a01f494deb0800000000000000
+      internalID: -4695964748463366506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_36
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2aeac1783c1b430800000000000000
+      internalID: 3797030945919247067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_37
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f9894a6d94bf290800000000000000
+      internalID: -7855603938784403706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_38
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a044d41320f1b70800000000000000
+      internalID: 8871812201716124265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_39
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 396
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c4d183d052bcb40800000000000000
+      internalID: 5461499711823105101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_40
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2c353da63a76ea0800000000000000
+      internalID: -5879551109301550385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_41
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701e3e2e62f1e6440800000000000000
+      internalID: 4930912893893075207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_42
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 396
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a19696883231780800000000000000
+      internalID: -8713581785240757610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_43
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ca9c421b86fe950800000000000000
+      internalID: 6480513498845129765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_44
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 396
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d864e3ca6329e2e60800000000000000
+      internalID: 7939443956616414861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_45
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24838a68445be940800000000000000
+      internalID: 5326443654297125933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_46
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 396
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6021cee5a48ff3b0800000000000000
+      internalID: -5476512773649129361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_47
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db33c000726184670800000000000000
+      internalID: 8523086651558998973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_48
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 396
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e36d3db00ac2f20800000000000000
+      internalID: 3399267791416999552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_49
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 396
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ccf04964bde89d0800000000000000
+      internalID: -2770035624608019307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_50
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 396
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20b3c8fb4fcf0cd0800000000000000
+      internalID: -2589623335511674835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_51
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 356
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e589f0676899da60800000000000000
+      internalID: 7699352607742592480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_52
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 356
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b6642287d9f6b20800000000000000
+      internalID: 3129893405342460717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_53
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 356
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9e65352d9a53dc0800000000000000
+      internalID: -3659832401362228802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_54
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 356
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65780fb2713dfe50800000000000000
+      internalID: 6844681377574057327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_55
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 356
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a7ef76ffe3f8db0800000000000000
+      internalID: -4787538612189234673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_56
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 340
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ede2bf04814e860800000000000000
+      internalID: 7558192742005661288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_57
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 341
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51657cd66cea50760800000000000000
+      internalID: 7423531728058668565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_58
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 341
+        width: 62
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd25192599bd1830800000000000000
+      internalID: 4043592090739092959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_59
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 344
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4d9483159eee760800000000000000
+      internalID: 7489179765409699057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_60
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49423d8a588b732e0800000000000000
+      internalID: -2146043813216181100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_61
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 318
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb4cd2464caee0b0800000000000000
+      internalID: -5697427060807676983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_62
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 318
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7408064c388a6160800000000000000
+      internalID: 7019572761664685182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_63
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 318
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a356a3ac35bfa80800000000000000
+      internalID: -8432053749292910007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_64
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 318
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18cd0a9840bb4e910800000000000000
+      internalID: 1865821773801512065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_65
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 318
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0739d2d578f1a4650800000000000000
+      internalID: 6217816901782705008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_66
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 318
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700930ae1a6aa8080800000000000000
+      internalID: -9184345275722657785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_67
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bbd06bd4ef31fc0800000000000000
+      internalID: -3525194473580676211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_68
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8647df3c83776ef30800000000000000
+      internalID: 4604498754722952296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_69
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 318
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e976728b4a45110800000000000000
+      internalID: 1248804107530509889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_70
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 318
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d5a8e76b8bbe360800000000000000
+      internalID: 7200051523228425524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_71
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcbf9ffe9b54903d0800000000000000
+      internalID: -3239981792018957361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_72
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fa9b5ccbabaa520800000000000000
+      internalID: 2714187045378043741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_73
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8000765445859e9d0800000000000000
+      internalID: -2744565378940731384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_74
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 318
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08fdac19a3553370800000000000000
+      internalID: 8301633473923119116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_75
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 318
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c64b4fa7a2c1d6b0800000000000000
+      internalID: -5273219663217867063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_76
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 318
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3adb1d18667c9c40800000000000000
+      internalID: 5520417432786426430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_77
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 318
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2c63be8f9336d50800000000000000
+      internalID: 6729286009482560235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_78
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 318
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c023703869d15e80800000000000000
+      internalID: -8191527205697543992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_79
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 318
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f0cd649fdda7ce0800000000000000
+      internalID: -1406567870894436471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_80
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 318
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a30d796e34d0b40800000000000000
+      internalID: 5408053385210378883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_81
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 318
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4f48421fd6f1530800000000000000
+      internalID: 3827899090755450102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_82
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 318
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadb497abb68989f0800000000000000
+      internalID: -465692945927586385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_83
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 318
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f170f875e495ec7a0800000000000000
+      internalID: -6355043831161878753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_84
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 318
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251eba4ddc4e9a5e0800000000000000
+      internalID: -1897734195272490670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_85
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 278
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464abbaa687b9ec80800000000000000
+      internalID: -8292895449808133020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_86
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 278
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d889f20850a57cb0800000000000000
+      internalID: -4866807522436478765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_87
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 278
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53ece35cfad3e520800000000000000
+      internalID: 2730266576391299934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_88
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 278
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c6c024ee339cdd0800000000000000
+      internalID: -2465382222605292518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_89
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 270
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c07a31cd58594910800000000000000
+      internalID: 1822084683945111748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_90
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 270
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4db49c19c478d5b0800000000000000
+      internalID: -5343392550758335158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_91
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 273
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75044d57c397fbfe0800000000000000
+      internalID: -1171084077511196585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_92
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 273
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdd1acfac0cc68e0800000000000000
+      internalID: -1698770981371126351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_93
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 272
+        width: 48
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f307f4be9f75c630800000000000000
+      internalID: 3946700968077755382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_94
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 270
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a795d30d812d6360800000000000000
+      internalID: 7164419471754762152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_95
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e26db6e3b142a930800000000000000
+      internalID: 4152954047315141349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_96
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 240
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a91f8d3a8b93ec80800000000000000
+      internalID: -8294615070645741151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_97
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 240
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2516ecd497bf240800000000000000
+      internalID: 4826584800739545791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_98
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 240
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ca767b5a743fe00800000000000000
+      internalID: 1077283512943881289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_99
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 240
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be412d3dc7005b0a0800000000000000
+      internalID: -6866581520726747925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_100
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 240
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee03f128f5af4900800000000000000
+      internalID: 670937354641542882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_101
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 240
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68bec02da388cf450800000000000000
+      internalID: 6123919379530574726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_102
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afe9ee516beeace0800000000000000
+      internalID: -1391916431374159965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_103
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 240
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b276e158df6fd60800000000000000
+      internalID: 7923799342587521921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_104
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbedfd089bc70ef0800000000000000
+      internalID: -141921009308669000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_105
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 240
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df218ffa0bc267c0800000000000000
+      internalID: -4079475064347480104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_106
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a83a03072da92a0800000000000000
+      internalID: -6729835313857590670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_107
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c446516ba5939efc0800000000000000
+      internalID: -3465175376520190900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_108
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 240
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457a33544eebde6a0800000000000000
+      internalID: -6418264006310254764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_109
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 240
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd709b2b4a147ecc0800000000000000
+      internalID: -3681901994723178533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_110
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b9acda3c4ae3530800000000000000
+      internalID: 3836685092907555700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_111
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 240
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbc3dee0289470d0800000000000000
+      internalID: -3425946149308871695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_112
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318fe06dca72458b0800000000000000
+      internalID: -5164459249407952877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_113
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 240
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138241760f9ddd450800000000000000
+      internalID: 6115283495583754289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_114
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 240
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2c01c518dc00c20800000000000000
+      internalID: 3170760093147906749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_115
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 240
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d18c341bb5ae02c0800000000000000
+      internalID: -4463447957760605738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_116
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 240
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75800d2a7b1bcb890800000000000000
+      internalID: -7440877082054227881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_117
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 240
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba016ace9011b450800000000000000
+      internalID: 6102677244249967280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_118
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 240
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b30250d2bd7ef570800000000000000
+      internalID: 8502371353474761653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_119
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 240
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89dd5f0cc1147dc0800000000000000
+      internalID: -3642266630507079286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_120
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 240
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f5ceeff12de0e20800000000000000
+      internalID: 3318821010281357130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_121
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 200
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08186cf72b8f3f440800000000000000
+      internalID: 4968588259451371904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_122
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 200
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0ebafbcc595fc60800000000000000
+      internalID: 7851346232011907260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_123
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 200
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c63c60c5f26cdb10800000000000000
+      internalID: 2007588341535225540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_124
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 200
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d122965d53bc934a0800000000000000
+      internalID: -6613031145742720483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_125
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 193
+        width: 69
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30b6c8d19ccc5030800000000000000
+      internalID: 3484885138457145405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_126
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 198
+        width: 61
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc9116129e42d8d0800000000000000
+      internalID: -2823107627065434921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_127
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 193
+        width: 46
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862f02f51cb6cb5d0800000000000000
+      internalID: -3045440769740443032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_128
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 200
+        width: 66
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dab13daec692a120800000000000000
+      internalID: 2423665363891894999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_129
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56c89bf3c09856a0800000000000000
+      internalID: -6460254494048860579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_130
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 163
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2216d34d29e252750800000000000000
+      internalID: 6279476463598919970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_131
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 162
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11628beffe741e90800000000000000
+      internalID: -7055875078549774051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_132
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 162
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f0da07bf5d8df10800000000000000
+      internalID: 2294819286049165074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_133
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f287488e5d2699f0800000000000000
+      internalID: -462132027722333447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_134
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 163
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416d9ba74b3e9d580800000000000000
+      internalID: -8801753632426306028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_135
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 163
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2748632ec5eb34fe0800000000000000
+      internalID: -1205910969063668622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_136
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab0e5a694efb29d0800000000000000
+      internalID: -2797863152210015326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_137
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 163
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05166fe905bdb9910800000000000000
+      internalID: 1845309611649163600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_138
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 162
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69559da5ec7d02a10800000000000000
+      internalID: 1882741925528294806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_139
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 163
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88966ceeb39dfdae0800000000000000
+      internalID: -1522259297595659896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_140
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 163
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36128ab576e0e8a0800000000000000
+      internalID: -6277764487239821765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_141
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 163
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d11f9c648965ce0800000000000000
+      internalID: -1416777602958287498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_142
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575f09dcc497d5440800000000000000
+      internalID: 4926226938186495349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_143
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 162
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0112ef871b407b0800000000000000
+      internalID: -5258883331644124938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_144
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 162
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96cb26e4bb2629e0800000000000000
+      internalID: -1646580557801601382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_145
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a011baebe281920800000000000000
+      internalID: 2961168151444785668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_146
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 163
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfbb12d2f1410fc0800000000000000
+      internalID: -3530468121718833231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_147
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 162
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7766a864a7e1060800000000000000
+      internalID: 6926107720330672072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_148
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 162
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8a4b9e480229830800000000000000
+      internalID: 4076356367952423089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_149
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 123
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc12fe4ab0ad8f40800000000000000
+      internalID: 5732414622761360625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_150
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 123
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75f40f746f6f2aa0800000000000000
+      internalID: -6183601285937957507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_151
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 123
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c066b1d8266c4c930800000000000000
+      internalID: 4162670082173658636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_152
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 123
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844494885f1506670800000000000000
+      internalID: 8529907809235059784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_153
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 123
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f84b2f4a94cab30800000000000000
+      internalID: 4299892717027364655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_154
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 111
+        width: 61
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676e3dff74c8f5ce0800000000000000
+      internalID: -1414257517108402570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_155
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 112
+        width: 26
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35518d238e6bcbe60800000000000000
+      internalID: 7979453748195366227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_156
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 112
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d12b98a1c87acc0800000000000000
+      internalID: -3699834523254383292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_157
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 112
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba246553fe186730800000000000000
+      internalID: 3992475100122458810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_158
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 111
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9829e37001d894500800000000000000
+      internalID: 380990743470051977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_159
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 113
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800e9c0b3ceca1ba0800000000000000
+      internalID: -6117349803949432824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_160
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 120
+        width: 33
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ac0d342c3939990800000000000000
+      internalID: -7380392901759415673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_161
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 123
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aab1d600a74ab70800000000000000
+      internalID: 8909380105094802040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_162
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd9fd29ef0aecc20800000000000000
+      internalID: 3228694998117490096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_163
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 85
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19d31af6b9d3b420800000000000000
+      internalID: 2644696786099493150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_164
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 84
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a07d983ef92e9a0800000000000000
+      internalID: -6205221536944158115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_165
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 85
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633c2b418b0e33680800000000000000
+      internalID: -8776424167589100746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_166
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab0dfaa7c088e040800000000000000
+      internalID: 4677129808079817632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_167
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef75f57b53932c580800000000000000
+      internalID: -8808415018310739970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_168
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6621af811e33da20800000000000000
+      internalID: 3085878414823990893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_169
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 84
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c7dbbd44cf3e180800000000000000
+      internalID: -9087142250428924874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_170
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a9816478f429490800000000000000
+      internalID: -7741037367081264614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_171
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 85
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f2df6219242b470800000000000000
+      internalID: 8408856645445955360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_172
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2306b66c71498b380800000000000000
+      internalID: -8955245029192146894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_173
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 85
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483a7284cad980520800000000000000
+      internalID: 2668556142487511940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_174
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf146aa9af7b2c20800000000000000
+      internalID: 3182777928352276404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_175
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07fd5afc9e2b3f80800000000000000
+      internalID: -8125849850909690099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_176
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 85
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26b4fbe374bbcdb0800000000000000
+      internalID: -4770520970295986646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_177
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c9cfe5dd65c7500800000000000000
+      internalID: 395286376083135617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_178
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 85
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1eedebbc1535760800000000000000
+      internalID: 7445384544496050662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_179
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0cd70eac9684840800000000000000
+      internalID: 5208529289124626595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_180
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7e2e5f16c96c800800000000000000
+      internalID: 632364742243182563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_181
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015aa4af5e1146d40800000000000000
+      internalID: 5576601918035895568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_182
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0dee7b36494d540800000000000000
+      internalID: 5031809839688241391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_183
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708d13f3eb10bb180800000000000000
+      internalID: -9098676705556310009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_184
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fec3e2eb7a6d0220800000000000000
+      internalID: 2453734452306890481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_185
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 85
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0a7b9eb3ecfdf70800000000000000
+      internalID: 9214310119342842036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_186
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87879f7912dcc3980800000000000000
+      internalID: -8557739647743461256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_187
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb76a068930676e0800000000000000
+      internalID: -1840279444742833205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_188
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 240ade31f8a535530800000000000000
+      internalID: 3842514477638328386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_189
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 85
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94924b5cbfe8df6b0800000000000000
+      internalID: -5260891577694017207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_190
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76867ca568ee22dd0800000000000000
+      internalID: -2512183381303269273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_191
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 85
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6cda01a4850b5b0800000000000000
+      internalID: -5354682881812871452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_192
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754fbcdbfa29ede10800000000000000
+      internalID: 2224376549468795991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_193
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933d1a090be324630800000000000000
+      internalID: 3909756354572702521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_194
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2b7aba3e3356950800000000000000
+      internalID: 6441611894953849577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_195
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 84
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14a76c3c92284990800000000000000
+      internalID: -7401627933159742433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_196
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 84
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23fc0713ea08eae0800000000000000
+      internalID: -1519952903776963798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_197
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 85
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2051bf8b71c655b40800000000000000
+      internalID: 5428363775008511234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_198
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 84
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1b2babdc2fcdcd0800000000000000
+      internalID: -2531881925074570779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_199
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 84
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc76bfbc59c060e0800000000000000
+      internalID: -2278600011258888966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_200
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 84
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213610b54d4c9f120800000000000000
+      internalID: 2448204288791503634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_201
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 85
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318eab3a735ed4060800000000000000
+      internalID: 6939454627980699667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_202
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 84
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d727629a77d0f490800000000000000
+      internalID: -7714429240243443754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_203
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 85
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5643f7ed2f55b2740800000000000000
+      internalID: 5128287102294766693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_204
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 84
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a581fb44c511a14c0800000000000000
+      internalID: -4316118204893161382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wraith_frames_C_205
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 85
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1dbe0797ed83a90800000000000000
+      internalID: -7333867380005940786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wraith_frames_C_0: 7404559161577187247
+      Wraith_frames_C_1: 7661349177092321626
+      Wraith_frames_C_10: 2980890753375404633
+      Wraith_frames_C_100: 670937354641542882
+      Wraith_frames_C_101: 6123919379530574726
+      Wraith_frames_C_102: -1391916431374159965
+      Wraith_frames_C_103: 7923799342587521921
+      Wraith_frames_C_104: -141921009308669000
+      Wraith_frames_C_105: -4079475064347480104
+      Wraith_frames_C_106: -6729835313857590670
+      Wraith_frames_C_107: -3465175376520190900
+      Wraith_frames_C_108: -6418264006310254764
+      Wraith_frames_C_109: -3681901994723178533
+      Wraith_frames_C_11: 5867120261551310172
+      Wraith_frames_C_110: 3836685092907555700
+      Wraith_frames_C_111: -3425946149308871695
+      Wraith_frames_C_112: -5164459249407952877
+      Wraith_frames_C_113: 6115283495583754289
+      Wraith_frames_C_114: 3170760093147906749
+      Wraith_frames_C_115: -4463447957760605738
+      Wraith_frames_C_116: -7440877082054227881
+      Wraith_frames_C_117: 6102677244249967280
+      Wraith_frames_C_118: 8502371353474761653
+      Wraith_frames_C_119: -3642266630507079286
+      Wraith_frames_C_12: 8254038706429435609
+      Wraith_frames_C_120: 3318821010281357130
+      Wraith_frames_C_121: 4968588259451371904
+      Wraith_frames_C_122: 7851346232011907260
+      Wraith_frames_C_123: 2007588341535225540
+      Wraith_frames_C_124: -6613031145742720483
+      Wraith_frames_C_125: 3484885138457145405
+      Wraith_frames_C_126: -2823107627065434921
+      Wraith_frames_C_127: -3045440769740443032
+      Wraith_frames_C_128: 2423665363891894999
+      Wraith_frames_C_129: -6460254494048860579
+      Wraith_frames_C_13: -7917703901769862098
+      Wraith_frames_C_130: 6279476463598919970
+      Wraith_frames_C_131: -7055875078549774051
+      Wraith_frames_C_132: 2294819286049165074
+      Wraith_frames_C_133: -462132027722333447
+      Wraith_frames_C_134: -8801753632426306028
+      Wraith_frames_C_135: -1205910969063668622
+      Wraith_frames_C_136: -2797863152210015326
+      Wraith_frames_C_137: 1845309611649163600
+      Wraith_frames_C_138: 1882741925528294806
+      Wraith_frames_C_139: -1522259297595659896
+      Wraith_frames_C_14: -4493785473019621677
+      Wraith_frames_C_140: -6277764487239821765
+      Wraith_frames_C_141: -1416777602958287498
+      Wraith_frames_C_142: 4926226938186495349
+      Wraith_frames_C_143: -5258883331644124938
+      Wraith_frames_C_144: -1646580557801601382
+      Wraith_frames_C_145: 2961168151444785668
+      Wraith_frames_C_146: -3530468121718833231
+      Wraith_frames_C_147: 6926107720330672072
+      Wraith_frames_C_148: 4076356367952423089
+      Wraith_frames_C_149: 5732414622761360625
+      Wraith_frames_C_15: 7454336082012422037
+      Wraith_frames_C_150: -6183601285937957507
+      Wraith_frames_C_151: 4162670082173658636
+      Wraith_frames_C_152: 8529907809235059784
+      Wraith_frames_C_153: 4299892717027364655
+      Wraith_frames_C_154: -1414257517108402570
+      Wraith_frames_C_155: 7979453748195366227
+      Wraith_frames_C_156: -3699834523254383292
+      Wraith_frames_C_157: 3992475100122458810
+      Wraith_frames_C_158: 380990743470051977
+      Wraith_frames_C_159: -6117349803949432824
+      Wraith_frames_C_16: 1076941693767662786
+      Wraith_frames_C_160: -7380392901759415673
+      Wraith_frames_C_161: 8909380105094802040
+      Wraith_frames_C_162: 3228694998117490096
+      Wraith_frames_C_163: 2644696786099493150
+      Wraith_frames_C_164: -6205221536944158115
+      Wraith_frames_C_165: -8776424167589100746
+      Wraith_frames_C_166: 4677129808079817632
+      Wraith_frames_C_167: -8808415018310739970
+      Wraith_frames_C_168: 3085878414823990893
+      Wraith_frames_C_169: -9087142250428924874
+      Wraith_frames_C_17: -3805975837006864703
+      Wraith_frames_C_170: -7741037367081264614
+      Wraith_frames_C_171: 8408856645445955360
+      Wraith_frames_C_172: -8955245029192146894
+      Wraith_frames_C_173: 2668556142487511940
+      Wraith_frames_C_174: 3182777928352276404
+      Wraith_frames_C_175: -8125849850909690099
+      Wraith_frames_C_176: -4770520970295986646
+      Wraith_frames_C_177: 395286376083135617
+      Wraith_frames_C_178: 7445384544496050662
+      Wraith_frames_C_179: 5208529289124626595
+      Wraith_frames_C_18: 1731616916164509386
+      Wraith_frames_C_180: 632364742243182563
+      Wraith_frames_C_181: 5576601918035895568
+      Wraith_frames_C_182: 5031809839688241391
+      Wraith_frames_C_183: -9098676705556310009
+      Wraith_frames_C_184: 2453734452306890481
+      Wraith_frames_C_185: 9214310119342842036
+      Wraith_frames_C_186: -8557739647743461256
+      Wraith_frames_C_187: -1840279444742833205
+      Wraith_frames_C_188: 3842514477638328386
+      Wraith_frames_C_189: -5260891577694017207
+      Wraith_frames_C_19: 9181992518662105298
+      Wraith_frames_C_190: -2512183381303269273
+      Wraith_frames_C_191: -5354682881812871452
+      Wraith_frames_C_192: 2224376549468795991
+      Wraith_frames_C_193: 3909756354572702521
+      Wraith_frames_C_194: 6441611894953849577
+      Wraith_frames_C_195: -7401627933159742433
+      Wraith_frames_C_196: -1519952903776963798
+      Wraith_frames_C_197: 5428363775008511234
+      Wraith_frames_C_198: -2531881925074570779
+      Wraith_frames_C_199: -2278600011258888966
+      Wraith_frames_C_2: -8593143071798767915
+      Wraith_frames_C_20: -1851907988131648792
+      Wraith_frames_C_200: 2448204288791503634
+      Wraith_frames_C_201: 6939454627980699667
+      Wraith_frames_C_202: -7714429240243443754
+      Wraith_frames_C_203: 5128287102294766693
+      Wraith_frames_C_204: -4316118204893161382
+      Wraith_frames_C_205: -7333867380005940786
+      Wraith_frames_C_21: 6466466500212412808
+      Wraith_frames_C_22: -2684430637111004825
+      Wraith_frames_C_23: 8684293896670806795
+      Wraith_frames_C_24: -6173716873866752795
+      Wraith_frames_C_25: 3154120371075640419
+      Wraith_frames_C_26: 1779651445227891601
+      Wraith_frames_C_27: 4715888130967082590
+      Wraith_frames_C_28: -6350449160831398008
+      Wraith_frames_C_29: 452262929956194648
+      Wraith_frames_C_3: 7571141626818020686
+      Wraith_frames_C_30: -5359503837552784879
+      Wraith_frames_C_31: -9046983161402583173
+      Wraith_frames_C_32: -3120397981681507554
+      Wraith_frames_C_33: -1948989714264127448
+      Wraith_frames_C_34: -5855247728254428789
+      Wraith_frames_C_35: -4695964748463366506
+      Wraith_frames_C_36: 3797030945919247067
+      Wraith_frames_C_37: -7855603938784403706
+      Wraith_frames_C_38: 8871812201716124265
+      Wraith_frames_C_39: 5461499711823105101
+      Wraith_frames_C_4: -1025483787218937228
+      Wraith_frames_C_40: -5879551109301550385
+      Wraith_frames_C_41: 4930912893893075207
+      Wraith_frames_C_42: -8713581785240757610
+      Wraith_frames_C_43: 6480513498845129765
+      Wraith_frames_C_44: 7939443956616414861
+      Wraith_frames_C_45: 5326443654297125933
+      Wraith_frames_C_46: -5476512773649129361
+      Wraith_frames_C_47: 8523086651558998973
+      Wraith_frames_C_48: 3399267791416999552
+      Wraith_frames_C_49: -2770035624608019307
+      Wraith_frames_C_5: -2432626598310332927
+      Wraith_frames_C_50: -2589623335511674835
+      Wraith_frames_C_51: 7699352607742592480
+      Wraith_frames_C_52: 3129893405342460717
+      Wraith_frames_C_53: -3659832401362228802
+      Wraith_frames_C_54: 6844681377574057327
+      Wraith_frames_C_55: -4787538612189234673
+      Wraith_frames_C_56: 7558192742005661288
+      Wraith_frames_C_57: 7423531728058668565
+      Wraith_frames_C_58: 4043592090739092959
+      Wraith_frames_C_59: 7489179765409699057
+      Wraith_frames_C_6: -3813053810447552051
+      Wraith_frames_C_60: -2146043813216181100
+      Wraith_frames_C_61: -5697427060807676983
+      Wraith_frames_C_62: 7019572761664685182
+      Wraith_frames_C_63: -8432053749292910007
+      Wraith_frames_C_64: 1865821773801512065
+      Wraith_frames_C_65: 6217816901782705008
+      Wraith_frames_C_66: -9184345275722657785
+      Wraith_frames_C_67: -3525194473580676211
+      Wraith_frames_C_68: 4604498754722952296
+      Wraith_frames_C_69: 1248804107530509889
+      Wraith_frames_C_7: -7319775224720411855
+      Wraith_frames_C_70: 7200051523228425524
+      Wraith_frames_C_71: -3239981792018957361
+      Wraith_frames_C_72: 2714187045378043741
+      Wraith_frames_C_73: -2744565378940731384
+      Wraith_frames_C_74: 8301633473923119116
+      Wraith_frames_C_75: -5273219663217867063
+      Wraith_frames_C_76: 5520417432786426430
+      Wraith_frames_C_77: 6729286009482560235
+      Wraith_frames_C_78: -8191527205697543992
+      Wraith_frames_C_79: -1406567870894436471
+      Wraith_frames_C_8: -4492965346427977944
+      Wraith_frames_C_80: 5408053385210378883
+      Wraith_frames_C_81: 3827899090755450102
+      Wraith_frames_C_82: -465692945927586385
+      Wraith_frames_C_83: -6355043831161878753
+      Wraith_frames_C_84: -1897734195272490670
+      Wraith_frames_C_85: -8292895449808133020
+      Wraith_frames_C_86: -4866807522436478765
+      Wraith_frames_C_87: 2730266576391299934
+      Wraith_frames_C_88: -2465382222605292518
+      Wraith_frames_C_89: 1822084683945111748
+      Wraith_frames_C_9: 5972486301153484206
+      Wraith_frames_C_90: -5343392550758335158
+      Wraith_frames_C_91: -1171084077511196585
+      Wraith_frames_C_92: -1698770981371126351
+      Wraith_frames_C_93: 3946700968077755382
+      Wraith_frames_C_94: 7164419471754762152
+      Wraith_frames_C_95: 4152954047315141349
+      Wraith_frames_C_96: -8294615070645741151
+      Wraith_frames_C_97: 4826584800739545791
+      Wraith_frames_C_98: 1077283512943881289
+      Wraith_frames_C_99: -6866581520726747925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

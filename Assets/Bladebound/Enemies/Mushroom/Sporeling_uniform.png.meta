@@ -1,0 +1,1163 @@
+fileFormatVersion: 2
+guid: 364dac3a4f2f30844a288a2fe09ae19c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3342843397945459820
+    second: Sporeling_uniform_0
+  - first:
+      213: -5656120138783807963
+    second: Sporeling_uniform_1
+  - first:
+      213: -5788657069644503797
+    second: Sporeling_uniform_2
+  - first:
+      213: 1673584771215304354
+    second: Sporeling_uniform_3
+  - first:
+      213: 6466661977358339868
+    second: Sporeling_uniform_4
+  - first:
+      213: -6085653095135763035
+    second: Sporeling_uniform_5
+  - first:
+      213: 1312598021216659641
+    second: Sporeling_uniform_6
+  - first:
+      213: 8734518989080637236
+    second: Sporeling_uniform_7
+  - first:
+      213: 5780975587520314243
+    second: Sporeling_uniform_8
+  - first:
+      213: 2398246312680776110
+    second: Sporeling_uniform_9
+  - first:
+      213: -7350603545694040543
+    second: Sporeling_uniform_10
+  - first:
+      213: -6341045661346734913
+    second: Sporeling_uniform_11
+  - first:
+      213: -1145681626977649650
+    second: Sporeling_uniform_12
+  - first:
+      213: 7841783743808505497
+    second: Sporeling_uniform_13
+  - first:
+      213: -7028554707012332396
+    second: Sporeling_uniform_14
+  - first:
+      213: -4098485031417898224
+    second: Sporeling_uniform_15
+  - first:
+      213: 5509211133278814391
+    second: Sporeling_uniform_16
+  - first:
+      213: 5900043146683433880
+    second: Sporeling_uniform_17
+  - first:
+      213: 6009955018541788552
+    second: Sporeling_uniform_18
+  - first:
+      213: 1281549353778989322
+    second: Sporeling_uniform_19
+  - first:
+      213: -3169412870242119
+    second: Sporeling_uniform_20
+  - first:
+      213: 8249920166332401474
+    second: Sporeling_uniform_21
+  - first:
+      213: 4078878215201892721
+    second: Sporeling_uniform_22
+  - first:
+      213: -7323376051167469759
+    second: Sporeling_uniform_23
+  - first:
+      213: 3894474732264387071
+    second: Sporeling_uniform_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spo_idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4ec28275324fb42a86e0ff42cca3f6
+      internalID: -35240299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f018b29576b5641b1aa0923246952a
+      internalID: 1648422995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be92606ad9c41ee468abbdec1103e964
+      internalID: -1678690908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c4deb9f247fe4e47b890101bed48aa4
+      internalID: 1219641355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ff8cc3c4e2474c47a704fa4563e26bf
+      internalID: -1812303658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_5
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d02164acdde7da4e9ef00f7f9dd5850
+      internalID: 636494973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 785c971389971ff47ba3d9e20fc1d050
+      internalID: -1611759767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_idle_7
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 664
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa65ea964b33b3246b4769fabe3ee0c2
+      internalID: -1128836116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8949cb6bcddf5cf4ba9fdf6f9a15ad49
+      internalID: 32670676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f224a4ea6e904b45942fb2b9c165330
+      internalID: -476066942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026dfabf915ce914788afb9e1e4371b6
+      internalID: -1378911422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181470dbf9e57e247ac0b63634f50d82
+      internalID: -683848994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06729190461bac9499b7d1a86e2daacc
+      internalID: 1608235919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_5
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302ac23409f90e34ab756bf0f1fcb19d
+      internalID: 1849645267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cd74351f0e34a442aed4e3f124c23b0
+      internalID: -1121882022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_walk_7
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 498
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506a7187c54c8a746acac852a48799ca
+      internalID: -1294113746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 844e2455a47a22340a267bba4e4fc7a1
+      internalID: 91099337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb97f8d7f4f2b9439857bcb760252c9
+      internalID: 1514234858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48dc28bdfaa1b6c4bb0943c1f97c6b00
+      internalID: 173656046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba52bdc1dd51b5f4d90ca6754d98ae34
+      internalID: -1110196214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e739be671ea55244b8d671c86bc735c
+      internalID: -413994249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_5
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcc865710511e947a7e0e2268283d79
+      internalID: 1685570899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d0c407be222a8c4d8be2557d3d8940b
+      internalID: -140563152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_7
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee06646fd81294b48944a35ca371995b
+      internalID: -1778834119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_attack_8
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 332
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0eaf25e141b50944b48f437d4bc84cf
+      internalID: 2066275343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 166
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d2acbfdebf7a44aab77a60ff396571
+      internalID: 775776940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_hit_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 166
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fef63a4bbc3f2f54e9f5d38fbc38080e
+      internalID: -1411967971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_hit_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 166
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c35cb406dedc60f4e8c19c2b8d1b4229
+      internalID: -1794912290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_hit_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 166
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b68ef3857364444bcd1f0491c8764f
+      internalID: -678973459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_hit_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 166
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8ebbc23d236c84aaa6c59ff344b63b
+      internalID: -359522333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f01e3992da864a4cbc70766da6c3d0f
+      internalID: -1426110026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af3d730b08a01248b199357934d9387
+      internalID: 1124784769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_2
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5142a422079f6049ad1b1a4ba9e5a62
+      internalID: 1765194734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_3
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705175e3a6106884f84e7bcc4c067677
+      internalID: 1777203032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_4
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8f9a41184955b40b41ee73f65a861a
+      internalID: 1399924514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_5
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86b0006fa48fe94587dff80546ee2a0
+      internalID: 1440798236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35db1b05c7bd2dd4b891af39ce81ee36
+      internalID: 1855023651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_7
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbfaea4d60b087c429e91119268aaa28
+      internalID: 129017736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_8
+      rect:
+        serializedVersion: 2
+        x: 1264
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0de2c49655f5194fb3e3e7133b093c1
+      internalID: -1353903905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spo_death_9
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 0
+        width: 158
+        height: 166
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04819277}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451408310eb9752498d5e7b1d7598986
+      internalID: -1494119715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c8f12475c645a9d46933d619b48ae358
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spo_attack_0: 91099337
+      Spo_attack_1: 1514234858
+      Spo_attack_2: 173656046
+      Spo_attack_3: -1110196214
+      Spo_attack_4: -413994249
+      Spo_attack_5: 1685570899
+      Spo_attack_6: -140563152
+      Spo_attack_7: -1778834119
+      Spo_attack_8: 2066275343
+      Spo_death_0: -1426110026
+      Spo_death_1: 1124784769
+      Spo_death_2: 1765194734
+      Spo_death_3: 1777203032
+      Spo_death_4: 1399924514
+      Spo_death_5: 1440798236
+      Spo_death_6: 1855023651
+      Spo_death_7: 129017736
+      Spo_death_8: -1353903905
+      Spo_death_9: -1494119715
+      Spo_hit_0: 775776940
+      Spo_hit_1: -1411967971
+      Spo_hit_2: -1794912290
+      Spo_hit_3: -678973459
+      Spo_hit_4: -359522333
+      Spo_idle_0: -35240299
+      Spo_idle_1: 1648422995
+      Spo_idle_2: -1678690908
+      Spo_idle_3: 1219641355
+      Spo_idle_4: -1812303658
+      Spo_idle_5: 636494973
+      Spo_idle_6: -1611759767
+      Spo_idle_7: -1128836116
+      Spo_walk_0: 32670676
+      Spo_walk_1: -476066942
+      Spo_walk_2: -1378911422
+      Spo_walk_3: -683848994
+      Spo_walk_4: 1608235919
+      Spo_walk_5: 1849645267
+      Spo_walk_6: -1121882022
+      Spo_walk_7: -1294113746
+      Sporeling_uniform_0: -3342843397945459820
+      Sporeling_uniform_1: -5656120138783807963
+      Sporeling_uniform_10: -7350603545694040543
+      Sporeling_uniform_11: -6341045661346734913
+      Sporeling_uniform_12: -1145681626977649650
+      Sporeling_uniform_13: 7841783743808505497
+      Sporeling_uniform_14: -7028554707012332396
+      Sporeling_uniform_15: -4098485031417898224
+      Sporeling_uniform_16: 5509211133278814391
+      Sporeling_uniform_17: 5900043146683433880
+      Sporeling_uniform_18: 6009955018541788552
+      Sporeling_uniform_19: 1281549353778989322
+      Sporeling_uniform_2: -5788657069644503797
+      Sporeling_uniform_20: -3169412870242119
+      Sporeling_uniform_21: 8249920166332401474
+      Sporeling_uniform_22: 4078878215201892721
+      Sporeling_uniform_23: -7323376051167469759
+      Sporeling_uniform_24: 3894474732264387071
+      Sporeling_uniform_3: 1673584771215304354
+      Sporeling_uniform_4: 6466661977358339868
+      Sporeling_uniform_5: -6085653095135763035
+      Sporeling_uniform_6: 1312598021216659641
+      Sporeling_uniform_7: 8734518989080637236
+      Sporeling_uniform_8: 5780975587520314243
+      Sporeling_uniform_9: 2398246312680776110
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

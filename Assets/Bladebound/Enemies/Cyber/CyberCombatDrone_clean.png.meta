@@ -1,0 +1,4329 @@
+fileFormatVersion: 2
+guid: fd76be6c02e5ffb4baccc869b3cbad78
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -113533667618073456
+    second: CyberCombatDrone_clean_0
+  - first:
+      213: 6452593437825774984
+    second: CyberCombatDrone_clean_1
+  - first:
+      213: -6036061477905179814
+    second: CyberCombatDrone_clean_2
+  - first:
+      213: -1282171769432849714
+    second: CyberCombatDrone_clean_3
+  - first:
+      213: -267355146494477390
+    second: CyberCombatDrone_clean_4
+  - first:
+      213: -728026580497435587
+    second: CyberCombatDrone_clean_5
+  - first:
+      213: -1619224898168681638
+    second: CyberCombatDrone_clean_6
+  - first:
+      213: -1598746941023873208
+    second: CyberCombatDrone_clean_7
+  - first:
+      213: -5446986519260131124
+    second: CyberCombatDrone_clean_8
+  - first:
+      213: 4116574688483671327
+    second: CyberCombatDrone_clean_9
+  - first:
+      213: 8688909596099414706
+    second: CyberCombatDrone_clean_10
+  - first:
+      213: 3880579530051901050
+    second: CyberCombatDrone_clean_11
+  - first:
+      213: 5949638461353761912
+    second: CyberCombatDrone_clean_12
+  - first:
+      213: -5255164863364842633
+    second: CyberCombatDrone_clean_13
+  - first:
+      213: -8451566401612765821
+    second: CyberCombatDrone_clean_14
+  - first:
+      213: -7658895377529565887
+    second: CyberCombatDrone_clean_15
+  - first:
+      213: 1980367261242584734
+    second: CyberCombatDrone_clean_16
+  - first:
+      213: 2101840232259483950
+    second: CyberCombatDrone_clean_17
+  - first:
+      213: -7368842435606870860
+    second: CyberCombatDrone_clean_18
+  - first:
+      213: 5201498950528543189
+    second: CyberCombatDrone_clean_19
+  - first:
+      213: -5705195954955090658
+    second: CyberCombatDrone_clean_20
+  - first:
+      213: -4619469184173409251
+    second: CyberCombatDrone_clean_21
+  - first:
+      213: 616039205537318602
+    second: CyberCombatDrone_clean_22
+  - first:
+      213: 3483227868478520846
+    second: CyberCombatDrone_clean_23
+  - first:
+      213: -3311458255095506040
+    second: CyberCombatDrone_clean_24
+  - first:
+      213: -6689854409386924446
+    second: CyberCombatDrone_clean_25
+  - first:
+      213: 3937753754788638705
+    second: CyberCombatDrone_clean_26
+  - first:
+      213: 5037081615012328949
+    second: CyberCombatDrone_clean_27
+  - first:
+      213: -5547321694323058741
+    second: CyberCombatDrone_clean_28
+  - first:
+      213: -2834889067403369596
+    second: CyberCombatDrone_clean_29
+  - first:
+      213: 1657170403328041696
+    second: CyberCombatDrone_clean_30
+  - first:
+      213: -491964704294329187
+    second: CyberCombatDrone_clean_31
+  - first:
+      213: 8777291274660842969
+    second: CyberCombatDrone_clean_32
+  - first:
+      213: -2620815285595225310
+    second: CyberCombatDrone_clean_33
+  - first:
+      213: 6141944520811556561
+    second: CyberCombatDrone_clean_34
+  - first:
+      213: 8113148692285970233
+    second: CyberCombatDrone_clean_35
+  - first:
+      213: -5626946522824970812
+    second: CyberCombatDrone_clean_36
+  - first:
+      213: -9112263057082114313
+    second: CyberCombatDrone_clean_37
+  - first:
+      213: -3373841902962014312
+    second: CyberCombatDrone_clean_38
+  - first:
+      213: 6424309895624905381
+    second: CyberCombatDrone_clean_39
+  - first:
+      213: -2551446619589193074
+    second: CyberCombatDrone_clean_40
+  - first:
+      213: 8938574568661923960
+    second: CyberCombatDrone_clean_41
+  - first:
+      213: -3307030527550060973
+    second: CyberCombatDrone_clean_42
+  - first:
+      213: 5449752054065193611
+    second: CyberCombatDrone_clean_43
+  - first:
+      213: -2307790606229981499
+    second: CyberCombatDrone_clean_44
+  - first:
+      213: -7464526288695038480
+    second: CyberCombatDrone_clean_45
+  - first:
+      213: 4321300270803450729
+    second: CyberCombatDrone_clean_46
+  - first:
+      213: -4064891241342543412
+    second: CyberCombatDrone_clean_47
+  - first:
+      213: -6352624677996709657
+    second: CyberCombatDrone_clean_48
+  - first:
+      213: -1220525432552723604
+    second: CyberCombatDrone_clean_49
+  - first:
+      213: -7937067209199718145
+    second: CyberCombatDrone_clean_50
+  - first:
+      213: 6959199000732262832
+    second: CyberCombatDrone_clean_51
+  - first:
+      213: 8336460094567956548
+    second: CyberCombatDrone_clean_52
+  - first:
+      213: 8029986990376065999
+    second: CyberCombatDrone_clean_53
+  - first:
+      213: -3902253158386322134
+    second: CyberCombatDrone_clean_54
+  - first:
+      213: 1668206735598826152
+    second: CyberCombatDrone_clean_55
+  - first:
+      213: 1670829969647609750
+    second: CyberCombatDrone_clean_56
+  - first:
+      213: 7658357858393888787
+    second: CyberCombatDrone_clean_57
+  - first:
+      213: -562404396842011154
+    second: CyberCombatDrone_clean_58
+  - first:
+      213: 450467811238966314
+    second: CyberCombatDrone_clean_59
+  - first:
+      213: 4087969673992710788
+    second: CyberCombatDrone_clean_60
+  - first:
+      213: -7990538553168810766
+    second: CyberCombatDrone_clean_61
+  - first:
+      213: 6236035751229389071
+    second: CyberCombatDrone_clean_62
+  - first:
+      213: -2980495490899151159
+    second: CyberCombatDrone_clean_63
+  - first:
+      213: 1568786523946569064
+    second: CyberCombatDrone_clean_64
+  - first:
+      213: -16207704825243364
+    second: CyberCombatDrone_clean_65
+  - first:
+      213: -7382889827107418947
+    second: CyberCombatDrone_clean_66
+  - first:
+      213: -119130061601495196
+    second: CyberCombatDrone_clean_67
+  - first:
+      213: -39191328286456995
+    second: CyberCombatDrone_clean_68
+  - first:
+      213: 3460984254567151535
+    second: CyberCombatDrone_clean_69
+  - first:
+      213: 15702609023689724
+    second: CyberCombatDrone_clean_70
+  - first:
+      213: 5185178778161284839
+    second: CyberCombatDrone_clean_71
+  - first:
+      213: 1116750102784898144
+    second: CyberCombatDrone_clean_72
+  - first:
+      213: -2594311078943915825
+    second: CyberCombatDrone_clean_73
+  - first:
+      213: -4118061678318377124
+    second: CyberCombatDrone_clean_74
+  - first:
+      213: -2985105185833874882
+    second: CyberCombatDrone_clean_75
+  - first:
+      213: -1898380403945854596
+    second: CyberCombatDrone_clean_76
+  - first:
+      213: 3827001038782712324
+    second: CyberCombatDrone_clean_77
+  - first:
+      213: -648493568908982704
+    second: CyberCombatDrone_clean_78
+  - first:
+      213: -7035495323058173603
+    second: CyberCombatDrone_clean_79
+  - first:
+      213: -4248652204730686082
+    second: CyberCombatDrone_clean_80
+  - first:
+      213: -8287717827604074101
+    second: CyberCombatDrone_clean_81
+  - first:
+      213: 4661988028549552749
+    second: CyberCombatDrone_clean_82
+  - first:
+      213: -968086590055918751
+    second: CyberCombatDrone_clean_83
+  - first:
+      213: 2508473264280235042
+    second: CyberCombatDrone_clean_84
+  - first:
+      213: 8678867578639366282
+    second: CyberCombatDrone_clean_85
+  - first:
+      213: 8306813976643875540
+    second: CyberCombatDrone_clean_86
+  - first:
+      213: -1689276139810792536
+    second: CyberCombatDrone_clean_87
+  - first:
+      213: 4670194341976973400
+    second: CyberCombatDrone_clean_88
+  - first:
+      213: 5370823791700709704
+    second: CyberCombatDrone_clean_89
+  - first:
+      213: -1613021344324528468
+    second: CyberCombatDrone_clean_90
+  - first:
+      213: 5108703026894547426
+    second: CyberCombatDrone_clean_91
+  - first:
+      213: 7006913632166285427
+    second: CyberCombatDrone_clean_92
+  - first:
+      213: 4539155157815010094
+    second: CyberCombatDrone_clean_93
+  - first:
+      213: -518565917787696120
+    second: CyberCombatDrone_clean_94
+  - first:
+      213: 423576047975912060
+    second: CyberCombatDrone_clean_95
+  - first:
+      213: 8879567656592668968
+    second: CyberCombatDrone_clean_96
+  - first:
+      213: 2104611229570221839
+    second: CyberCombatDrone_clean_97
+  - first:
+      213: -6114674418546416122
+    second: CyberCombatDrone_clean_98
+  - first:
+      213: -6293520378568998450
+    second: CyberCombatDrone_clean_99
+  - first:
+      213: -403925413680292294
+    second: CyberCombatDrone_clean_100
+  - first:
+      213: -5674966399686390041
+    second: CyberCombatDrone_clean_101
+  - first:
+      213: 8682734079816490648
+    second: CyberCombatDrone_clean_102
+  - first:
+      213: 2182550269675390588
+    second: CyberCombatDrone_clean_103
+  - first:
+      213: 7215692537942570506
+    second: CyberCombatDrone_clean_104
+  - first:
+      213: -7136957570817091165
+    second: CyberCombatDrone_clean_105
+  - first:
+      213: -3505997839151133007
+    second: CyberCombatDrone_clean_106
+  - first:
+      213: 7135702897839640898
+    second: CyberCombatDrone_clean_107
+  - first:
+      213: 1558795945492542810
+    second: CyberCombatDrone_clean_108
+  - first:
+      213: -4778535788216624663
+    second: CyberCombatDrone_clean_109
+  - first:
+      213: -3359710090140125946
+    second: CyberCombatDrone_clean_110
+  - first:
+      213: -8972345298444457977
+    second: CyberCombatDrone_clean_111
+  - first:
+      213: -1866280324634304094
+    second: CyberCombatDrone_clean_112
+  - first:
+      213: -218720555261825650
+    second: CyberCombatDrone_clean_113
+  - first:
+      213: -1811971641934855780
+    second: CyberCombatDrone_clean_114
+  - first:
+      213: -2966805159485382301
+    second: CyberCombatDrone_clean_115
+  - first:
+      213: 1126323957018955184
+    second: CyberCombatDrone_clean_116
+  - first:
+      213: -7285721883936184369
+    second: CyberCombatDrone_clean_117
+  - first:
+      213: 2854692936801855024
+    second: CyberCombatDrone_clean_118
+  - first:
+      213: 5750733111568441519
+    second: CyberCombatDrone_clean_119
+  - first:
+      213: -8489426349684995885
+    second: CyberCombatDrone_clean_120
+  - first:
+      213: 4154834327823811175
+    second: CyberCombatDrone_clean_121
+  - first:
+      213: 1573293700956564630
+    second: CyberCombatDrone_clean_122
+  - first:
+      213: -8898480417588283645
+    second: CyberCombatDrone_clean_123
+  - first:
+      213: 3117744699049272833
+    second: CyberCombatDrone_clean_124
+  - first:
+      213: -4963779168326816352
+    second: CyberCombatDrone_clean_125
+  - first:
+      213: -294326631463404964
+    second: CyberCombatDrone_clean_126
+  - first:
+      213: -6431697451885135427
+    second: CyberCombatDrone_clean_127
+  - first:
+      213: 2147931476822655694
+    second: CyberCombatDrone_clean_128
+  - first:
+      213: 4937390026102848770
+    second: CyberCombatDrone_clean_129
+  - first:
+      213: 1141680031533058516
+    second: CyberCombatDrone_clean_130
+  - first:
+      213: 8670038610717931231
+    second: CyberCombatDrone_clean_131
+  - first:
+      213: -7399097066648263544
+    second: CyberCombatDrone_clean_132
+  - first:
+      213: -4834063238153664709
+    second: CyberCombatDrone_clean_133
+  - first:
+      213: -7952308205169437666
+    second: CyberCombatDrone_clean_134
+  - first:
+      213: 1612792676420260727
+    second: CyberCombatDrone_clean_135
+  - first:
+      213: 986388261575451605
+    second: CyberCombatDrone_clean_136
+  - first:
+      213: -7838864308368157208
+    second: CyberCombatDrone_clean_137
+  - first:
+      213: 7352096170112912301
+    second: CyberCombatDrone_clean_138
+  - first:
+      213: -305396395247900828
+    second: CyberCombatDrone_clean_139
+  - first:
+      213: 1823895413177448989
+    second: CyberCombatDrone_clean_140
+  - first:
+      213: 8578410891442888174
+    second: CyberCombatDrone_clean_141
+  - first:
+      213: -8756482838243975376
+    second: CyberCombatDrone_clean_142
+  - first:
+      213: 3357845703394436353
+    second: CyberCombatDrone_clean_143
+  - first:
+      213: -2307764341479854163
+    second: CyberCombatDrone_clean_144
+  - first:
+      213: 4580792954639310005
+    second: CyberCombatDrone_clean_145
+  - first:
+      213: 3537587662921137926
+    second: CyberCombatDrone_clean_146
+  - first:
+      213: 6017828070905288161
+    second: CyberCombatDrone_clean_147
+  - first:
+      213: -3843832287267969898
+    second: CyberCombatDrone_clean_148
+  - first:
+      213: 5840786980333912307
+    second: CyberCombatDrone_clean_149
+  - first:
+      213: 3055374442480141573
+    second: CyberCombatDrone_clean_150
+  - first:
+      213: 3155572631770671818
+    second: CyberCombatDrone_clean_151
+  - first:
+      213: 2795023637805157310
+    second: CyberCombatDrone_clean_152
+  - first:
+      213: -8920538262926657103
+    second: CyberCombatDrone_clean_153
+  - first:
+      213: 8536558044633014666
+    second: CyberCombatDrone_clean_154
+  - first:
+      213: -3582680698813773969
+    second: CyberCombatDrone_clean_155
+  - first:
+      213: 8459244472958631956
+    second: CyberCombatDrone_clean_156
+  - first:
+      213: 7441652074932825783
+    second: CyberCombatDrone_clean_157
+  - first:
+      213: -6400255903400155093
+    second: CyberCombatDrone_clean_158
+  - first:
+      213: 1657131511101360941
+    second: CyberCombatDrone_clean_159
+  - first:
+      213: 3330560126683268816
+    second: CyberCombatDrone_clean_160
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 982
+        width: 165
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094d3971bb5ac6ef0800000000000000
+      internalID: -113533667618073456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_1
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 982
+        width: 156
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8853f9d5b873c8950800000000000000
+      internalID: 6452593437825774984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_2
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 855
+        width: 123
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bda07f01a9b3ca0800000000000000
+      internalID: -6036061477905179814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_3
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 855
+        width: 115
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2cbe5a19fc43ee0800000000000000
+      internalID: -1282171769432849714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 855
+        width: 115
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbf25829e92a4cf0800000000000000
+      internalID: -267355146494477390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_5
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 855
+        width: 120
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34786aaea785e5f0800000000000000
+      internalID: -728026580497435587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_6
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 855
+        width: 119
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b003db88b5789e0800000000000000
+      internalID: -1619224898168681638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_7
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 855
+        width: 117
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847978ea02c10d9e0800000000000000
+      internalID: -1598746941023873208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_8
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 844
+        width: 146
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0982fbe9a6864b0800000000000000
+      internalID: -5446986519260131124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_9
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 850
+        width: 107
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dfe6e5ed2012930800000000000000
+      internalID: 4116574688483671327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_10
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 857
+        width: 94
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba0df8ed35359870800000000000000
+      internalID: 8688909596099414706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_11
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 848
+        width: 101
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76556bb5869ad530800000000000000
+      internalID: 3880579530051901050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_12
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 849
+        width: 107
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c1ef678ac519250800000000000000
+      internalID: 5949638461353761912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_13
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 849
+        width: 95
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b360b5667e117b0800000000000000
+      internalID: -5255164863364842633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_14
+      rect:
+        serializedVersion: 2
+        x: 1412
+        y: 849
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385ae34d22106ba80800000000000000
+      internalID: -8451566401612765821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_15
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 849
+        width: 96
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d08729b3326b590800000000000000
+      internalID: -7658895377529565887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_16
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 844
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e6d2b188dab7b10800000000000000
+      internalID: 1980367261242584734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_17
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 782
+        width: 167
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2973722e8c3b2d10800000000000000
+      internalID: 2101840232259483950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_18
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 782
+        width: 152
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b404dbb8dc9cb990800000000000000
+      internalID: -7368842435606870860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_19
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 667
+        width: 118
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d922dd9cbf6f2840800000000000000
+      internalID: 5201498950528543189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_20
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 669
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1508e2a18213d0b0800000000000000
+      internalID: -5705195954955090658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_21
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 669
+        width: 113
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cfa72804954efb0800000000000000
+      internalID: -4619469184173409251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_22
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 668
+        width: 113
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac604cdb46c9c8800800000000000000
+      internalID: 616039205537318602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_23
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 703
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e376c9a49e65030800000000000000
+      internalID: 3483227868478520846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_24
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 708
+        width: 79
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b5f7803465b02d0800000000000000
+      internalID: -3311458255095506040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_25
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 737
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2666969ebdcd823a0800000000000000
+      internalID: -6689854409386924446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_26
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 665
+        width: 119
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff23274d26b5a630800000000000000
+      internalID: 3937753754788638705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_27
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 673
+        width: 99
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5f57f8a0f47e540800000000000000
+      internalID: 5037081615012328949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_28
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 671
+        width: 96
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc75e0b5f44f303b0800000000000000
+      internalID: -5547321694323058741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_29
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 672
+        width: 93
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483a8cfb96378a8d0800000000000000
+      internalID: -2834889067403369596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_30
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 671
+        width: 99
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2a8a6a3b37ff610800000000000000
+      internalID: 1657170403328041696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_31
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 676
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94a18e35b03c29f0800000000000000
+      internalID: -491964704294329187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_32
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 716
+        width: 85
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd8b4409e33fc970800000000000000
+      internalID: 8777291274660842969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_33
+      rect:
+        serializedVersion: 2
+        x: 1417
+        y: 675
+        width: 100
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223ce28226ef0abd0800000000000000
+      internalID: -2620815285595225310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_34
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 681
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de212110029c3550800000000000000
+      internalID: 6141944520811556561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_35
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 591
+        width: 184
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93751a510c1b79070800000000000000
+      internalID: 8113148692285970233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_36
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 592
+        width: 111
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cde5e843f119e1b0800000000000000
+      internalID: -5626946522824970812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_37
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 477
+        width: 110
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe94b6470dba8180800000000000000
+      internalID: -9112263057082114313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_38
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 480
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8970f952aa4bd21d0800000000000000
+      internalID: -3373841902962014312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_39
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 482
+        width: 110
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2dfb700dbb72950800000000000000
+      internalID: 6424309895624905381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_40
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 478
+        width: 105
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82d30051d0779cd0800000000000000
+      internalID: -2551446619589193074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_41
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 568
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8783f6b26323c0c70800000000000000
+      internalID: 8938574568661923960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_42
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 479
+        width: 116
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3568100b1411b12d0800000000000000
+      internalID: -3307030527550060973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_43
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 477
+        width: 115
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82e2808e9861ab40800000000000000
+      internalID: 5449752054065193611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_44
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 476
+        width: 107
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6bdabbba419ffd0800000000000000
+      internalID: -2307790606229981499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_45
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 505
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd64c1a3eca86890800000000000000
+      internalID: -7464526288695038480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_46
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 482
+        width: 307
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bf90973b758fb30800000000000000
+      internalID: 4321300270803450729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_47
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 512
+        width: 56
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc95e25e3fa9697c0800000000000000
+      internalID: -4064891241342543412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_48
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 479
+        width: 100
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e830a45381f6d7a0800000000000000
+      internalID: -6352624677996709657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_49
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 407
+        width: 113
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b6d51f592df0fe0800000000000000
+      internalID: -1220525432552723604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_50
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 401
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff0ff35fc6fd9d190800000000000000
+      internalID: -7937067209199718145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_51
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 410
+        width: 143
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b166e7ae9a049060800000000000000
+      internalID: 6959199000732262832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_52
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 410
+        width: 190
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44041fc994e01b370800000000000000
+      internalID: 8336460094567956548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_53
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 386
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb9f508f9e307f60800000000000000
+      internalID: 8029986990376065999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_54
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 390
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25bcbe6d6968d9c0800000000000000
+      internalID: -3902253158386322134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_55
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 264
+        width: 125
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2384fff29a62710800000000000000
+      internalID: 1668206735598826152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_56
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 393
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6972ce4410bff2710800000000000000
+      internalID: 1670829969647609750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_57
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 389
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318936085e3f74a60800000000000000
+      internalID: 7658357858393888787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_58
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 339
+        width: 151
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee53d1a4e20f138f0800000000000000
+      internalID: -562404396842011154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_59
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 330
+        width: 216
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2475af6612604600800000000000000
+      internalID: 450467811238966314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_60
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 353
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48aa7ee62c26bb830800000000000000
+      internalID: 4087969673992710788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_61
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 262
+        width: 113
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc2f468587eb1190800000000000000
+      internalID: -7990538553168810766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_62
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 377
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09f9aec979da8650800000000000000
+      internalID: 6236035751229389071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_63
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 255
+        width: 115
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c67d42742723a6d0800000000000000
+      internalID: -2980495490899151159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_64
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 368
+        width: 120
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d4140280375c510800000000000000
+      internalID: 1568786523946569064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_65
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 274
+        width: 102
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c195447ad2b66cff0800000000000000
+      internalID: -16207704825243364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_66
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 349
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcca6781d4ba8990800000000000000
+      internalID: -7382889827107418947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_67
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 353
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4672c2417d3c85ef0800000000000000
+      internalID: -119130061601495196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_68
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 366
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c53fc1b3c47ff0800000000000000
+      internalID: -39191328286456995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_69
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 363
+        width: 48
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7f1baa7d2e70030800000000000000
+      internalID: 3460984254567151535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_70
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 273
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf367e09079c73000800000000000000
+      internalID: 15702609023689724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_71
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 339
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6823160a475f740800000000000000
+      internalID: 5185178778161284839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_72
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 327
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064ff5b3d4e7f7f00800000000000000
+      internalID: 1116750102784898144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_73
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 344
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc000b6a1d72ffbd0800000000000000
+      internalID: -2594311078943915825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_74
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 333
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c572fa4d8b4b9d6c0800000000000000
+      internalID: -4118061678318377124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_75
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 340
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a023536a6c296d0800000000000000
+      internalID: -2985105185833874882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_76
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 312
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ae36a41997a5e0800000000000000
+      internalID: -1898380403945854596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_77
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 332
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ac1bf1b2d3c1530800000000000000
+      internalID: 3827001038782712324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_78
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 339
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0560e02f8861007f0800000000000000
+      internalID: -648493568908982704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_79
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 343
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5902328746ec5e90800000000000000
+      internalID: -7035495323058173603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_80
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 337
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75e8d28451c905c0800000000000000
+      internalID: -4248652204730686082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_81
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 329
+        width: 124
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81bcf6cb8c1cfc80800000000000000
+      internalID: -8287717827604074101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_82
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 321
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ad1d46965b2b040800000000000000
+      internalID: 4661988028549552749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_83
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 310
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163d5ef106aa092f0800000000000000
+      internalID: -968086590055918751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_84
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 314
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cecf5b423efc220800000000000000
+      internalID: 2508473264280235042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_85
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 290
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8834758418817870800000000000000
+      internalID: 8678867578639366282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_86
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 293
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2bb15ec4bb74370800000000000000
+      internalID: 8306813976643875540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_87
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 311
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abd80f0d4c7e88e0800000000000000
+      internalID: -1689276139810792536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_88
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 304
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850a391a20ddfc040800000000000000
+      internalID: 4670194341976973400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_89
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 303
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841998f58cff88a40800000000000000
+      internalID: 5370823791700709704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_90
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 305
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6d96c22a56d99e0800000000000000
+      internalID: -1613021344324528468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_91
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 295
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9230df552c5e640800000000000000
+      internalID: 5108703026894547426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_92
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 301
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3701d1103de8d3160800000000000000
+      internalID: 7006913632166285427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_93
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 301
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2322f901915efe30800000000000000
+      internalID: 4539155157815010094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_94
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 301
+        width: 33
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804d3a59b0fadc8f0800000000000000
+      internalID: -518565917787696120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_95
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 283
+        width: 137
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72d7f2eb28d0e500800000000000000
+      internalID: 423576047975912060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_96
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 259
+        width: 107
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829f04adcbf8a3b70800000000000000
+      internalID: 8879567656592668968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_97
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 296
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07c4d833c4153d10800000000000000
+      internalID: 2104611229570221839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_98
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 266
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6066f556300542ba0800000000000000
+      internalID: -6114674418546416122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_99
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 283
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec186b86f8ce8a8a0800000000000000
+      internalID: -6293520378568998450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_100
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 285
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e55d1f9f7f46af0800000000000000
+      internalID: -403925413680292294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_101
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 289
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee4a6270287e31b0800000000000000
+      internalID: -5674966399686390041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_102
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 275
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ed3aa74a44f7870800000000000000
+      internalID: 8682734079816490648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_103
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 275
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c764f6818e9f94e10800000000000000
+      internalID: 2182550269675390588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_104
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 242
+        width: 191
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06f084022a432460800000000000000
+      internalID: 7215692537942570506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_105
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 257
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9996e07ee64fc90800000000000000
+      internalID: -7136957570817091165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_106
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 260
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be0c167a81385fc0800000000000000
+      internalID: -3505997839151133007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_107
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 257
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2411570aafb170360800000000000000
+      internalID: 7135702897839640898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_108
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 254
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55f66057a4f1a510800000000000000
+      internalID: 1558795945492542810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_109
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 257
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e95bd4b40b3fadb0800000000000000
+      internalID: -4778535788216624663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_110
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 252
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605f6e83979ef51d0800000000000000
+      internalID: -3359710090140125946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_111
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 255
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70862141d73db7380800000000000000
+      internalID: -8972345298444457977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_112
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 235
+        width: 137
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a12fd6cee3a916e0800000000000000
+      internalID: -1866280324634304094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_113
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 184
+        width: 113
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8dea8650d2f6fcf0800000000000000
+      internalID: -218720555261825650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_114
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 71
+        width: 128
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91446354659ad6e0800000000000000
+      internalID: -1811971641934855780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_115
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 81
+        width: 69
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361e31f1d6ac3d6d0800000000000000
+      internalID: -2966805159485382301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_116
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 79
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd8020eba181af00800000000000000
+      internalID: 1126323957018955184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_117
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 166
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7a1b74c8ae3ea90800000000000000
+      internalID: -7285721883936184369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_118
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 156
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03624e8e918ed9720800000000000000
+      internalID: 2854692936801855024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_119
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 162
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa02d19db45becf40800000000000000
+      internalID: 5750733111568441519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_120
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 80
+        width: 92
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d84f20c6bf7f2a80800000000000000
+      internalID: -8489426349684995885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_121
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 132
+        width: 282
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7628982decfe8a930800000000000000
+      internalID: 4154834327823811175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_122
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 74
+        width: 84
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c20ec094675d510800000000000000
+      internalID: 1573293700956564630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_123
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 81
+        width: 63
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30771e4d43f328480800000000000000
+      internalID: -8898480417588283645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_124
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 85
+        width: 67
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10660370944744b20800000000000000
+      internalID: 3117744699049272833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_125
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 91
+        width: 50
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad6568452d1d1bb0800000000000000
+      internalID: -4963779168326816352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_126
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 139
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5abfa3fc775aebf0800000000000000
+      internalID: -294326631463404964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_127
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 141
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9f99d7e350eb6a0800000000000000
+      internalID: -6431697451885135427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_128
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 130
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec205e54c4cfecd10800000000000000
+      internalID: 2147931476822655694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_129
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 129
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dba6fb112258440800000000000000
+      internalID: 4937390026102848770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_130
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 120
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d94fa690ff08df00800000000000000
+      internalID: 1141680031533058516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_131
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 128
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd673cc3e2a225870800000000000000
+      internalID: 8670038610717931231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_132
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 116
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884abc38b60215990800000000000000
+      internalID: -7399097066648263544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_133
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 94
+        width: 54
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37831cc815f9ecb0800000000000000
+      internalID: -4834063238153664709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_134
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 71
+        width: 48
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14937e02d9b3a190800000000000000
+      internalID: -7952308205169437666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_135
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 72
+        width: 52
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773916ee46ac16610800000000000000
+      internalID: 1612792676420260727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_136
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 99
+        width: 40
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3e1d5d5ea50bd00800000000000000
+      internalID: 986388261575451605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_137
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 103
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e55a319172c63390800000000000000
+      internalID: -7838864308368157208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_138
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 113
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab071e7384e70660800000000000000
+      internalID: 7352096170112912301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_139
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 116
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4676099b89303cbf0800000000000000
+      internalID: -305396395247900828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_140
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 92
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1af7e10737cf4910800000000000000
+      internalID: 1823895413177448989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_141
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 80
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed9bc16143ac0770800000000000000
+      internalID: 8578410891442888174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_142
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 110
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03fd9a0a049ba7680800000000000000
+      internalID: -8756482838243975376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_143
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 113
+        width: 200
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105a56960e6799e20800000000000000
+      internalID: 3357845703394436353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_144
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 82
+        width: 109
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafa7c8fe8c29ffd0800000000000000
+      internalID: -2307764341479854163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_145
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 85
+        width: 14
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc53e21cee329f30800000000000000
+      internalID: 4580792954639310005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_146
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 105
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ff73a8c39081130800000000000000
+      internalID: 3537587662921137926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_147
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 97
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e51fa52fbe938350800000000000000
+      internalID: 6017828070905288161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_148
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 94
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694273576e6f7aac0800000000000000
+      internalID: -3843832287267969898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_149
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 85
+        width: 167
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0878310d4ae0150800000000000000
+      internalID: 5840786980333912307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_150
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 70
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50506db0eded66a20800000000000000
+      internalID: 3055374442480141573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_151
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 81
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaa2a3f698dacb20800000000000000
+      internalID: 3155572631770671818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_152
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 35
+        width: 132
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb423e903be9c620800000000000000
+      internalID: 2795023637805157310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_153
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 35
+        width: 121
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9f9f086b1e33480800000000000000
+      internalID: -8920538262926657103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_154
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 35
+        width: 119
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81aade1052f77670800000000000000
+      internalID: 8536558044633014666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_155
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 35
+        width: 100
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f678e83e2e2c74ec0800000000000000
+      internalID: -3582680698813773969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_156
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 35
+        width: 88
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410c2e67706456570800000000000000
+      internalID: 8459244472958631956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_157
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 34
+        width: 116
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be6b64722f064760800000000000000
+      internalID: 7441652074932825783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_158
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 34
+        width: 94
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28ac367a29bd27a0800000000000000
+      internalID: -6400255903400155093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_159
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 34
+        width: 129
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b8d4954505ff610800000000000000
+      internalID: 1657131511101360941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CyberCombatDrone_clean_160
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 34
+        width: 104
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d649060ac6883e20800000000000000
+      internalID: 3330560126683268816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CyberCombatDrone_clean_0: -113533667618073456
+      CyberCombatDrone_clean_1: 6452593437825774984
+      CyberCombatDrone_clean_10: 8688909596099414706
+      CyberCombatDrone_clean_100: -403925413680292294
+      CyberCombatDrone_clean_101: -5674966399686390041
+      CyberCombatDrone_clean_102: 8682734079816490648
+      CyberCombatDrone_clean_103: 2182550269675390588
+      CyberCombatDrone_clean_104: 7215692537942570506
+      CyberCombatDrone_clean_105: -7136957570817091165
+      CyberCombatDrone_clean_106: -3505997839151133007
+      CyberCombatDrone_clean_107: 7135702897839640898
+      CyberCombatDrone_clean_108: 1558795945492542810
+      CyberCombatDrone_clean_109: -4778535788216624663
+      CyberCombatDrone_clean_11: 3880579530051901050
+      CyberCombatDrone_clean_110: -3359710090140125946
+      CyberCombatDrone_clean_111: -8972345298444457977
+      CyberCombatDrone_clean_112: -1866280324634304094
+      CyberCombatDrone_clean_113: -218720555261825650
+      CyberCombatDrone_clean_114: -1811971641934855780
+      CyberCombatDrone_clean_115: -2966805159485382301
+      CyberCombatDrone_clean_116: 1126323957018955184
+      CyberCombatDrone_clean_117: -7285721883936184369
+      CyberCombatDrone_clean_118: 2854692936801855024
+      CyberCombatDrone_clean_119: 5750733111568441519
+      CyberCombatDrone_clean_12: 5949638461353761912
+      CyberCombatDrone_clean_120: -8489426349684995885
+      CyberCombatDrone_clean_121: 4154834327823811175
+      CyberCombatDrone_clean_122: 1573293700956564630
+      CyberCombatDrone_clean_123: -8898480417588283645
+      CyberCombatDrone_clean_124: 3117744699049272833
+      CyberCombatDrone_clean_125: -4963779168326816352
+      CyberCombatDrone_clean_126: -294326631463404964
+      CyberCombatDrone_clean_127: -6431697451885135427
+      CyberCombatDrone_clean_128: 2147931476822655694
+      CyberCombatDrone_clean_129: 4937390026102848770
+      CyberCombatDrone_clean_13: -5255164863364842633
+      CyberCombatDrone_clean_130: 1141680031533058516
+      CyberCombatDrone_clean_131: 8670038610717931231
+      CyberCombatDrone_clean_132: -7399097066648263544
+      CyberCombatDrone_clean_133: -4834063238153664709
+      CyberCombatDrone_clean_134: -7952308205169437666
+      CyberCombatDrone_clean_135: 1612792676420260727
+      CyberCombatDrone_clean_136: 986388261575451605
+      CyberCombatDrone_clean_137: -7838864308368157208
+      CyberCombatDrone_clean_138: 7352096170112912301
+      CyberCombatDrone_clean_139: -305396395247900828
+      CyberCombatDrone_clean_14: -8451566401612765821
+      CyberCombatDrone_clean_140: 1823895413177448989
+      CyberCombatDrone_clean_141: 8578410891442888174
+      CyberCombatDrone_clean_142: -8756482838243975376
+      CyberCombatDrone_clean_143: 3357845703394436353
+      CyberCombatDrone_clean_144: -2307764341479854163
+      CyberCombatDrone_clean_145: 4580792954639310005
+      CyberCombatDrone_clean_146: 3537587662921137926
+      CyberCombatDrone_clean_147: 6017828070905288161
+      CyberCombatDrone_clean_148: -3843832287267969898
+      CyberCombatDrone_clean_149: 5840786980333912307
+      CyberCombatDrone_clean_15: -7658895377529565887
+      CyberCombatDrone_clean_150: 3055374442480141573
+      CyberCombatDrone_clean_151: 3155572631770671818
+      CyberCombatDrone_clean_152: 2795023637805157310
+      CyberCombatDrone_clean_153: -8920538262926657103
+      CyberCombatDrone_clean_154: 8536558044633014666
+      CyberCombatDrone_clean_155: -3582680698813773969
+      CyberCombatDrone_clean_156: 8459244472958631956
+      CyberCombatDrone_clean_157: 7441652074932825783
+      CyberCombatDrone_clean_158: -6400255903400155093
+      CyberCombatDrone_clean_159: 1657131511101360941
+      CyberCombatDrone_clean_16: 1980367261242584734
+      CyberCombatDrone_clean_160: 3330560126683268816
+      CyberCombatDrone_clean_17: 2101840232259483950
+      CyberCombatDrone_clean_18: -7368842435606870860
+      CyberCombatDrone_clean_19: 5201498950528543189
+      CyberCombatDrone_clean_2: -6036061477905179814
+      CyberCombatDrone_clean_20: -5705195954955090658
+      CyberCombatDrone_clean_21: -4619469184173409251
+      CyberCombatDrone_clean_22: 616039205537318602
+      CyberCombatDrone_clean_23: 3483227868478520846
+      CyberCombatDrone_clean_24: -3311458255095506040
+      CyberCombatDrone_clean_25: -6689854409386924446
+      CyberCombatDrone_clean_26: 3937753754788638705
+      CyberCombatDrone_clean_27: 5037081615012328949
+      CyberCombatDrone_clean_28: -5547321694323058741
+      CyberCombatDrone_clean_29: -2834889067403369596
+      CyberCombatDrone_clean_3: -1282171769432849714
+      CyberCombatDrone_clean_30: 1657170403328041696
+      CyberCombatDrone_clean_31: -491964704294329187
+      CyberCombatDrone_clean_32: 8777291274660842969
+      CyberCombatDrone_clean_33: -2620815285595225310
+      CyberCombatDrone_clean_34: 6141944520811556561
+      CyberCombatDrone_clean_35: 8113148692285970233
+      CyberCombatDrone_clean_36: -5626946522824970812
+      CyberCombatDrone_clean_37: -9112263057082114313
+      CyberCombatDrone_clean_38: -3373841902962014312
+      CyberCombatDrone_clean_39: 6424309895624905381
+      CyberCombatDrone_clean_4: -267355146494477390
+      CyberCombatDrone_clean_40: -2551446619589193074
+      CyberCombatDrone_clean_41: 8938574568661923960
+      CyberCombatDrone_clean_42: -3307030527550060973
+      CyberCombatDrone_clean_43: 5449752054065193611
+      CyberCombatDrone_clean_44: -2307790606229981499
+      CyberCombatDrone_clean_45: -7464526288695038480
+      CyberCombatDrone_clean_46: 4321300270803450729
+      CyberCombatDrone_clean_47: -4064891241342543412
+      CyberCombatDrone_clean_48: -6352624677996709657
+      CyberCombatDrone_clean_49: -1220525432552723604
+      CyberCombatDrone_clean_5: -728026580497435587
+      CyberCombatDrone_clean_50: -7937067209199718145
+      CyberCombatDrone_clean_51: 6959199000732262832
+      CyberCombatDrone_clean_52: 8336460094567956548
+      CyberCombatDrone_clean_53: 8029986990376065999
+      CyberCombatDrone_clean_54: -3902253158386322134
+      CyberCombatDrone_clean_55: 1668206735598826152
+      CyberCombatDrone_clean_56: 1670829969647609750
+      CyberCombatDrone_clean_57: 7658357858393888787
+      CyberCombatDrone_clean_58: -562404396842011154
+      CyberCombatDrone_clean_59: 450467811238966314
+      CyberCombatDrone_clean_6: -1619224898168681638
+      CyberCombatDrone_clean_60: 4087969673992710788
+      CyberCombatDrone_clean_61: -7990538553168810766
+      CyberCombatDrone_clean_62: 6236035751229389071
+      CyberCombatDrone_clean_63: -2980495490899151159
+      CyberCombatDrone_clean_64: 1568786523946569064
+      CyberCombatDrone_clean_65: -16207704825243364
+      CyberCombatDrone_clean_66: -7382889827107418947
+      CyberCombatDrone_clean_67: -119130061601495196
+      CyberCombatDrone_clean_68: -39191328286456995
+      CyberCombatDrone_clean_69: 3460984254567151535
+      CyberCombatDrone_clean_7: -1598746941023873208
+      CyberCombatDrone_clean_70: 15702609023689724
+      CyberCombatDrone_clean_71: 5185178778161284839
+      CyberCombatDrone_clean_72: 1116750102784898144
+      CyberCombatDrone_clean_73: -2594311078943915825
+      CyberCombatDrone_clean_74: -4118061678318377124
+      CyberCombatDrone_clean_75: -2985105185833874882
+      CyberCombatDrone_clean_76: -1898380403945854596
+      CyberCombatDrone_clean_77: 3827001038782712324
+      CyberCombatDrone_clean_78: -648493568908982704
+      CyberCombatDrone_clean_79: -7035495323058173603
+      CyberCombatDrone_clean_8: -5446986519260131124
+      CyberCombatDrone_clean_80: -4248652204730686082
+      CyberCombatDrone_clean_81: -8287717827604074101
+      CyberCombatDrone_clean_82: 4661988028549552749
+      CyberCombatDrone_clean_83: -968086590055918751
+      CyberCombatDrone_clean_84: 2508473264280235042
+      CyberCombatDrone_clean_85: 8678867578639366282
+      CyberCombatDrone_clean_86: 8306813976643875540
+      CyberCombatDrone_clean_87: -1689276139810792536
+      CyberCombatDrone_clean_88: 4670194341976973400
+      CyberCombatDrone_clean_89: 5370823791700709704
+      CyberCombatDrone_clean_9: 4116574688483671327
+      CyberCombatDrone_clean_90: -1613021344324528468
+      CyberCombatDrone_clean_91: 5108703026894547426
+      CyberCombatDrone_clean_92: 7006913632166285427
+      CyberCombatDrone_clean_93: 4539155157815010094
+      CyberCombatDrone_clean_94: -518565917787696120
+      CyberCombatDrone_clean_95: 423576047975912060
+      CyberCombatDrone_clean_96: 8879567656592668968
+      CyberCombatDrone_clean_97: 2104611229570221839
+      CyberCombatDrone_clean_98: -6114674418546416122
+      CyberCombatDrone_clean_99: -6293520378568998450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

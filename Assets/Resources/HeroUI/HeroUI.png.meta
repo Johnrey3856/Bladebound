@@ -1,0 +1,675 @@
+fileFormatVersion: 2
+guid: be8cdbea4e303fc41b4c9f5ee28ffe67
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3343605147089880197
+    second: HeroUI_0
+  - first:
+      213: -455610509392226864
+    second: HeroUI_1
+  - first:
+      213: 1536201337239438028
+    second: HeroUI_2
+  - first:
+      213: -3343110306008397011
+    second: HeroUI_3
+  - first:
+      213: 772571454537192156
+    second: HeroUI_4
+  - first:
+      213: -4361899954617863462
+    second: HeroUI_5
+  - first:
+      213: 8245178253857256627
+    second: HeroUI_6
+  - first:
+      213: -298997307816828179
+    second: HeroUI_7
+  - first:
+      213: 2394521172206273423
+    second: HeroUI_8
+  - first:
+      213: -4125249612325776753
+    second: HeroUI_9
+  - first:
+      213: 1559690081466926750
+    second: HeroUI_10
+  - first:
+      213: -6733515130811302736
+    second: HeroUI_11
+  - first:
+      213: -3738916110144879485
+    second: HeroUI_12
+  - first:
+      213: 2757718996428859712
+    second: HeroUI_13
+  - first:
+      213: 6168709923913469102
+    second: HeroUI_14
+  - first:
+      213: -7112397401632320711
+    second: HeroUI_15
+  - first:
+      213: 3422699954190114296
+    second: HeroUI_16
+  - first:
+      213: -3959223515038182760
+    second: HeroUI_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CardBlue
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 588
+        width: 272
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c9fee9730d56ce498ce5f1b3ef8255d
+      internalID: -1551937900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardBlueSel
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 588
+        width: 310
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166c45e4ae59d3345be48f722f798263
+      internalID: -294820124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardRed
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 588
+        width: 292
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8267461cb4ca04a418f2a280b79f90c5
+      internalID: -529944747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardPurple
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 588
+        width: 300
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b91ba9f122d2b4d9f14d463b3ba3cb
+      internalID: -646711386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardLocked
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 588
+        width: 268
+        height: 380
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d46fe210ab06b1d4e8fe0c4c5c5f6bab
+      internalID: 1209670688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FigBlue
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 356
+        width: 300
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 767a66d9a22b1ec4ca1e7ef415db9376
+      internalID: -1818617492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FigRed
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 362
+        width: 299
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94172fb44d4a7444fb8280beafd69eb4
+      internalID: -1664446256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FigPurple
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 360
+        width: 307
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1feea17bbaa14e84cad82a67156ed41b
+      internalID: -333039525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FigLocked
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 347
+        width: 262
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef9d5daccbfd364083a3f87450d98d0
+      internalID: 929841181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconBlue
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 194
+        width: 153
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2150979851a1b548a32e407e71e19af
+      internalID: 1676066552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconRed
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 189
+        width: 158
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d01571bf636a8e44fb808d7c0d63b6c2
+      internalID: -810780820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconPurple
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 189
+        width: 158
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda64e0d7e8764342a8516743aa1a2ec
+      internalID: 980454071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IconLocked
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 189
+        width: 156
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7fdd74b365276945b4680c07b90e4b8
+      internalID: -962460266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrowL
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 187
+        width: 121
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fdee8d745e48b4581674541a7a10f2
+      internalID: -17534641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ArrowR
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 188
+        width: 121
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070cbbda81e7b9b4da16093f52681a5d
+      internalID: -1138684604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PedBlue
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 244
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a3a063b3b9373348ab0e807ba87599e
+      internalID: 1044510226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PedBlueGlow
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 28
+        width: 296
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fde4b6d798845943a1bc29d1803fe3a
+      internalID: -2069734175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PedRed
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 28
+        width: 252
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a7bd5e8aed9764ca1f103f4e6f5511
+      internalID: 933417855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PedPurple
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 28
+        width: 252
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f8de540dae2634a822f3a2a9c8273a
+      internalID: -1162076434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PedLocked
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 22
+        width: 248
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8726cf2391d708b408a25a16c1e265d2
+      internalID: -1847710155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b6587f0f8bad5ae47b74c5a5984d7887
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ArrowL: -17534641
+      ArrowR: -1138684604
+      CardBlue: -1551937900
+      CardBlueSel: -294820124
+      CardLocked: 1209670688
+      CardPurple: -646711386
+      CardRed: -529944747
+      FigBlue: -1818617492
+      FigLocked: 929841181
+      FigPurple: -333039525
+      FigRed: -1664446256
+      HeroUI_0: 3343605147089880197
+      HeroUI_1: -455610509392226864
+      HeroUI_10: 1559690081466926750
+      HeroUI_11: -6733515130811302736
+      HeroUI_12: -3738916110144879485
+      HeroUI_13: 2757718996428859712
+      HeroUI_14: 6168709923913469102
+      HeroUI_15: -7112397401632320711
+      HeroUI_16: 3422699954190114296
+      HeroUI_17: -3959223515038182760
+      HeroUI_2: 1536201337239438028
+      HeroUI_3: -3343110306008397011
+      HeroUI_4: 772571454537192156
+      HeroUI_5: -4361899954617863462
+      HeroUI_6: 8245178253857256627
+      HeroUI_7: -298997307816828179
+      HeroUI_8: 2394521172206273423
+      HeroUI_9: -4125249612325776753
+      IconBlue: 1676066552
+      IconLocked: -962460266
+      IconPurple: 980454071
+      IconRed: -810780820
+      PedBlue: 1044510226
+      PedBlueGlow: -2069734175
+      PedLocked: -1847710155
+      PedPurple: -1162076434
+      PedRed: 933417855
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1053 @@
+fileFormatVersion: 2
+guid: 9f97c642623eb3c42967b858b21da7cf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7077516339094096894
+    second: Sandstalker_sheet_0
+  - first:
+      213: -4124197356145478153
+    second: Sandstalker_sheet_1
+  - first:
+      213: 5143733235092749242
+    second: Sandstalker_sheet_2
+  - first:
+      213: -7243407295327978298
+    second: Sandstalker_sheet_3
+  - first:
+      213: -2155875123499824433
+    second: Sandstalker_sheet_4
+  - first:
+      213: 7410190346745136789
+    second: Sandstalker_sheet_5
+  - first:
+      213: -2141676134946509715
+    second: Sandstalker_sheet_6
+  - first:
+      213: -8405322405636983178
+    second: Sandstalker_sheet_7
+  - first:
+      213: 537758073113966842
+    second: Sandstalker_sheet_8
+  - first:
+      213: 8718530230835395292
+    second: Sandstalker_sheet_9
+  - first:
+      213: 8808845188809739905
+    second: Sandstalker_sheet_10
+  - first:
+      213: 3511873732388188882
+    second: Sandstalker_sheet_11
+  - first:
+      213: 4537279929014584143
+    second: Sandstalker_sheet_12
+  - first:
+      213: -3627434701357481514
+    second: Sandstalker_sheet_13
+  - first:
+      213: 8517557011027027660
+    second: Sandstalker_sheet_14
+  - first:
+      213: -7167350815307342906
+    second: Sandstalker_sheet_15
+  - first:
+      213: -4440728711795664523
+    second: Sandstalker_sheet_16
+  - first:
+      213: 5944173070626868845
+    second: Sandstalker_sheet_17
+  - first:
+      213: 7824228336639301503
+    second: Sandstalker_sheet_18
+  - first:
+      213: 3647308309254662245
+    second: Sandstalker_sheet_19
+  - first:
+      213: -3368255931797788550
+    second: Sandstalker_sheet_20
+  - first:
+      213: -1631668620312300671
+    second: Sandstalker_sheet_21
+  - first:
+      213: 5744006926647133791
+    second: Sandstalker_sheet_22
+  - first:
+      213: 252717959863094068
+    second: Sandstalker_sheet_23
+  - first:
+      213: 4815820081390691008
+    second: Sandstalker_sheet_24
+  - first:
+      213: 2067253567456837166
+    second: Sandstalker_sheet_25
+  - first:
+      213: -5168366183043199290
+    second: Sandstalker_sheet_26
+  - first:
+      213: -6544833675792621222
+    second: Sandstalker_sheet_27
+  - first:
+      213: 2478821439426737393
+    second: Sandstalker_sheet_28
+  - first:
+      213: -2551052001352355975
+    second: Sandstalker_sheet_29
+  - first:
+      213: -806585098732648161
+    second: Sandstalker_sheet_30
+  - first:
+      213: -645157213834948860
+    second: Sandstalker_sheet_31
+  - first:
+      213: 2895779911258997007
+    second: Sandstalker_sheet_32
+  - first:
+      213: -8174391444562705059
+    second: Sandstalker_sheet_33
+  - first:
+      213: 2139103372137415197
+    second: Sandstalker_sheet_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sandstalker_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 272
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204f54c436c97cd90800000000000000
+      internalID: -7077516339094096894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 210
+        width: 97
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5f7530b58e3c6c0800000000000000
+      internalID: -4124197356145478153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 283
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbf219ef16326740800000000000000
+      internalID: 5143733235092749242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 268
+        width: 90
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ccb08e217f3a7b90800000000000000
+      internalID: -7243407295327978298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 283
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fca01bb5ffac412e0800000000000000
+      internalID: -2155875123499824433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 266
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596c5c70cd846d660800000000000000
+      internalID: 7410190346745136789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 266
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ce49007ec3742e0800000000000000
+      internalID: -2141676134946509715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 241
+        width: 100
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676306d2ecb4a5b80800000000000000
+      internalID: -8405322405636983178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 256
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af87e0b4e10867700800000000000000
+      internalID: 537758073113966842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 256
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdab27c5d017ef870800000000000000
+      internalID: 8718530230835395292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 241
+        width: 51
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ec968270e4f3a70800000000000000
+      internalID: 8808845188809739905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 230
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2f50b8d8eacb030800000000000000
+      internalID: 3511873732388188882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 213
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f438c6f4e08a7fe30800000000000000
+      internalID: 4537279929014584143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 214
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d189abab53c8adc0800000000000000
+      internalID: -3627434701357481514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 231
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6676c39f0743670800000000000000
+      internalID: 8517557011027027660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 216
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbdff06864788c90800000000000000
+      internalID: -7167350815307342906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 216
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5799a8db3cc5f52c0800000000000000
+      internalID: -4440728711795664523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 201
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e48260ae1fd7250800000000000000
+      internalID: 5944173070626868845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 209
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f775ee6b73e359c60800000000000000
+      internalID: 7824228336639301503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 178
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568647f3597dd9230800000000000000
+      internalID: 3647308309254662245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 179
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a782798631d8141d0800000000000000
+      internalID: -3368255931797788550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 199
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1833227e8062b59e0800000000000000
+      internalID: -1631668620312300671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 175
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f568f22eddfc6bf40800000000000000
+      internalID: 5744006926647133791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 173
+        width: 48
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b400245a5d18300800000000000000
+      internalID: 252717959863094068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 178
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c22c7549da35d240800000000000000
+      internalID: 4815820081390691008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 175
+        width: 93
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e7ce4ba2c50bc10800000000000000
+      internalID: 2067253567456837166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 164
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce8196f6564648b0800000000000000
+      internalID: -5168366183043199290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 135
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51ed58a2741c25a0800000000000000
+      internalID: -6544833675792621222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 135
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f437ae37fa866220800000000000000
+      internalID: 2478821439426737393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 135
+        width: 70
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fe7d788b7d89cd0800000000000000
+      internalID: -2551052001352355975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 134
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19caec402f6ec4f0800000000000000
+      internalID: -806585098732648161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 134
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f4615aee0fb07f0800000000000000
+      internalID: -645157213834948860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 140
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f010e4e9c70ef2820800000000000000
+      internalID: 2895779911258997007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 134
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5509db7a4abe8e80800000000000000
+      internalID: -8174391444562705059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sandstalker_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 140
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12471afe2f9fad10800000000000000
+      internalID: 2139103372137415197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sandstalker_sheet_0: -7077516339094096894
+      Sandstalker_sheet_1: -4124197356145478153
+      Sandstalker_sheet_10: 8808845188809739905
+      Sandstalker_sheet_11: 3511873732388188882
+      Sandstalker_sheet_12: 4537279929014584143
+      Sandstalker_sheet_13: -3627434701357481514
+      Sandstalker_sheet_14: 8517557011027027660
+      Sandstalker_sheet_15: -7167350815307342906
+      Sandstalker_sheet_16: -4440728711795664523
+      Sandstalker_sheet_17: 5944173070626868845
+      Sandstalker_sheet_18: 7824228336639301503
+      Sandstalker_sheet_19: 3647308309254662245
+      Sandstalker_sheet_2: 5143733235092749242
+      Sandstalker_sheet_20: -3368255931797788550
+      Sandstalker_sheet_21: -1631668620312300671
+      Sandstalker_sheet_22: 5744006926647133791
+      Sandstalker_sheet_23: 252717959863094068
+      Sandstalker_sheet_24: 4815820081390691008
+      Sandstalker_sheet_25: 2067253567456837166
+      Sandstalker_sheet_26: -5168366183043199290
+      Sandstalker_sheet_27: -6544833675792621222
+      Sandstalker_sheet_28: 2478821439426737393
+      Sandstalker_sheet_29: -2551052001352355975
+      Sandstalker_sheet_3: -7243407295327978298
+      Sandstalker_sheet_30: -806585098732648161
+      Sandstalker_sheet_31: -645157213834948860
+      Sandstalker_sheet_32: 2895779911258997007
+      Sandstalker_sheet_33: -8174391444562705059
+      Sandstalker_sheet_34: 2139103372137415197
+      Sandstalker_sheet_4: -2155875123499824433
+      Sandstalker_sheet_5: 7410190346745136789
+      Sandstalker_sheet_6: -2141676134946509715
+      Sandstalker_sheet_7: -8405322405636983178
+      Sandstalker_sheet_8: 537758073113966842
+      Sandstalker_sheet_9: 8718530230835395292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

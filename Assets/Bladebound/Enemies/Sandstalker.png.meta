@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: 42637b219945dc34e88a00dd35a54c14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3841983978152272347
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_0
+  - first:
+      213: 241349073609054743
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_1
+  - first:
+      213: 6327899515995619618
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_2
+  - first:
+      213: -2817484790544177844
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_3
+  - first:
+      213: -7939173060421000307
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_4
+  - first:
+      213: -6081703790184175509
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_5
+  - first:
+      213: -1018316319136915253
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_6
+  - first:
+      213: -2542993075396882705
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_7
+  - first:
+      213: -6803942321296343220
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_8
+  - first:
+      213: 4898319297166634632
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_9
+  - first:
+      213: 7311144427047174143
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_10
+  - first:
+      213: -36062233568020908
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_11
+  - first:
+      213: 5655787107198263348
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_12
+  - first:
+      213: 3912114174228023984
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_13
+  - first:
+      213: -9151077541976181168
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_14
+  - first:
+      213: 5576802887624309518
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_15
+  - first:
+      213: 8952785777196506940
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_16
+  - first:
+      213: 5037196722109116867
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_17
+  - first:
+      213: -5297872476550840894
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_18
+  - first:
+      213: -3325365377936951229
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_19
+  - first:
+      213: 344475963419711715
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_20
+  - first:
+      213: 5720299940409014996
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_21
+  - first:
+      213: 8442880818542943415
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_22
+  - first:
+      213: 544653467766831686
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_23
+  - first:
+      213: 546336125405265417
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_24
+  - first:
+      213: -7621906339896177595
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_25
+  - first:
+      213: 5789866126988248568
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_26
+  - first:
+      213: 2684614592033605423
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_27
+  - first:
+      213: -861304728051760379
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_28
+  - first:
+      213: 8430692807309404865
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_29
+  - first:
+      213: -8906622843581498449
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_30
+  - first:
+      213: 122197326040189423
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_31
+  - first:
+      213: 5596547899155272210
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_32
+  - first:
+      213: 485227944424256556
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_33
+  - first:
+      213: 4411799942612647629
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_34
+  - first:
+      213: 9135519511217474751
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_35
+  - first:
+      213: -4369215891465551050
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_36
+  - first:
+      213: -1043889298256511509
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_37
+  - first:
+      213: -2662076975203203393
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_38
+  - first:
+      213: 759211236109392268
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_39
+  - first:
+      213: 7203121225616844878
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_40
+  - first:
+      213: -8698685785542962881
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_41
+  - first:
+      213: -6136622970657645096
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_42
+  - first:
+      213: 3848755556524230794
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_43
+  - first:
+      213: -1968369517848146048
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_44
+  - first:
+      213: -7146335894332980697
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_45
+  - first:
+      213: 3109228403425190743
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_46
+  - first:
+      213: 6697184685345568637
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_47
+  - first:
+      213: 5140597806362790970
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_48
+  - first:
+      213: 7443353288683579495
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_49
+  - first:
+      213: -5609260359281222753
+    second: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 348
+        width: 141
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1228a8218715530800000000000000
+      internalID: 3841983978152272347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 197
+        width: 230
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a565724b1795300800000000000000
+      internalID: 241349073609054743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 375
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2210949451731d750800000000000000
+      internalID: 6327899515995619618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 375
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c456c8bb28846e8d0800000000000000
+      internalID: -2817484790544177844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 333
+        width: 52
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8361434a2462d190800000000000000
+      internalID: -7939173060421000307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 336
+        width: 56
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68ece400a2799ba0800000000000000
+      internalID: -6081703790184175509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 337
+        width: 56
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc06cd8f3b63ed1f0800000000000000
+      internalID: -1018316319136915253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 336
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feec0b2754975bcd0800000000000000
+      internalID: -2542993075396882705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 336
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f72e2f18a8391a0800000000000000
+      internalID: -6803942321296343220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 333
+        width: 53
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eee08c2735af340800000000000000
+      internalID: 4898319297166634632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 352
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff39bbce17667560800000000000000
+      internalID: 7311144427047174143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 308
+        width: 55
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456fe52f691ef7ff0800000000000000
+      internalID: -36062233568020908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 308
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43069c988646d7e40800000000000000
+      internalID: 5655787107198263348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 273
+        width: 239
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bac1ab3d1f9a4630800000000000000
+      internalID: 3912114174228023984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 273
+        width: 54
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0567476c577d00180800000000000000
+      internalID: -9151077541976181168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 273
+        width: 67
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b383bdda8c46d40800000000000000
+      internalID: 5576802887624309518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 246
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f97fffa3fae3c70800000000000000
+      internalID: 8952785777196506940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 217
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c173150bb7b7e540800000000000000
+      internalID: 5037196722109116867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 212
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd3ed94d0d2a76b0800000000000000
+      internalID: -5297872476550840894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 248
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3487fabaecde9d1d0800000000000000
+      internalID: -3325365377936951229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 203
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8da494013d7c400800000000000000
+      internalID: 344475963419711715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 206
+        width: 52
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da74c40d76926f40800000000000000
+      internalID: 5720299940409014996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 211
+        width: 43
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc16364f532b2570800000000000000
+      internalID: 8442880818542943415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 211
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a3de7717ffe8700800000000000000
+      internalID: 544653467766831686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 211
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e7ebabfc9f49700800000000000000
+      internalID: 546336125405265417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 195
+        width: 54
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cc033019c893690800000000000000
+      internalID: -7621906339896177595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 175
+        width: 81
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f58334019cb95050800000000000000
+      internalID: 5789866126988248568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 170
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f274efc6fbaa14520800000000000000
+      internalID: 2684614592033605423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 112
+        width: 52
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5034c19c9e70c04f0800000000000000
+      internalID: -861304728051760379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 119
+        width: 64
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca2e16c076dff470800000000000000
+      internalID: 8430692807309404865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 120
+        width: 71
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabf1fb86b1556480800000000000000
+      internalID: -8906622843581498449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 106
+        width: 113
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9c02312d122b100800000000000000
+      internalID: 122197326040189423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 120
+        width: 57
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212db9999aeeaad40800000000000000
+      internalID: 5596547899155272210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 112
+        width: 69
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24308e9e30ebb600800000000000000
+      internalID: 485227944424256556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 116
+        width: 76
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcef38f4cacd93d30800000000000000
+      internalID: 4411799942612647629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 116
+        width: 76
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc84c8e792e7ce70800000000000000
+      internalID: 9135519511217474751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 86
+        width: 44
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633443abb4d6d53c0800000000000000
+      internalID: -4369215891465551050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 28
+        width: 95
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedb698c63c5381f0800000000000000
+      internalID: -1043889298256511509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 27
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6444868176e0bd0800000000000000
+      internalID: -2662076975203203393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 23
+        width: 93
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8919c5c892498a00800000000000000
+      internalID: 759211236109392268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 30
+        width: 113
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48e7f64790a6f360800000000000000
+      internalID: 7203121225616844878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 29
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31d8fb9d5f084780800000000000000
+      internalID: -8698685785542962881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 26
+        width: 82
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ddd271ebe556daa0800000000000000
+      internalID: -6136622970657645096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 26
+        width: 7
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8800fd79c6896530800000000000000
+      internalID: 3848755556524230794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 26
+        width: 14
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f44f53a52fea4e0800000000000000
+      internalID: -1968369517848146048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 14
+        width: 37
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722c8a4fd5d13dc90800000000000000
+      internalID: -7146335894332980697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 14
+        width: 38
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753a6bf62c2362b20800000000000000
+      internalID: 3109228403425190743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 14
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d777535fcfd21fc50800000000000000
+      internalID: 6697184685345568637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 13
+        width: 42
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c08650872175740800000000000000
+      internalID: 5140597806362790970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 13
+        width: 53
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76868b5216a1c4760800000000000000
+      internalID: 7443353288683579495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 13
+        width: 45
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bdc502c67e722b0800000000000000
+      internalID: -5609260359281222753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_0: 3841983978152272347
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_1: 241349073609054743
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_10: 7311144427047174143
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_11: -36062233568020908
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_12: 5655787107198263348
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_13: 3912114174228023984
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_14: -9151077541976181168
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_15: 5576802887624309518
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_16: 8952785777196506940
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_17: 5037196722109116867
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_18: -5297872476550840894
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_19: -3325365377936951229
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_2: 6327899515995619618
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_20: 344475963419711715
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_21: 5720299940409014996
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_22: 8442880818542943415
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_23: 544653467766831686
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_24: 546336125405265417
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_25: -7621906339896177595
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_26: 5789866126988248568
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_27: 2684614592033605423
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_28: -861304728051760379
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_29: 8430692807309404865
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_3: -2817484790544177844
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_30: -8906622843581498449
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_31: 122197326040189423
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_32: 5596547899155272210
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_33: 485227944424256556
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_34: 4411799942612647629
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_35: 9135519511217474751
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_36: -4369215891465551050
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_37: -1043889298256511509
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_38: -2662076975203203393
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_39: 759211236109392268
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_4: -7939173060421000307
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_40: 7203121225616844878
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_41: -8698685785542962881
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_42: -6136622970657645096
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_43: 3848755556524230794
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_44: -1968369517848146048
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_45: -7146335894332980697
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_46: 3109228403425190743
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_47: 6697184685345568637
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_48: 5140597806362790970
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_49: 7443353288683579495
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_5: -6081703790184175509
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_50: -5609260359281222753
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_6: -1018316319136915253
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_7: -2542993075396882705
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_8: -6803942321296343220
+      ChatGPT_Image_Oct_9__2026__11_20_55_AM-removebg-preview_9: 4898319297166634632
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1169 @@
+fileFormatVersion: 2
+guid: 957278d581074514c8e7c9b15fd81a41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5858705594654764338
+    second: ignivar-hurt_and_death_0
+  - first:
+      213: -5430045078547045094
+    second: ignivar-hurt_and_death_1
+  - first:
+      213: 7659701905763157582
+    second: ignivar-hurt_and_death_2
+  - first:
+      213: 8392878076700073915
+    second: ignivar-hurt_and_death_3
+  - first:
+      213: -4574165275926751640
+    second: ignivar-hurt_and_death_4
+  - first:
+      213: 8658335493159697432
+    second: ignivar-hurt_and_death_5
+  - first:
+      213: 8077587613668626477
+    second: ignivar-hurt_and_death_6
+  - first:
+      213: -6849933522754842899
+    second: ignivar-hurt_and_death_7
+  - first:
+      213: -9735535712878691
+    second: ignivar-hurt_and_death_8
+  - first:
+      213: 5329201783005084811
+    second: ignivar-hurt_and_death_9
+  - first:
+      213: -4615205341508061836
+    second: ignivar-hurt_and_death_10
+  - first:
+      213: -8814966420478179662
+    second: ignivar-hurt_and_death_11
+  - first:
+      213: -6782789553853261339
+    second: ignivar-hurt_and_death_12
+  - first:
+      213: 4781176658062398778
+    second: ignivar-hurt_and_death_13
+  - first:
+      213: -807986540982149146
+    second: ignivar-hurt_and_death_14
+  - first:
+      213: -7731645044939399789
+    second: ignivar-hurt_and_death_15
+  - first:
+      213: 680363370845690188
+    second: ignivar-hurt_and_death_16
+  - first:
+      213: 5778724531510633991
+    second: ignivar-hurt_and_death_17
+  - first:
+      213: 1287636092660396735
+    second: ignivar-hurt_and_death_18
+  - first:
+      213: -5291364450386061399
+    second: ignivar-hurt_and_death_19
+  - first:
+      213: 4141196274689143722
+    second: ignivar-hurt_and_death_20
+  - first:
+      213: -6452170593064132617
+    second: ignivar-hurt_and_death_21
+  - first:
+      213: 6342612134392274708
+    second: ignivar-hurt_and_death_22
+  - first:
+      213: 1163303850386944037
+    second: ignivar-hurt_and_death_23
+  - first:
+      213: -6743181811738996426
+    second: ignivar-hurt_and_death_24
+  - first:
+      213: -1762549406970825361
+    second: ignivar-hurt_and_death_25
+  - first:
+      213: 4472096438670263559
+    second: ignivar-hurt_and_death_26
+  - first:
+      213: -6527144220164872444
+    second: ignivar-hurt_and_death_27
+  - first:
+      213: -8569671857306296820
+    second: ignivar-hurt_and_death_28
+  - first:
+      213: 8438584170439222496
+    second: ignivar-hurt_and_death_29
+  - first:
+      213: -6214002307151597668
+    second: ignivar-hurt_and_death_30
+  - first:
+      213: -840542210190062606
+    second: ignivar-hurt_and_death_31
+  - first:
+      213: -1952719959530651930
+    second: ignivar-hurt_and_death_32
+  - first:
+      213: -5628147284227088218
+    second: ignivar-hurt_and_death_33
+  - first:
+      213: 7518503907675821309
+    second: ignivar-hurt_and_death_34
+  - first:
+      213: -790122484841415464
+    second: ignivar-hurt_and_death_35
+  - first:
+      213: 3246888636424591285
+    second: ignivar-hurt_and_death_36
+  - first:
+      213: -502318819535433167
+    second: ignivar-hurt_and_death_37
+  - first:
+      213: 7144898671776463497
+    second: ignivar-hurt_and_death_38
+  - first:
+      213: -3502145437542003196
+    second: ignivar-hurt_and_death_39
+  - first:
+      213: 7741859605018302120
+    second: ignivar-hurt_and_death_40
+  - first:
+      213: -543722617197739451
+    second: ignivar-hurt_and_death_41
+  - first:
+      213: -4450858341836952891
+    second: ignivar-hurt_and_death_42
+  - first:
+      213: -3137139457922194918
+    second: ignivar-hurt_and_death_43
+  - first:
+      213: -7981315188753873935
+    second: ignivar-hurt_and_death_44
+  - first:
+      213: -2000345814647516034
+    second: ignivar-hurt_and_death_45
+  - first:
+      213: -2552393677881877442
+    second: ignivar-hurt_and_death_46
+  - first:
+      213: -6631573020250973700
+    second: ignivar-hurt_and_death_47
+  - first:
+      213: -3106347327293329935
+    second: ignivar-hurt_and_death_48
+  - first:
+      213: 153950587020616023
+    second: ignivar-hurt_and_death_49
+  - first:
+      213: 7041198966095545434
+    second: ignivar-hurt_and_death_50
+  - first:
+      213: -912291367716155892
+    second: ignivar-hurt_and_death_51
+  - first:
+      213: 6999243201175338123
+    second: ignivar-hurt_and_death_52
+  - first:
+      213: -1665682081648872093
+    second: ignivar-hurt_and_death_53
+  - first:
+      213: -9075767179698286235
+    second: ignivar-hurt_and_death_54
+  - first:
+      213: 847232549437906739
+    second: ignivar-hurt_and_death_55
+  - first:
+      213: -8066649653831495096
+    second: ignivar-hurt_and_death_56
+  - first:
+      213: -1632878106932958849
+    second: ignivar-hurt_and_death_57
+  - first:
+      213: -4097328842895241628
+    second: ignivar-hurt_and_death_58
+  - first:
+      213: 1677910551426980537
+    second: ignivar-hurt_and_death_59
+  - first:
+      213: 1183714631035210682
+    second: ignivar-hurt_and_death_60
+  - first:
+      213: 5122113365548909242
+    second: ignivar-hurt_and_death_61
+  - first:
+      213: -5775579350653778664
+    second: ignivar-hurt_and_death_62
+  - first:
+      213: 1637906210381998557
+    second: ignivar-hurt_and_death_63
+  - first:
+      213: -205771557395240343
+    second: ignivar-hurt_and_death_64
+  - first:
+      213: 278503670387408714
+    second: ignivar-hurt_and_death_65
+  - first:
+      213: 4751830084990983758
+    second: ignivar-hurt_and_death_66
+  - first:
+      213: -7270505977717047988
+    second: ignivar-hurt_and_death_67
+  - first:
+      213: 5417411879201083901
+    second: ignivar-hurt_and_death_68
+  - first:
+      213: 6411001624263030862
+    second: ignivar-hurt_and_death_69
+  - first:
+      213: -1027199593610369859
+    second: ignivar-hurt_and_death_70
+  - first:
+      213: -4145710527129634568
+    second: ignivar-hurt_and_death_71
+  - first:
+      213: -2472623725694673326
+    second: ignivar-hurt_and_death_72
+  - first:
+      213: 5332778518241888745
+    second: ignivar-hurt_and_death_73
+  - first:
+      213: 136707344152669874
+    second: ignivar-hurt_and_death_74
+  - first:
+      213: -8357996562825810799
+    second: ignivar-hurt_and_death_75
+  - first:
+      213: -6983974826241663148
+    second: ignivar-hurt_and_death_76
+  - first:
+      213: 1297608295789023691
+    second: ignivar-hurt_and_death_77
+  - first:
+      213: 3029292492431002678
+    second: ignivar-hurt_and_death_78
+  - first:
+      213: -7423328620999394175
+    second: ignivar-hurt_and_death_79
+  - first:
+      213: -2585343489565938997
+    second: ignivar-hurt_and_death_80
+  - first:
+      213: 8528407322669213967
+    second: ignivar-hurt_and_death_81
+  - first:
+      213: 3465988200522032060
+    second: ignivar-hurt_and_death_82
+  - first:
+      213: -13046531173003619
+    second: ignivar-hurt_and_death_83
+  - first:
+      213: -1824308171577603880
+    second: ignivar-hurt_and_death_84
+  - first:
+      213: 937561894633762960
+    second: ignivar-hurt_and_death_85
+  - first:
+      213: -3169527493816488548
+    second: ignivar-hurt_and_death_86
+  - first:
+      213: 2105788645963324194
+    second: ignivar-hurt_and_death_87
+  - first:
+      213: -5285007949693676551
+    second: ignivar-hurt_and_death_88
+  - first:
+      213: 2294857886904611778
+    second: ignivar-hurt_and_death_89
+  - first:
+      213: -939178477119705528
+    second: ignivar-hurt_and_death_90
+  - first:
+      213: -5164667830591660366
+    second: ignivar-hurt_and_death_91
+  - first:
+      213: 8207423149165618368
+    second: ignivar-hurt_and_death_92
+  - first:
+      213: 4044150383475235847
+    second: ignivar-hurt_and_death_93
+  - first:
+      213: -5526593369883390925
+    second: ignivar-hurt_and_death_94
+  - first:
+      213: -3798617276984127082
+    second: ignivar-hurt_and_death_95
+  - first:
+      213: -5627274017150639605
+    second: ignivar-hurt_and_death_96
+  - first:
+      213: 8679041842260871766
+    second: ignivar-hurt_and_death_97
+  - first:
+      213: -6319578104158694691
+    second: ignivar-hurt_and_death_98
+  - first:
+      213: -7045838758121084400
+    second: ignivar-hurt_and_death_99
+  - first:
+      213: -9217395184634734591
+    second: ignivar-hurt_and_death_100
+  - first:
+      213: 2320762293753100273
+    second: ignivar-hurt_and_death_101
+  - first:
+      213: -7722742329664323721
+    second: ignivar-hurt_and_death_102
+  - first:
+      213: -6420547509781524577
+    second: ignivar-hurt_and_death_103
+  - first:
+      213: -1900027044528299689
+    second: ignivar-hurt_and_death_104
+  - first:
+      213: 8966639255393336770
+    second: ignivar-hurt_and_death_105
+  - first:
+      213: 2173335275164364890
+    second: ignivar-hurt_and_death_106
+  - first:
+      213: -6568569526915945596
+    second: ignivar-hurt_and_death_107
+  - first:
+      213: 6646294476909864233
+    second: ignivar-hurt_and_death_108
+  - first:
+      213: -4547405343711478436
+    second: ignivar-hurt_and_death_109
+  - first:
+      213: -2495622057778039974
+    second: ignivar-hurt_and_death_110
+  - first:
+      213: 1809526118470522783
+    second: ignivar-hurt_and_death_111
+  - first:
+      213: -8294463705250117278
+    second: ignivar-hurt_and_death_112
+  - first:
+      213: -7509866978852052044
+    second: ignivar-hurt_and_death_113
+  - first:
+      213: -1273614281694287829
+    second: ignivar-hurt_and_death_114
+  - first:
+      213: 9049948180818227832
+    second: ignivar-hurt_and_death_115
+  - first:
+      213: -5727784382409456857
+    second: ignivar-hurt_and_death_116
+  - first:
+      213: -553411686213479237
+    second: ignivar-hurt_and_death_117
+  - first:
+      213: 8698272109467342897
+    second: ignivar-hurt_and_death_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ignivar-hurt0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1043
+        width: 170
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2520b6d42b1bea0800000000000000
+      internalID: -5858705594654764338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt1
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1043
+        width: 171
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1568da45ca94a4b0800000000000000
+      internalID: -5430045078547045094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt2
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1044
+        width: 171
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46456aec4abc4a60800000000000000
+      internalID: 7659701905763157582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1045
+        width: 175
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf1fd4b42e797470800000000000000
+      internalID: 8392878076700073915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt4
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1044
+        width: 172
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8669570aaec4580c0800000000000000
+      internalID: -4574165275926751640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 788
+        width: 191
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cb0f7d146982870800000000000000
+      internalID: 8658335493159697432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt6
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 787
+        width: 163
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee4829e0c520f0a0800000000000000
+      internalID: -6849933522754842899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt7
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 787
+        width: 193
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb224f4996ddff0800000000000000
+      internalID: -9735535712878691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt8
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 788
+        width: 190
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c756c49c025f940800000000000000
+      internalID: 5329201783005084811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt9
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 788
+        width: 196
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6c6688eb2faa580800000000000000
+      internalID: -8814966420478179662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivar-hurt10
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 532
+        width: 215
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb46ee205bc554f0800000000000000
+      internalID: -840542210190062606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_1
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 531
+        width: 210
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0a01c3dddc4e1b0800000000000000
+      internalID: -5628147284227088218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 533
+        width: 211
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df457632877175860800000000000000
+      internalID: 7518503907675821309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_3
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 531
+        width: 234
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc7af949cbe805f0800000000000000
+      internalID: -790122484841415464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_4
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 531
+        width: 222
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7175713044f0d20800000000000000
+      internalID: 3246888636424591285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 276
+        width: 174
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e944addec5d10a40800000000000000
+      internalID: 5332778518241888745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_6
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 278
+        width: 192
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c375e13f90bf890800000000000000
+      internalID: -7423328620999394175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 282
+        width: 198
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09076946393e20d00800000000000000
+      internalID: 937561894633762960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_8
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 276
+        width: 210
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3f3f6e619f8df10800000000000000
+      internalID: 2294857886904611778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_9
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 276
+        width: 209
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c1d41d855bf1830800000000000000
+      internalID: 4044150383475235847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_10
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 22
+        width: 210
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0263f19818e7e1b0800000000000000
+      internalID: -5627274017150639605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_11
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 20
+        width: 204
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2d84362395c48a0800000000000000
+      internalID: -6319578104158694691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_12
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 20
+        width: 198
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7364f9201053020800000000000000
+      internalID: 2320762293753100273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_13
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 0
+        width: 264
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f04ffae02a5e6a0800000000000000
+      internalID: -6420547509781524577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ignivardeath_14
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 0
+        width: 237
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7516143487fb1a5e0800000000000000
+      internalID: -1900027044528299689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 613286f7e36ec3f408f16c1e81814de3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ignivar-hurt0: -5858705594654764338
+      ignivar-hurt1: -5430045078547045094
+      ignivar-hurt10: -840542210190062606
+      ignivar-hurt2: 7659701905763157582
+      ignivar-hurt3: 8392878076700073915
+      ignivar-hurt4: -4574165275926751640
+      ignivar-hurt5: 8658335493159697432
+      ignivar-hurt6: -6849933522754842899
+      ignivar-hurt7: -9735535712878691
+      ignivar-hurt8: 5329201783005084811
+      ignivar-hurt9: -8814966420478179662
+      ignivar-hurt_and_death_10: -4615205341508061836
+      ignivar-hurt_and_death_100: -9217395184634734591
+      ignivar-hurt_and_death_102: -7722742329664323721
+      ignivar-hurt_and_death_105: 8966639255393336770
+      ignivar-hurt_and_death_106: 2173335275164364890
+      ignivar-hurt_and_death_107: -6568569526915945596
+      ignivar-hurt_and_death_108: 6646294476909864233
+      ignivar-hurt_and_death_109: -4547405343711478436
+      ignivar-hurt_and_death_110: -2495622057778039974
+      ignivar-hurt_and_death_111: 1809526118470522783
+      ignivar-hurt_and_death_112: -8294463705250117278
+      ignivar-hurt_and_death_113: -7509866978852052044
+      ignivar-hurt_and_death_114: -1273614281694287829
+      ignivar-hurt_and_death_115: 9049948180818227832
+      ignivar-hurt_and_death_116: -5727784382409456857
+      ignivar-hurt_and_death_117: -553411686213479237
+      ignivar-hurt_and_death_118: 8698272109467342897
+      ignivar-hurt_and_death_12: -6782789553853261339
+      ignivar-hurt_and_death_13: 4781176658062398778
+      ignivar-hurt_and_death_14: -807986540982149146
+      ignivar-hurt_and_death_15: -7731645044939399789
+      ignivar-hurt_and_death_16: 680363370845690188
+      ignivar-hurt_and_death_17: 5778724531510633991
+      ignivar-hurt_and_death_18: 1287636092660396735
+      ignivar-hurt_and_death_19: -5291364450386061399
+      ignivar-hurt_and_death_20: 4141196274689143722
+      ignivar-hurt_and_death_21: -6452170593064132617
+      ignivar-hurt_and_death_22: 6342612134392274708
+      ignivar-hurt_and_death_23: 1163303850386944037
+      ignivar-hurt_and_death_24: -6743181811738996426
+      ignivar-hurt_and_death_25: -1762549406970825361
+      ignivar-hurt_and_death_26: 4472096438670263559
+      ignivar-hurt_and_death_27: -6527144220164872444
+      ignivar-hurt_and_death_28: -8569671857306296820
+      ignivar-hurt_and_death_29: 8438584170439222496
+      ignivar-hurt_and_death_30: -6214002307151597668
+      ignivar-hurt_and_death_32: -1952719959530651930
+      ignivar-hurt_and_death_37: -502318819535433167
+      ignivar-hurt_and_death_38: 7144898671776463497
+      ignivar-hurt_and_death_39: -3502145437542003196
+      ignivar-hurt_and_death_40: 7741859605018302120
+      ignivar-hurt_and_death_41: -543722617197739451
+      ignivar-hurt_and_death_42: -4450858341836952891
+      ignivar-hurt_and_death_43: -3137139457922194918
+      ignivar-hurt_and_death_44: -7981315188753873935
+      ignivar-hurt_and_death_45: -2000345814647516034
+      ignivar-hurt_and_death_46: -2552393677881877442
+      ignivar-hurt_and_death_47: -6631573020250973700
+      ignivar-hurt_and_death_48: -3106347327293329935
+      ignivar-hurt_and_death_49: 153950587020616023
+      ignivar-hurt_and_death_50: 7041198966095545434
+      ignivar-hurt_and_death_51: -912291367716155892
+      ignivar-hurt_and_death_52: 6999243201175338123
+      ignivar-hurt_and_death_53: -1665682081648872093
+      ignivar-hurt_and_death_54: -9075767179698286235
+      ignivar-hurt_and_death_55: 847232549437906739
+      ignivar-hurt_and_death_56: -8066649653831495096
+      ignivar-hurt_and_death_57: -1632878106932958849
+      ignivar-hurt_and_death_58: -4097328842895241628
+      ignivar-hurt_and_death_59: 1677910551426980537
+      ignivar-hurt_and_death_6: 8077587613668626477
+      ignivar-hurt_and_death_60: 1183714631035210682
+      ignivar-hurt_and_death_61: 5122113365548909242
+      ignivar-hurt_and_death_62: -5775579350653778664
+      ignivar-hurt_and_death_63: 1637906210381998557
+      ignivar-hurt_and_death_64: -205771557395240343
+      ignivar-hurt_and_death_65: 278503670387408714
+      ignivar-hurt_and_death_66: 4751830084990983758
+      ignivar-hurt_and_death_67: -7270505977717047988
+      ignivar-hurt_and_death_68: 5417411879201083901
+      ignivar-hurt_and_death_69: 6411001624263030862
+      ignivar-hurt_and_death_70: -1027199593610369859
+      ignivar-hurt_and_death_71: -4145710527129634568
+      ignivar-hurt_and_death_72: -2472623725694673326
+      ignivar-hurt_and_death_74: 136707344152669874
+      ignivar-hurt_and_death_75: -8357996562825810799
+      ignivar-hurt_and_death_76: -6983974826241663148
+      ignivar-hurt_and_death_77: 1297608295789023691
+      ignivar-hurt_and_death_78: 3029292492431002678
+      ignivar-hurt_and_death_80: -2585343489565938997
+      ignivar-hurt_and_death_81: 8528407322669213967
+      ignivar-hurt_and_death_82: 3465988200522032060
+      ignivar-hurt_and_death_83: -13046531173003619
+      ignivar-hurt_and_death_84: -1824308171577603880
+      ignivar-hurt_and_death_86: -3169527493816488548
+      ignivar-hurt_and_death_87: 2105788645963324194
+      ignivar-hurt_and_death_88: -5285007949693676551
+      ignivar-hurt_and_death_90: -939178477119705528
+      ignivar-hurt_and_death_91: -5164667830591660366
+      ignivar-hurt_and_death_92: 8207423149165618368
+      ignivar-hurt_and_death_94: -5526593369883390925
+      ignivar-hurt_and_death_95: -3798617276984127082
+      ignivar-hurt_and_death_97: 8679041842260871766
+      ignivar-hurt_and_death_99: -7045838758121084400
+      ignivardeath_1: -5628147284227088218
+      ignivardeath_10: -5627274017150639605
+      ignivardeath_11: -6319578104158694691
+      ignivardeath_12: 2320762293753100273
+      ignivardeath_13: -6420547509781524577
+      ignivardeath_14: -1900027044528299689
+      ignivardeath_2: 7518503907675821309
+      ignivardeath_3: -790122484841415464
+      ignivardeath_4: 3246888636424591285
+      ignivardeath_5: 5332778518241888745
+      ignivardeath_6: -7423328620999394175
+      ignivardeath_7: 937561894633762960
+      ignivardeath_8: 2294857886904611778
+      ignivardeath_9: 4044150383475235847
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

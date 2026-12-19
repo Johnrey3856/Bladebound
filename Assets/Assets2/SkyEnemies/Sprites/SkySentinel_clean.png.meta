@@ -1,0 +1,2421 @@
+fileFormatVersion: 2
+guid: b9c5c6290e379ea4b834880dc10d4954
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4648242571395433793
+    second: SkySentinel_clean_0
+  - first:
+      213: 4717164309073628080
+    second: SkySentinel_clean_1
+  - first:
+      213: 2100171320843015846
+    second: SkySentinel_clean_2
+  - first:
+      213: 2339280310461472513
+    second: SkySentinel_clean_3
+  - first:
+      213: -2005635322262324714
+    second: SkySentinel_clean_4
+  - first:
+      213: 2348194793756955471
+    second: SkySentinel_clean_5
+  - first:
+      213: -6724522588367852300
+    second: SkySentinel_clean_6
+  - first:
+      213: -6345418054857268795
+    second: SkySentinel_clean_7
+  - first:
+      213: -4564114696278872023
+    second: SkySentinel_clean_8
+  - first:
+      213: -4324606192493554116
+    second: SkySentinel_clean_9
+  - first:
+      213: 1121345721262201285
+    second: SkySentinel_clean_10
+  - first:
+      213: 2697911467949630242
+    second: SkySentinel_clean_11
+  - first:
+      213: 5029949514019102119
+    second: SkySentinel_clean_12
+  - first:
+      213: 8665479940807643888
+    second: SkySentinel_clean_13
+  - first:
+      213: 3633725706156267650
+    second: SkySentinel_clean_14
+  - first:
+      213: -2120481054506683366
+    second: SkySentinel_clean_15
+  - first:
+      213: -6703567488759788436
+    second: SkySentinel_clean_16
+  - first:
+      213: 169275923381204442
+    second: SkySentinel_clean_17
+  - first:
+      213: 4776971649868885768
+    second: SkySentinel_clean_18
+  - first:
+      213: 1524492242238055821
+    second: SkySentinel_clean_19
+  - first:
+      213: 4932264237412902933
+    second: SkySentinel_clean_20
+  - first:
+      213: -341629221876727659
+    second: SkySentinel_clean_21
+  - first:
+      213: 5377944347739769293
+    second: SkySentinel_clean_22
+  - first:
+      213: 1646871697415866115
+    second: SkySentinel_clean_23
+  - first:
+      213: 4981146969163288496
+    second: SkySentinel_clean_24
+  - first:
+      213: 4122124458716158253
+    second: SkySentinel_clean_25
+  - first:
+      213: -8284850313283991086
+    second: SkySentinel_clean_26
+  - first:
+      213: 593596285129277429
+    second: SkySentinel_clean_27
+  - first:
+      213: 4745673564294446118
+    second: SkySentinel_clean_28
+  - first:
+      213: -2571042306484974976
+    second: SkySentinel_clean_29
+  - first:
+      213: -3859800212691564684
+    second: SkySentinel_clean_30
+  - first:
+      213: 4871855322041579074
+    second: SkySentinel_clean_31
+  - first:
+      213: 4940989070281784220
+    second: SkySentinel_clean_32
+  - first:
+      213: 742965939526072212
+    second: SkySentinel_clean_33
+  - first:
+      213: -6445292188242829684
+    second: SkySentinel_clean_34
+  - first:
+      213: -4249606006650720757
+    second: SkySentinel_clean_35
+  - first:
+      213: 1436276862511942654
+    second: SkySentinel_clean_36
+  - first:
+      213: -1649426710056910194
+    second: SkySentinel_clean_37
+  - first:
+      213: -6407534251058251454
+    second: SkySentinel_clean_38
+  - first:
+      213: 6061860753152594818
+    second: SkySentinel_clean_39
+  - first:
+      213: 1569257370950080317
+    second: SkySentinel_clean_40
+  - first:
+      213: -7750809739811410350
+    second: SkySentinel_clean_41
+  - first:
+      213: -5503519063741020385
+    second: SkySentinel_clean_42
+  - first:
+      213: 5720253526779321898
+    second: SkySentinel_clean_43
+  - first:
+      213: -3618771156936532827
+    second: SkySentinel_clean_44
+  - first:
+      213: 7351686525735915683
+    second: SkySentinel_clean_45
+  - first:
+      213: -2653064465954036606
+    second: SkySentinel_clean_46
+  - first:
+      213: -8042723316987177937
+    second: SkySentinel_clean_47
+  - first:
+      213: -2753330860378885405
+    second: SkySentinel_clean_48
+  - first:
+      213: 1931991447755380541
+    second: SkySentinel_clean_49
+  - first:
+      213: -2094332446058404763
+    second: SkySentinel_clean_50
+  - first:
+      213: 8699767541908535398
+    second: SkySentinel_clean_51
+  - first:
+      213: -8907908924669761540
+    second: SkySentinel_clean_52
+  - first:
+      213: 7099334890020773848
+    second: SkySentinel_clean_53
+  - first:
+      213: 9004377358480569624
+    second: SkySentinel_clean_54
+  - first:
+      213: 6953787200153808825
+    second: SkySentinel_clean_55
+  - first:
+      213: -8089374278122624239
+    second: SkySentinel_clean_56
+  - first:
+      213: 8023326372790073894
+    second: SkySentinel_clean_57
+  - first:
+      213: -5189335500389665012
+    second: SkySentinel_clean_58
+  - first:
+      213: 23476643437740395
+    second: SkySentinel_clean_59
+  - first:
+      213: 8740894229412386374
+    second: SkySentinel_clean_60
+  - first:
+      213: -2727507692740527941
+    second: SkySentinel_clean_61
+  - first:
+      213: -6494413709598578279
+    second: SkySentinel_clean_62
+  - first:
+      213: 6168334982272508959
+    second: SkySentinel_clean_63
+  - first:
+      213: 3458014212732886927
+    second: SkySentinel_clean_64
+  - first:
+      213: -462855153716307585
+    second: SkySentinel_clean_65
+  - first:
+      213: -2600837589533471805
+    second: SkySentinel_clean_66
+  - first:
+      213: -7456047196994482183
+    second: SkySentinel_clean_67
+  - first:
+      213: -2496892729965415535
+    second: SkySentinel_clean_68
+  - first:
+      213: -8895055287597723630
+    second: SkySentinel_clean_69
+  - first:
+      213: 8661473683231505484
+    second: SkySentinel_clean_70
+  - first:
+      213: 8853287670841450113
+    second: SkySentinel_clean_71
+  - first:
+      213: -88587210926259972
+    second: SkySentinel_clean_72
+  - first:
+      213: 1114560336573345256
+    second: SkySentinel_clean_73
+  - first:
+      213: -1574443869828548657
+    second: SkySentinel_clean_74
+  - first:
+      213: -3452813384264016942
+    second: SkySentinel_clean_75
+  - first:
+      213: 259481581642473770
+    second: SkySentinel_clean_76
+  - first:
+      213: -7603715088447976903
+    second: SkySentinel_clean_77
+  - first:
+      213: -4440160181619457757
+    second: SkySentinel_clean_78
+  - first:
+      213: 321944110918530483
+    second: SkySentinel_clean_79
+  - first:
+      213: -4881472273155042412
+    second: SkySentinel_clean_80
+  - first:
+      213: 7477911286583420538
+    second: SkySentinel_clean_81
+  - first:
+      213: -1663220006022578115
+    second: SkySentinel_clean_82
+  - first:
+      213: -8711962576357041214
+    second: SkySentinel_clean_83
+  - first:
+      213: -2137558022061786731
+    second: SkySentinel_clean_84
+  - first:
+      213: 1400426011357494308
+    second: SkySentinel_clean_85
+  - first:
+      213: -2549361873704331676
+    second: SkySentinel_clean_86
+  - first:
+      213: 1416167375230055731
+    second: SkySentinel_clean_87
+  - first:
+      213: -3612968387911368303
+    second: SkySentinel_clean_88
+  - first:
+      213: -7445014821143992306
+    second: SkySentinel_clean_89
+  - first:
+      213: -966313805500482762
+    second: SkySentinel_clean_90
+  - first:
+      213: -8945133975769811280
+    second: SkySentinel_clean_91
+  - first:
+      213: 6888326966423779068
+    second: SkySentinel_clean_92
+  - first:
+      213: -1772817852217555313
+    second: SkySentinel_clean_93
+  - first:
+      213: 276232481040040625
+    second: SkySentinel_clean_94
+  - first:
+      213: 7559475208816298839
+    second: SkySentinel_clean_95
+  - first:
+      213: 3377889221276850340
+    second: SkySentinel_clean_96
+  - first:
+      213: 4434931643697291065
+    second: SkySentinel_clean_97
+  - first:
+      213: 545946829286577985
+    second: SkySentinel_clean_98
+  - first:
+      213: 7424614982015200717
+    second: SkySentinel_clean_99
+  - first:
+      213: 5641249865669211379
+    second: SkySentinel_clean_100
+  - first:
+      213: 7974843956285862606
+    second: SkySentinel_clean_101
+  - first:
+      213: 2583105552770966983
+    second: SkySentinel_clean_102
+  - first:
+      213: 2802886357792580912
+    second: SkySentinel_clean_103
+  - first:
+      213: -7302479654284287994
+    second: SkySentinel_clean_104
+  - first:
+      213: 3978887970093441862
+    second: SkySentinel_clean_105
+  - first:
+      213: -6215447038802748515
+    second: SkySentinel_clean_106
+  - first:
+      213: 5980341848337032461
+    second: SkySentinel_clean_107
+  - first:
+      213: -1395232470564058463
+    second: SkySentinel_clean_108
+  - first:
+      213: 7388975542294863923
+    second: SkySentinel_clean_109
+  - first:
+      213: -8727814505732877717
+    second: SkySentinel_clean_110
+  - first:
+      213: -6459430741116444513
+    second: SkySentinel_clean_111
+  - first:
+      213: -6821345612887109446
+    second: SkySentinel_clean_112
+  - first:
+      213: -8759924476549088626
+    second: SkySentinel_clean_113
+  - first:
+      213: -6745441616751071219
+    second: SkySentinel_clean_114
+  - first:
+      213: -3473673428702059644
+    second: SkySentinel_clean_115
+  - first:
+      213: -1616641039716871761
+    second: SkySentinel_clean_116
+  - first:
+      213: -4510540562936748012
+    second: SkySentinel_clean_117
+  - first:
+      213: -3043936816598264620
+    second: SkySentinel_clean_118
+  - first:
+      213: -3327686189839079320
+    second: SkySentinel_clean_119
+  - first:
+      213: -6793919580708748951
+    second: SkySentinel_clean_120
+  - first:
+      213: -670165319882876838
+    second: SkySentinel_clean_121
+  - first:
+      213: 8484671535725525721
+    second: SkySentinel_clean_122
+  - first:
+      213: 1225662648043415080
+    second: SkySentinel_clean_123
+  - first:
+      213: -7400202750777689247
+    second: SkySentinel_clean_124
+  - first:
+      213: -2828573875791163821
+    second: SkySentinel_clean_125
+  - first:
+      213: 6060492733563308452
+    second: SkySentinel_clean_126
+  - first:
+      213: 871826232205728629
+    second: SkySentinel_clean_127
+  - first:
+      213: -9040963307139045010
+    second: SkySentinel_clean_128
+  - first:
+      213: 2790608075334075980
+    second: SkySentinel_clean_129
+  - first:
+      213: -3570446661222571953
+    second: SkySentinel_clean_130
+  - first:
+      213: -8883423573044766128
+    second: SkySentinel_clean_131
+  - first:
+      213: 2893406862505342150
+    second: SkySentinel_clean_132
+  - first:
+      213: 2348858180296310296
+    second: SkySentinel_clean_133
+  - first:
+      213: -3745755029039999579
+    second: SkySentinel_clean_134
+  - first:
+      213: 1437370983319926389
+    second: SkySentinel_clean_135
+  - first:
+      213: -6360747470954398782
+    second: SkySentinel_clean_136
+  - first:
+      213: 1304539180055498388
+    second: SkySentinel_clean_137
+  - first:
+      213: -7050037598998572202
+    second: SkySentinel_clean_138
+  - first:
+      213: -904336210795101816
+    second: SkySentinel_clean_139
+  - first:
+      213: -1463974158120278175
+    second: SkySentinel_clean_140
+  - first:
+      213: 297570400470962731
+    second: SkySentinel_clean_141
+  - first:
+      213: -6939455843371822027
+    second: SkySentinel_clean_142
+  - first:
+      213: 7803171080368460273
+    second: SkySentinel_clean_143
+  - first:
+      213: 3460988416365468920
+    second: SkySentinel_clean_144
+  - first:
+      213: 5715562081305758376
+    second: SkySentinel_clean_145
+  - first:
+      213: 8312502825790372796
+    second: SkySentinel_clean_146
+  - first:
+      213: -1215626748174847285
+    second: SkySentinel_clean_147
+  - first:
+      213: 4594713755775259299
+    second: SkySentinel_clean_148
+  - first:
+      213: -1043951929728704943
+    second: SkySentinel_clean_149
+  - first:
+      213: 7546320758523631308
+    second: SkySentinel_clean_150
+  - first:
+      213: 8818386887282001238
+    second: SkySentinel_clean_151
+  - first:
+      213: 3097918783237185674
+    second: SkySentinel_clean_152
+  - first:
+      213: -7858262788424593010
+    second: SkySentinel_clean_153
+  - first:
+      213: 1632443935267900112
+    second: SkySentinel_clean_154
+  - first:
+      213: 3173686314517171030
+    second: SkySentinel_clean_155
+  - first:
+      213: -1039347166532007380
+    second: SkySentinel_clean_156
+  - first:
+      213: 7954154465460366703
+    second: SkySentinel_clean_157
+  - first:
+      213: 365291980131649759
+    second: SkySentinel_clean_158
+  - first:
+      213: -7627242571252679807
+    second: SkySentinel_clean_159
+  - first:
+      213: -4504251209198009305
+    second: SkySentinel_clean_160
+  - first:
+      213: 6138278357555516429
+    second: SkySentinel_clean_161
+  - first:
+      213: 3946328516526338167
+    second: SkySentinel_clean_162
+  - first:
+      213: 7846601871671337295
+    second: SkySentinel_clean_163
+  - first:
+      213: 7215938586541694995
+    second: SkySentinel_clean_164
+  - first:
+      213: -8937280945889990857
+    second: SkySentinel_clean_165
+  - first:
+      213: -3021547249110132396
+    second: SkySentinel_clean_166
+  - first:
+      213: 7090389581556443052
+    second: SkySentinel_clean_167
+  - first:
+      213: -1598790098841706717
+    second: SkySentinel_clean_168
+  - first:
+      213: -6714057593198906485
+    second: SkySentinel_clean_169
+  - first:
+      213: 790078849565691055
+    second: SkySentinel_clean_170
+  - first:
+      213: 3379117490798760221
+    second: SkySentinel_clean_171
+  - first:
+      213: 9148630277675333026
+    second: SkySentinel_clean_172
+  - first:
+      213: -8678908944134559694
+    second: SkySentinel_clean_173
+  - first:
+      213: -5430911058561772039
+    second: SkySentinel_clean_174
+  - first:
+      213: 1066006915375330119
+    second: SkySentinel_clean_175
+  - first:
+      213: 7378523866879352607
+    second: SkySentinel_clean_176
+  - first:
+      213: -9116466109661884485
+    second: SkySentinel_clean_177
+  - first:
+      213: -4934764934857220931
+    second: SkySentinel_clean_178
+  - first:
+      213: 2966274240905898565
+    second: SkySentinel_clean_179
+  - first:
+      213: -5948223730009340862
+    second: SkySentinel_clean_180
+  - first:
+      213: 6826845148614158574
+    second: SkySentinel_clean_181
+  - first:
+      213: -2661106359414333694
+    second: SkySentinel_clean_182
+  - first:
+      213: 7338023326891991755
+    second: SkySentinel_clean_183
+  - first:
+      213: 4369120903608312100
+    second: SkySentinel_clean_184
+  - first:
+      213: 3713135546810808374
+    second: SkySentinel_clean_185
+  - first:
+      213: -4307603942830301504
+    second: SkySentinel_clean_186
+  - first:
+      213: -1993734196790290359
+    second: SkySentinel_clean_187
+  - first:
+      213: -8357362937604870535
+    second: SkySentinel_clean_188
+  - first:
+      213: -4882405784052415237
+    second: SkySentinel_clean_189
+  - first:
+      213: 7723774516827972455
+    second: SkySentinel_clean_190
+  - first:
+      213: -7277199060708996537
+    second: SkySentinel_clean_191
+  - first:
+      213: 714037054004408286
+    second: SkySentinel_clean_192
+  - first:
+      213: -8785725354814574502
+    second: SkySentinel_clean_193
+  - first:
+      213: -8372715293099820890
+    second: SkySentinel_clean_194
+  - first:
+      213: 575966410844663338
+    second: SkySentinel_clean_195
+  - first:
+      213: 7019396607441915073
+    second: SkySentinel_clean_196
+  - first:
+      213: -4570752317500438315
+    second: SkySentinel_clean_197
+  - first:
+      213: -2913958792394368984
+    second: SkySentinel_clean_198
+  - first:
+      213: -7885742144707529128
+    second: SkySentinel_clean_199
+  - first:
+      213: -4761150637172393473
+    second: SkySentinel_clean_200
+  - first:
+      213: 2688809708794397216
+    second: SkySentinel_clean_201
+  - first:
+      213: 6088177363759440349
+    second: SkySentinel_clean_202
+  - first:
+      213: 8433635232731589417
+    second: SkySentinel_clean_203
+  - first:
+      213: 2762165673492694223
+    second: SkySentinel_clean_204
+  - first:
+      213: 8117493994416221259
+    second: SkySentinel_clean_205
+  - first:
+      213: 4269611087049366040
+    second: SkySentinel_clean_206
+  - first:
+      213: 1381418958617938425
+    second: SkySentinel_clean_207
+  - first:
+      213: 757272981545466699
+    second: SkySentinel_clean_208
+  - first:
+      213: 8258400697575805438
+    second: SkySentinel_clean_209
+  - first:
+      213: -1151415136058688394
+    second: SkySentinel_clean_210
+  - first:
+      213: 3289168023456717739
+    second: SkySentinel_clean_211
+  - first:
+      213: 4534938868197922478
+    second: SkySentinel_clean_212
+  - first:
+      213: 6230334986625060249
+    second: SkySentinel_clean_213
+  - first:
+      213: -5690803533651578879
+    second: SkySentinel_clean_214
+  - first:
+      213: -6988994022203928735
+    second: SkySentinel_clean_215
+  - first:
+      213: 4568198675556500195
+    second: SkySentinel_clean_216
+  - first:
+      213: -8213370774144389486
+    second: SkySentinel_clean_217
+  - first:
+      213: 4217442274441079259
+    second: SkySentinel_clean_218
+  - first:
+      213: 4043727967941802266
+    second: SkySentinel_clean_219
+  - first:
+      213: 3382817797583656358
+    second: SkySentinel_clean_220
+  - first:
+      213: -7195718545921312144
+    second: SkySentinel_clean_221
+  - first:
+      213: 8954027978221855618
+    second: SkySentinel_clean_222
+  - first:
+      213: 703283402778371628
+    second: SkySentinel_clean_223
+  - first:
+      213: -4237995329141945293
+    second: SkySentinel_clean_224
+  - first:
+      213: -8321461937362332791
+    second: SkySentinel_clean_225
+  - first:
+      213: 4033120679844416093
+    second: SkySentinel_clean_226
+  - first:
+      213: -1022713577774655758
+    second: SkySentinel_clean_227
+  - first:
+      213: -3245268049198583103
+    second: SkySentinel_clean_228
+  - first:
+      213: 8238143978706105994
+    second: SkySentinel_clean_229
+  - first:
+      213: -4771646416994471131
+    second: SkySentinel_clean_230
+  - first:
+      213: -7589620209625008505
+    second: SkySentinel_clean_231
+  - first:
+      213: -1925086381260518954
+    second: SkySentinel_clean_232
+  - first:
+      213: 3363099701580093374
+    second: SkySentinel_clean_233
+  - first:
+      213: -3145988808337523129
+    second: SkySentinel_clean_234
+  - first:
+      213: -7177496435319671119
+    second: SkySentinel_clean_235
+  - first:
+      213: -8001517583265520679
+    second: SkySentinel_clean_236
+  - first:
+      213: 162154012069011387
+    second: SkySentinel_clean_237
+  - first:
+      213: -3691704061802551862
+    second: SkySentinel_clean_238
+  - first:
+      213: -8785909915311825932
+    second: SkySentinel_clean_239
+  - first:
+      213: 3295046423894549945
+    second: SkySentinel_clean_240
+  - first:
+      213: -5538344324078356220
+    second: SkySentinel_clean_241
+  - first:
+      213: 1132329591598412547
+    second: SkySentinel_clean_242
+  - first:
+      213: 3477527431950596259
+    second: SkySentinel_clean_243
+  - first:
+      213: -8946279736894880891
+    second: SkySentinel_clean_244
+  - first:
+      213: 4205458412798880920
+    second: SkySentinel_clean_245
+  - first:
+      213: -4621391682190315477
+    second: SkySentinel_clean_246
+  - first:
+      213: 8255968036572251994
+    second: SkySentinel_clean_247
+  - first:
+      213: 4379502983892690090
+    second: SkySentinel_clean_248
+  - first:
+      213: -8087509783112509092
+    second: SkySentinel_clean_249
+  - first:
+      213: -865161595568303239
+    second: SkySentinel_clean_250
+  - first:
+      213: -1621511274185944473
+    second: SkySentinel_clean_251
+  - first:
+      213: -2412065474674442465
+    second: SkySentinel_clean_252
+  - first:
+      213: -2243359788921592453
+    second: SkySentinel_clean_253
+  - first:
+      213: 4795269462594823337
+    second: SkySentinel_clean_254
+  - first:
+      213: 2386812292899021707
+    second: SkySentinel_clean_255
+  - first:
+      213: 5243225403357428270
+    second: SkySentinel_clean_256
+  - first:
+      213: 1006820716150571791
+    second: SkySentinel_clean_257
+  - first:
+      213: -8330716646399013914
+    second: SkySentinel_clean_258
+  - first:
+      213: -8727686479923365837
+    second: SkySentinel_clean_259
+  - first:
+      213: -1956761970615287725
+    second: SkySentinel_clean_260
+  - first:
+      213: -2065786259045505022
+    second: SkySentinel_clean_261
+  - first:
+      213: 1597353866786067829
+    second: SkySentinel_clean_262
+  - first:
+      213: 4307765171728337727
+    second: SkySentinel_clean_263
+  - first:
+      213: -1073347617749179520
+    second: SkySentinel_clean_264
+  - first:
+      213: -3945478524553819087
+    second: SkySentinel_clean_265
+  - first:
+      213: 7601784679429471717
+    second: SkySentinel_clean_266
+  - first:
+      213: 2359850581406415967
+    second: SkySentinel_clean_267
+  - first:
+      213: -5618374414152904404
+    second: SkySentinel_clean_268
+  - first:
+      213: 8403955522993385663
+    second: SkySentinel_clean_269
+  - first:
+      213: 2937636978697529659
+    second: SkySentinel_clean_270
+  - first:
+      213: -8025890519982695846
+    second: SkySentinel_clean_271
+  - first:
+      213: -7911676309902204818
+    second: SkySentinel_clean_272
+  - first:
+      213: 6588169970901085355
+    second: SkySentinel_clean_273
+  - first:
+      213: -8337070521578890357
+    second: SkySentinel_clean_274
+  - first:
+      213: 6423379031909684146
+    second: SkySentinel_clean_275
+  - first:
+      213: -8696899225094140363
+    second: SkySentinel_clean_276
+  - first:
+      213: -4802557154092432638
+    second: SkySentinel_clean_277
+  - first:
+      213: 1688949800723276150
+    second: SkySentinel_clean_278
+  - first:
+      213: -4893983979360346783
+    second: SkySentinel_clean_279
+  - first:
+      213: 8693768646641007797
+    second: SkySentinel_clean_280
+  - first:
+      213: 5981887874455815480
+    second: SkySentinel_clean_281
+  - first:
+      213: 5756847482767813477
+    second: SkySentinel_clean_282
+  - first:
+      213: -7772394797223882271
+    second: SkySentinel_clean_283
+  - first:
+      213: 343727548356761223
+    second: SkySentinel_clean_284
+  - first:
+      213: -4373286127183702294
+    second: SkySentinel_clean_285
+  - first:
+      213: 1368059871214750078
+    second: SkySentinel_clean_286
+  - first:
+      213: -2568119879923540370
+    second: SkySentinel_clean_287
+  - first:
+      213: -1202496813134126158
+    second: SkySentinel_clean_288
+  - first:
+      213: 6193076774084905016
+    second: SkySentinel_clean_289
+  - first:
+      213: -3033454608803123067
+    second: SkySentinel_clean_290
+  - first:
+      213: 7930666016130056437
+    second: SkySentinel_clean_291
+  - first:
+      213: -1410775085342181080
+    second: SkySentinel_clean_292
+  - first:
+      213: -3241384454206269548
+    second: SkySentinel_clean_293
+  - first:
+      213: 639055820994790159
+    second: SkySentinel_clean_294
+  - first:
+      213: -8066587145262308328
+    second: SkySentinel_clean_295
+  - first:
+      213: 8123167427030333085
+    second: SkySentinel_clean_296
+  - first:
+      213: -8580896129623498798
+    second: SkySentinel_clean_297
+  - first:
+      213: -8981270485606112047
+    second: SkySentinel_clean_298
+  - first:
+      213: 3186556738059672974
+    second: SkySentinel_clean_299
+  - first:
+      213: -5619377394581489754
+    second: SkySentinel_clean_300
+  - first:
+      213: -2498660460829068292
+    second: SkySentinel_clean_301
+  - first:
+      213: 9013330634572144
+    second: SkySentinel_clean_302
+  - first:
+      213: -8548507647748000715
+    second: SkySentinel_clean_303
+  - first:
+      213: 8591717311930821712
+    second: SkySentinel_clean_304
+  - first:
+      213: -5881635638227041443
+    second: SkySentinel_clean_305
+  - first:
+      213: -952560875869766173
+    second: SkySentinel_clean_306
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sk_idle_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 834
+        width: 94
+        height: 144
+      alignment: 9
+      pivot: {x: 0.51775545, y: 0.50837046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f632e4b0bee272344ab2eb3a8e45fc0f
+      internalID: 1525127668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_idle_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 834
+        width: 85
+        height: 145
+      alignment: 9
+      pivot: {x: 0.4837622, y: 0.50880176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311812ed14afde34fa68df678f4b933c
+      internalID: -1529999451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_idle_2
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 833
+        width: 82
+        height: 145
+      alignment: 9
+      pivot: {x: 0.4975529, y: 0.51522267}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7581b466ed5dd234c9640c11c934d246
+      internalID: -1210604331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_idle_3
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 833
+        width: 83
+        height: 145
+      alignment: 9
+      pivot: {x: 0.4956733, y: 0.51408523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb25c3f3385ca0a40a1fd253d62e6fb6
+      internalID: -1372130198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_idle_4
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 833
+        width: 83
+        height: 145
+      alignment: 9
+      pivot: {x: 0.5033026, y: 0.51327366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b8a68dcb35e88f4295b1ebedfc0a83f
+      internalID: -265927111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_idle_5
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 833
+        width: 85
+        height: 146
+      alignment: 9
+      pivot: {x: 0.48914042, y: 0.5139789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b325601cc2a2a154c988ef93cc973831
+      internalID: -1965471645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_0
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 850
+        width: 79
+        height: 113
+      alignment: 9
+      pivot: {x: 0.56647813, y: 0.48330382}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccdf1cc1cda3a344795dbd0b59241e24
+      internalID: -1089426114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_1
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 834
+        width: 96
+        height: 130
+      alignment: 9
+      pivot: {x: 0.4419316, y: 0.4919937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d389c00d90696634f99b586939554978
+      internalID: 592034448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_2
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 841
+        width: 109
+        height: 130
+      alignment: 9
+      pivot: {x: 0.38679123, y: 0.49829578}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf9bec3119b28a45af6bd0db291195f
+      internalID: 90636250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_3
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 835
+        width: 98
+        height: 121
+      alignment: 9
+      pivot: {x: 0.6161546, y: 0.47392714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0be5f41e474f2b349847ce7e6802ed24
+      internalID: 1702725663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_4
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 832
+        width: 104
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5947968, y: 0.49286693}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf30e071ce6ef842be8bafb5ffda4d7
+      internalID: -1085018288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_float_5
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 837
+        width: 91
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5553743, y: 0.5011876}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510dc75fe3f03bc43abd33ac32685439
+      internalID: -1427183389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_bolt_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 646
+        width: 70
+        height: 118
+      alignment: 9
+      pivot: {x: 0.41528085, y: 0.5145941}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb4444d908f1524297afcaca95604bb
+      internalID: -1292891854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_bolt_1
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 646
+        width: 81
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45579383, y: 0.5208657}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82a1c7e604c16441af84aebfd61c84f
+      internalID: -1231481406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_bolt_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 652
+        width: 67
+        height: 109
+      alignment: 9
+      pivot: {x: 0.40899548, y: 0.5066358}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec372407f57996d42a3040f8976e8dfe
+      internalID: -1169768910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_bolt_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 653
+        width: 68
+        height: 104
+      alignment: 9
+      pivot: {x: 0.37669662, y: 0.5007192}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f368228a14ff54cb94d6307c393fbb
+      internalID: 900776101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_bolt_4
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 652
+        width: 57
+        height: 105
+      alignment: 9
+      pivot: {x: 0.4164094, y: 0.50104713}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06082dabefdf82249bb3102372dc22e5
+      internalID: -1369279340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_0
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 632
+        width: 52
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5142335, y: 0.52522385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a80ba1011ddb98489de97d9d25881ae
+      internalID: -84941886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_1
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 633
+        width: 62
+        height: 130
+      alignment: 9
+      pivot: {x: 0.49456987, y: 0.5442527}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 547cc34294b14434e94a11896f1bae9f
+      internalID: 1095048776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_2
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 632
+        width: 51
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5069152, y: 0.53050226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e0fa2ab0c440941826cc9dafd5acf7
+      internalID: -957041321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_3
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 633
+        width: 56
+        height: 115
+      alignment: 9
+      pivot: {x: 0.4972133, y: 0.5533957}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d1c817d403029429c9ddd2d293eae1
+      internalID: 1256270654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_4
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 633
+        width: 50
+        height: 130
+      alignment: 9
+      pivot: {x: 0.49968556, y: 0.5305771}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7564e8c8a9593748bf104dd3d7e52e6
+      internalID: 910583217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_beam_5
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 634
+        width: 64
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5020598, y: 0.5133919}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b45d8625407c19949911d232b5df257f
+      internalID: -150985851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 434
+        width: 85
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5022911, y: 0.5001867}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef3ae55d4126e3642a5216d7f483a729
+      internalID: 1600324487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 436
+        width: 71
+        height: 116
+      alignment: 9
+      pivot: {x: 0.46767238, y: 0.53012764}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7b7ad2945a8e242aa1ee82c6c75110
+      internalID: -2099481323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 437
+        width: 101
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5358845, y: 0.5165098}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57220c59b9a8f646ad4e25980bd949e
+      internalID: 922581222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_3
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 431
+        width: 110
+        height: 125
+      alignment: 9
+      pivot: {x: 0.45100498, y: 0.54315937}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63d9492778162b540aa629c9e25a035d
+      internalID: -1317034577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_4
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 441
+        width: 64
+        height: 118
+      alignment: 9
+      pivot: {x: 0.46439573, y: 0.5331991}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1f08ba7bc8c424fad59be117003825
+      internalID: -1561287871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_5
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 441
+        width: 80
+        height: 115
+      alignment: 9
+      pivot: {x: 0.50619805, y: 0.50603104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb91993331a4a44e9a02203fd1276b2
+      internalID: -2125022319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrage_6
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 436
+        width: 82
+        height: 116
+      alignment: 9
+      pivot: {x: 0.50183445, y: 0.53069437}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9494e4e5786646149bc6c4c20c7a979a
+      internalID: -1494300073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 225
+        width: 69
+        height: 107
+      alignment: 9
+      pivot: {x: 0.49957177, y: 0.48987556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acacc2b75755c743b33c77c26d2d2bf
+      internalID: 286277392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 227
+        width: 79
+        height: 101
+      alignment: 9
+      pivot: {x: 0.50700825, y: 0.50226283}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab6ad43d3d4ff804a8bff057346cad04
+      internalID: 27331128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_2
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 242
+        width: 97
+        height: 103
+      alignment: 9
+      pivot: {x: 0.49287036, y: 0.40829366}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9b6da62f9b8734baddea471831d044
+      internalID: -1270951427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_3
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 235
+        width: 82
+        height: 112
+      alignment: 9
+      pivot: {x: 0.4963116, y: 0.4941857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28efe6c8694ecc44dbcfda0560cbce98
+      internalID: -532672469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_4
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 228
+        width: 81
+        height: 111
+      alignment: 9
+      pivot: {x: 0.4962548, y: 0.48623842}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8169d011421fba549bace79e3f9a86d4
+      internalID: -1954835294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_barrier_5
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 228
+        width: 73
+        height: 118
+      alignment: 9
+      pivot: {x: 0.48947114, y: 0.5135452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f17a038225c1b341acaac297fcbf544
+      internalID: -1519799867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 60
+        width: 59
+        height: 81
+      alignment: 9
+      pivot: {x: 0.53497046, y: 0.51508695}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af2db0afc508744fab4ffa2331e50e4
+      internalID: 989057013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 59
+        width: 64
+        height: 93
+      alignment: 9
+      pivot: {x: 0.52601826, y: 0.519097}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 646dddfb32e3e234fbfc6af21c422fda
+      internalID: 135664831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 52
+        width: 55
+        height: 100
+      alignment: 9
+      pivot: {x: 0.43220735, y: 0.50810856}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c5c1e3f562f9d4b9429b727aaeaf8d
+      internalID: 1644953532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 55
+        width: 64
+        height: 96
+      alignment: 9
+      pivot: {x: 0.48834038, y: 0.4905263}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe52c093ded1f04cb1eff00614e0070
+      internalID: -1172071267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_hurt_4
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 51
+        width: 58
+        height: 101
+      alignment: 9
+      pivot: {x: 0.48084992, y: 0.5060484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c303391cb907db46a591341fc776a44
+      internalID: 1017922599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_death_0
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 46
+        width: 73
+        height: 102
+      alignment: 9
+      pivot: {x: 0.4889922, y: 0.50010616}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c09f4e4a328c6e4cbe012e1795a42f5
+      internalID: -1690665541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_death_1
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 46
+        width: 67
+        height: 102
+      alignment: 9
+      pivot: {x: 0.47740996, y: 0.49657902}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4f03411e1a5f7741832bfd7b08df809
+      internalID: 428287038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_death_2
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 43
+        width: 74
+        height: 107
+      alignment: 9
+      pivot: {x: 0.5093346, y: 0.4890958}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6020437a5dfb29743928608b3c3708a1
+      internalID: 1047818655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_death_3
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 39
+        width: 99
+        height: 93
+      alignment: 9
+      pivot: {x: 0.53047323, y: 0.51007706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c268250b242e84ca98267725524cb7
+      internalID: 220928916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_death_4
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 33
+        width: 90
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5170284, y: 0.45726585}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6520d7da8ffd0784080f59af4abd4644
+      internalID: -392153678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_bolt
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 674
+        width: 132
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4c8584778f2394c8f998080b6df723
+      internalID: -317082151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_impact
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 678
+        width: 68
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8264e6d23a030b4393f0f113e8cd1a2
+      internalID: -259257372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_orb_0
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 450
+        width: 100
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385383137559ad542934208c14061185
+      internalID: 1381622267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_orb_1
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 453
+        width: 88
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36879c7ab032c9846a25f53da1f927dc
+      internalID: 525263464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_orb_2
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 450
+        width: 47
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10effdb8394e7cc41b3777474c4ae67f
+      internalID: -1251252337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_orb_3
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 451
+        width: 34
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f72bdc981c9e984da1ff63b8c4f692b
+      internalID: -1001815276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_beam
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 595
+        width: 87
+        height: 179
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f13b2c0b2dc544599fe92e65ce8e71
+      internalID: -1446512550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_beamring
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 595
+        width: 101
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7a430ebe854e2d4da46691db6b92c8e
+      internalID: 145692874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_pulse_0
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 241
+        width: 59
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 440836db77ad2214ab27adc5cfa65e6b
+      internalID: 298740485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_pulse_1
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 223
+        width: 88
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76eab7d604a956946a0badc6e868c165
+      internalID: -138009653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_pulse_2
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 214
+        width: 115
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86bafce25dce7d94a8fc393b4830e9c9
+      internalID: -1880036525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_pulse_3
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 200
+        width: 124
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7340f4d32c7348143a29f7782e699578
+      internalID: 622167356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sk_fx_pulse_4
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 200
+        width: 162
+        height: 142
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84781711bc1ae8647ad25bfbb80e6874
+      internalID: -1099828693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 51cb7d767ce0b1e4da0340b8288676c2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sk_barrage_0: 1600324487
+      sk_barrage_1: -2099481323
+      sk_barrage_2: 922581222
+      sk_barrage_3: -1317034577
+      sk_barrage_4: -1561287871
+      sk_barrage_5: -2125022319
+      sk_barrage_6: -1494300073
+      sk_barrier_0: 286277392
+      sk_barrier_1: 27331128
+      sk_barrier_2: -1270951427
+      sk_barrier_3: -532672469
+      sk_barrier_4: -1954835294
+      sk_barrier_5: -1519799867
+      sk_beam_0: -84941886
+      sk_beam_1: 1095048776
+      sk_beam_2: -957041321
+      sk_beam_3: 1256270654
+      sk_beam_4: 910583217
+      sk_beam_5: -150985851
+      sk_bolt_0: -1292891854
+      sk_bolt_1: -1231481406
+      sk_bolt_2: -1169768910
+      sk_bolt_3: 900776101
+      sk_bolt_4: -1369279340
+      sk_death_0: -1690665541
+      sk_death_1: 428287038
+      sk_death_2: 1047818655
+      sk_death_3: 220928916
+      sk_death_4: -392153678
+      sk_float_0: -1089426114
+      sk_float_1: 592034448
+      sk_float_2: 90636250
+      sk_float_3: 1702725663
+      sk_float_4: -1085018288
+      sk_float_5: -1427183389
+      sk_fx_beam: -1446512550
+      sk_fx_beamring: 145692874
+      sk_fx_bolt: -317082151
+      sk_fx_impact: -259257372
+      sk_fx_orb_0: 1381622267
+      sk_fx_orb_1: 525263464
+      sk_fx_orb_2: -1251252337
+      sk_fx_orb_3: -1001815276
+      sk_fx_pulse_0: 298740485
+      sk_fx_pulse_1: -138009653
+      sk_fx_pulse_2: -1880036525
+      sk_fx_pulse_3: 622167356
+      sk_fx_pulse_4: -1099828693
+      sk_hurt_0: 989057013
+      sk_hurt_1: 135664831
+      sk_hurt_2: 1644953532
+      sk_hurt_3: -1172071267
+      sk_hurt_4: 1017922599
+      sk_idle_0: 1525127668
+      sk_idle_1: -1529999451
+      sk_idle_2: -1210604331
+      sk_idle_3: -1372130198
+      sk_idle_4: -265927111
+      sk_idle_5: -1965471645
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

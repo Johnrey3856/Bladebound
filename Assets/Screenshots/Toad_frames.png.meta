@@ -1,0 +1,2067 @@
+fileFormatVersion: 2
+guid: 8cb4aa1575bd8d4468b61b16fd298565
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2219870941233771385
+    second: Toad_frames_0
+  - first:
+      213: -6603236252381726053
+    second: Toad_frames_1
+  - first:
+      213: 7471973053088226314
+    second: Toad_frames_2
+  - first:
+      213: -1987671123956487343
+    second: Toad_frames_3
+  - first:
+      213: -6599526159091869932
+    second: Toad_frames_4
+  - first:
+      213: -214165284220633761
+    second: Toad_frames_5
+  - first:
+      213: -6248001470625228130
+    second: Toad_frames_6
+  - first:
+      213: 6822361284419690402
+    second: Toad_frames_7
+  - first:
+      213: -2863163218807959135
+    second: Toad_frames_8
+  - first:
+      213: 3447152887687112097
+    second: Toad_frames_9
+  - first:
+      213: -7979925102456617352
+    second: Toad_frames_10
+  - first:
+      213: -2065725375670781861
+    second: Toad_frames_11
+  - first:
+      213: -2707563617675337789
+    second: Toad_frames_12
+  - first:
+      213: 1869449650388550685
+    second: Toad_frames_13
+  - first:
+      213: -2342371773342995939
+    second: Toad_frames_14
+  - first:
+      213: -7024650296611153094
+    second: Toad_frames_15
+  - first:
+      213: 1204462357275064572
+    second: Toad_frames_16
+  - first:
+      213: 2251266463662822018
+    second: Toad_frames_17
+  - first:
+      213: -5541426610601029196
+    second: Toad_frames_18
+  - first:
+      213: 8557076429320006596
+    second: Toad_frames_19
+  - first:
+      213: -8949458935616446859
+    second: Toad_frames_20
+  - first:
+      213: 7991429360419378619
+    second: Toad_frames_21
+  - first:
+      213: -7879448076721390835
+    second: Toad_frames_22
+  - first:
+      213: 6449730951462750533
+    second: Toad_frames_23
+  - first:
+      213: 444592748735257810
+    second: Toad_frames_24
+  - first:
+      213: 3073628599160037815
+    second: Toad_frames_25
+  - first:
+      213: 3765420921650221655
+    second: Toad_frames_26
+  - first:
+      213: 681955198068185097
+    second: Toad_frames_27
+  - first:
+      213: -1918173657642880759
+    second: Toad_frames_28
+  - first:
+      213: 4513553036658139940
+    second: Toad_frames_29
+  - first:
+      213: -8174586483668645853
+    second: Toad_frames_30
+  - first:
+      213: -191012464818523259
+    second: Toad_frames_31
+  - first:
+      213: -3512176682362171442
+    second: Toad_frames_32
+  - first:
+      213: -3364440741572350615
+    second: Toad_frames_33
+  - first:
+      213: -4071737651553987154
+    second: Toad_frames_34
+  - first:
+      213: 830392715941112159
+    second: Toad_frames_35
+  - first:
+      213: 6522486910788068485
+    second: Toad_frames_36
+  - first:
+      213: 5980220071673951658
+    second: Toad_frames_37
+  - first:
+      213: -2617543979014629448
+    second: Toad_frames_38
+  - first:
+      213: -4753779873272771131
+    second: Toad_frames_39
+  - first:
+      213: -2740927873737583083
+    second: Toad_frames_40
+  - first:
+      213: -6344873273218423116
+    second: Toad_frames_41
+  - first:
+      213: -2817460902955094365
+    second: Toad_frames_42
+  - first:
+      213: 6566075403196355276
+    second: Toad_frames_43
+  - first:
+      213: 3597209249346170477
+    second: Toad_frames_44
+  - first:
+      213: -1372910771439893285
+    second: Toad_frames_45
+  - first:
+      213: 6298484915421219135
+    second: Toad_frames_46
+  - first:
+      213: -655218839243322383
+    second: Toad_frames_47
+  - first:
+      213: -4396180504305591758
+    second: Toad_frames_48
+  - first:
+      213: 959953273908279856
+    second: Toad_frames_49
+  - first:
+      213: -1793734179667290104
+    second: Toad_frames_50
+  - first:
+      213: 5142489622378779809
+    second: Toad_frames_51
+  - first:
+      213: -2644494582385115397
+    second: Toad_frames_52
+  - first:
+      213: 2294611755640297923
+    second: Toad_frames_53
+  - first:
+      213: 5750502133254008668
+    second: Toad_frames_54
+  - first:
+      213: 189264824062026410
+    second: Toad_frames_55
+  - first:
+      213: 798927491662695731
+    second: Toad_frames_56
+  - first:
+      213: -3818641179725332998
+    second: Toad_frames_57
+  - first:
+      213: 869321864989178836
+    second: Toad_frames_58
+  - first:
+      213: -3647453675133501098
+    second: Toad_frames_59
+  - first:
+      213: 112991518093634316
+    second: Toad_frames_60
+  - first:
+      213: -6399302358005985057
+    second: Toad_frames_61
+  - first:
+      213: 3859836872254777073
+    second: Toad_frames_62
+  - first:
+      213: 1088529045305960840
+    second: Toad_frames_63
+  - first:
+      213: 466463768606234090
+    second: Toad_frames_64
+  - first:
+      213: -4299413736233137295
+    second: Toad_frames_65
+  - first:
+      213: 5254539638006201185
+    second: Toad_frames_66
+  - first:
+      213: -5107965371785762409
+    second: Toad_frames_67
+  - first:
+      213: -8768402669295315166
+    second: Toad_frames_68
+  - first:
+      213: -2750558704578733893
+    second: Toad_frames_69
+  - first:
+      213: 4934604459005705412
+    second: Toad_frames_70
+  - first:
+      213: -1665809138190587325
+    second: Toad_frames_71
+  - first:
+      213: -1641279009600780627
+    second: Toad_frames_72
+  - first:
+      213: -8654887997942457006
+    second: Toad_frames_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Toad_frames_0
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 371
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97373731cd09ece10800000000000000
+      internalID: 2219870941233771385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 371
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a3ec82d979c54a0800000000000000
+      internalID: -6603236252381726053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_2
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 354
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c5d9057e7c1b760800000000000000
+      internalID: 7471973053088226314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_3
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 354
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ba546d4af5a64e0800000000000000
+      internalID: -1987671123956487343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_4
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 354
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4175e619ce5c964a0800000000000000
+      internalID: -6599526159091869932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 354
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dfec60fc1270df0800000000000000
+      internalID: -214165284220633761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_6
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 354
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ad34b04c3aa49a0800000000000000
+      internalID: -6248001470625228130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_7
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 354
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af96371175edae50800000000000000
+      internalID: 6822361284419690402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_8
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 354
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1dcf0e8300448d0800000000000000
+      internalID: -2863163218807959135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_9
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 317
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a56d0d994fb6df20800000000000000
+      internalID: 3447152887687112097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_10
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 316
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c9d5166c914190800000000000000
+      internalID: -7979925102456617352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_11
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 317
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58f1ab27b11553e0800000000000000
+      internalID: -2065725375670781861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_12
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 299
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf90b92c3dcc6ad0800000000000000
+      internalID: -2707563617675337789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_13
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 299
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1443e06d8e91f910800000000000000
+      internalID: 1869449650388550685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_14
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 299
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a2df558493e7fd0800000000000000
+      internalID: -2342371773342995939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_15
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 299
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b562ff5cd638e90800000000000000
+      internalID: -7024650296611153094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_16
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 299
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8b5b6e12c17b010800000000000000
+      internalID: 1204462357275064572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_17
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 299
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2825f55cbea1e3f10800000000000000
+      internalID: 2251266463662822018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 262
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b19a3e7bd5e813b0800000000000000
+      internalID: -5541426610601029196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_19
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 262
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbac75dca7d0c670800000000000000
+      internalID: 8557076429320006596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 262
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ed2aaa3822dc380800000000000000
+      internalID: -8949458935616446859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_21
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 244
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb59c63b9a247ee60800000000000000
+      internalID: 7991429360419378619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_22
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 244
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bf2e8a8b396a290800000000000000
+      internalID: -7879448076721390835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_23
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 244
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54987c2d02c028950800000000000000
+      internalID: 6449730951462750533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_24
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 244
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc541adfb28b2600800000000000000
+      internalID: 444592748735257810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_25
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 244
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b16a681de8b7aa20800000000000000
+      internalID: 3073628599160037815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_26
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 207
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75219c0d066714430800000000000000
+      internalID: 3765420921650221655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_27
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 207
+        width: 26
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908d595b3aac67900800000000000000
+      internalID: 681955198068185097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_28
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 207
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9013fa6a8374165e0800000000000000
+      internalID: -1918173657642880759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_29
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 207
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423e4e0b29c53ae30800000000000000
+      internalID: 4513553036658139940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_30
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 189
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328883767e80e8e80800000000000000
+      internalID: -8174586483668645853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_31
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 189
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583f1dedc23695df0800000000000000
+      internalID: -191012464818523259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_32
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 189
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf846b6aed324fc0800000000000000
+      internalID: -3512176682362171442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_33
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 189
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d6aba98fa1f41d0800000000000000
+      internalID: -3364440741572350615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_34
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 189
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea59a8ccd284e77c0800000000000000
+      internalID: -4071737651553987154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_35
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 189
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59edb986c5268b00800000000000000
+      internalID: 830392715941112159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_36
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 189
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58468a9a947848a50800000000000000
+      internalID: 6522486910788068485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_37
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 152
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa579ca78720ef250800000000000000
+      internalID: 5980220071673951658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_38
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 148
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7ded29e9d9cabd0800000000000000
+      internalID: -2617543979014629448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_39
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 152
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdcc21546e270eb0800000000000000
+      internalID: -4753779873272771131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_40
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 134
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51697e2fe9446f9d0800000000000000
+      internalID: -2740927873737583083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_41
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 134
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b622f4ef5b72f7a0800000000000000
+      internalID: -6344873273218423116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_42
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 134
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae6fce7c3e56e8d0800000000000000
+      internalID: -2817460902955094365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_43
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 134
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2d2f76ac26f1b50800000000000000
+      internalID: 6566075403196355276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_44
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 134
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e2702e0cadbe130800000000000000
+      internalID: 3597209249346170477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_45
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 130
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd484086de072fce0800000000000000
+      internalID: -1372910771439893285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_46
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 134
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3986d6e8a6b86750800000000000000
+      internalID: 6298484915421219135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_47
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 128
+        width: 35
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb02ccefe138e6f0800000000000000
+      internalID: -655218839243322383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_48
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 98
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a1e509f11adf2c0800000000000000
+      internalID: -4396180504305591758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_49
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 97
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ab644aa60725d00800000000000000
+      internalID: 959953273908279856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_50
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 97
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808547764406b17e0800000000000000
+      internalID: -1793734179667290104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_51
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 93
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a41503c01bcd5740800000000000000
+      internalID: 5142489622378779809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_52
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 80
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe7d7e303edc4bd0800000000000000
+      internalID: -2644494582385115397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_53
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 80
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c910600c3918df10800000000000000
+      internalID: 2294611755640297923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_54
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 80
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f2bb40933edcf40800000000000000
+      internalID: 5750502133254008668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_55
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 80
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2a1beca5760a200800000000000000
+      internalID: 189264824062026410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_56
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 80
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d49dd125c561b00800000000000000
+      internalID: 798927491662695731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_57
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 80
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afdfacd3416710bc0800000000000000
+      internalID: -3818641179725332998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_58
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 80
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbf82e51a3701c00800000000000000
+      internalID: 869321864989178836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_59
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 80
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65189fe1534a16dc0800000000000000
+      internalID: -3647453675133501098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_60
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 42
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b6a92ef2d619100800000000000000
+      internalID: 112991518093634316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_61
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0dbbc096c1137a0800000000000000
+      internalID: -6399302358005985057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_62
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 38
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f663bd5f25e09530800000000000000
+      internalID: 3859836872254777073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_63
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 42
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8892821466b3b1f00800000000000000
+      internalID: 1088529045305960840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_64
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 43
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae55d5c7356397600800000000000000
+      internalID: 466463768606234090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_65
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 25
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b83657cf96554c0800000000000000
+      internalID: -4299413736233137295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_66
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 25
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bb19506ffdbe840800000000000000
+      internalID: 5254539638006201185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_67
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 25
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799a6b9be8cdc19b0800000000000000
+      internalID: -5107965371785762409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_68
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 25
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227d011ba30605680800000000000000
+      internalID: -8768402669295315166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_69
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 25
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8d9b76e6d04d9d0800000000000000
+      internalID: -2750558704578733893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_70
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 25
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccf71e5c9c3b7440800000000000000
+      internalID: 4934604459005705412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_71
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 25
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34aec862a6bd1e8e0800000000000000
+      internalID: -1665809138190587325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_72
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 25
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6c077cf610939e0800000000000000
+      internalID: -1641279009600780627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Toad_frames_73
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 0
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d19dfa839a3e780800000000000000
+      internalID: -8654887997942457006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Toad_frames_0: 2219870941233771385
+      Toad_frames_1: -6603236252381726053
+      Toad_frames_10: -7979925102456617352
+      Toad_frames_11: -2065725375670781861
+      Toad_frames_12: -2707563617675337789
+      Toad_frames_13: 1869449650388550685
+      Toad_frames_14: -2342371773342995939
+      Toad_frames_15: -7024650296611153094
+      Toad_frames_16: 1204462357275064572
+      Toad_frames_17: 2251266463662822018
+      Toad_frames_18: -5541426610601029196
+      Toad_frames_19: 8557076429320006596
+      Toad_frames_2: 7471973053088226314
+      Toad_frames_20: -8949458935616446859
+      Toad_frames_21: 7991429360419378619
+      Toad_frames_22: -7879448076721390835
+      Toad_frames_23: 6449730951462750533
+      Toad_frames_24: 444592748735257810
+      Toad_frames_25: 3073628599160037815
+      Toad_frames_26: 3765420921650221655
+      Toad_frames_27: 681955198068185097
+      Toad_frames_28: -1918173657642880759
+      Toad_frames_29: 4513553036658139940
+      Toad_frames_3: -1987671123956487343
+      Toad_frames_30: -8174586483668645853
+      Toad_frames_31: -191012464818523259
+      Toad_frames_32: -3512176682362171442
+      Toad_frames_33: -3364440741572350615
+      Toad_frames_34: -4071737651553987154
+      Toad_frames_35: 830392715941112159
+      Toad_frames_36: 6522486910788068485
+      Toad_frames_37: 5980220071673951658
+      Toad_frames_38: -2617543979014629448
+      Toad_frames_39: -4753779873272771131
+      Toad_frames_4: -6599526159091869932
+      Toad_frames_40: -2740927873737583083
+      Toad_frames_41: -6344873273218423116
+      Toad_frames_42: -2817460902955094365
+      Toad_frames_43: 6566075403196355276
+      Toad_frames_44: 3597209249346170477
+      Toad_frames_45: -1372910771439893285
+      Toad_frames_46: 6298484915421219135
+      Toad_frames_47: -655218839243322383
+      Toad_frames_48: -4396180504305591758
+      Toad_frames_49: 959953273908279856
+      Toad_frames_5: -214165284220633761
+      Toad_frames_50: -1793734179667290104
+      Toad_frames_51: 5142489622378779809
+      Toad_frames_52: -2644494582385115397
+      Toad_frames_53: 2294611755640297923
+      Toad_frames_54: 5750502133254008668
+      Toad_frames_55: 189264824062026410
+      Toad_frames_56: 798927491662695731
+      Toad_frames_57: -3818641179725332998
+      Toad_frames_58: 869321864989178836
+      Toad_frames_59: -3647453675133501098
+      Toad_frames_6: -6248001470625228130
+      Toad_frames_60: 112991518093634316
+      Toad_frames_61: -6399302358005985057
+      Toad_frames_62: 3859836872254777073
+      Toad_frames_63: 1088529045305960840
+      Toad_frames_64: 466463768606234090
+      Toad_frames_65: -4299413736233137295
+      Toad_frames_66: 5254539638006201185
+      Toad_frames_67: -5107965371785762409
+      Toad_frames_68: -8768402669295315166
+      Toad_frames_69: -2750558704578733893
+      Toad_frames_7: 6822361284419690402
+      Toad_frames_70: 4934604459005705412
+      Toad_frames_71: -1665809138190587325
+      Toad_frames_72: -1641279009600780627
+      Toad_frames_73: -8654887997942457006
+      Toad_frames_8: -2863163218807959135
+      Toad_frames_9: 3447152887687112097
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

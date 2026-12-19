@@ -1,0 +1,809 @@
+fileFormatVersion: 2
+guid: 940f61902e5dfd24ba5a2ee6dfdfb6e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8679625625404507190
+    second: Ignivar-flame_slash_and_fireball_0
+  - first:
+      213: 7550749964471392441
+    second: Ignivar-flame_slash_and_fireball_1
+  - first:
+      213: -145859722615386201
+    second: Ignivar-flame_slash_and_fireball_2
+  - first:
+      213: -3200781053084175397
+    second: Ignivar-flame_slash_and_fireball_3
+  - first:
+      213: 2333933173579099747
+    second: Ignivar-flame_slash_and_fireball_4
+  - first:
+      213: -8489515334443270715
+    second: Ignivar-flame_slash_and_fireball_5
+  - first:
+      213: -6862829002975150763
+    second: Ignivar-flame_slash_and_fireball_6
+  - first:
+      213: 3148782371901380757
+    second: Ignivar-flame_slash_and_fireball_7
+  - first:
+      213: 8720717280918285585
+    second: Ignivar-flame_slash_and_fireball_8
+  - first:
+      213: -1457754991364737455
+    second: Ignivar-flame_slash_and_fireball_9
+  - first:
+      213: 7706335766704206859
+    second: Ignivar-flame_slash_and_fireball_10
+  - first:
+      213: 5258497174814134496
+    second: Ignivar-flame_slash_and_fireball_11
+  - first:
+      213: -5188140396172378720
+    second: Ignivar-flame_slash_and_fireball_12
+  - first:
+      213: -709646163067781898
+    second: Ignivar-flame_slash_and_fireball_13
+  - first:
+      213: 3023435236731284833
+    second: Ignivar-flame_slash_and_fireball_14
+  - first:
+      213: -4088633149162333579
+    second: Ignivar-flame_slash_and_fireball_15
+  - first:
+      213: -623231660591411798
+    second: Ignivar-flame_slash_and_fireball_16
+  - first:
+      213: -2960393913283072321
+    second: Ignivar-flame_slash_and_fireball_17
+  - first:
+      213: 2311685817688636759
+    second: Ignivar-flame_slash_and_fireball_18
+  - first:
+      213: -7345849115945039676
+    second: Ignivar-flame_slash_and_fireball_19
+  - first:
+      213: 1753982504122577927
+    second: Ignivar-flame_slash_and_fireball_20
+  - first:
+      213: -8829491525718245644
+    second: Ignivar-flame_slash_and_fireball_21
+  - first:
+      213: 151832895276032002
+    second: Ignivar-flame_slash_and_fireball_22
+  - first:
+      213: 8336595471552408211
+    second: Ignivar-flame_slash_and_fireball_23
+  - first:
+      213: 4720659303440298961
+    second: Ignivar-flame_slash_and_fireball_24
+  - first:
+      213: -8953695579651133197
+    second: Ignivar-flame_slash_and_fireball_25
+  - first:
+      213: 2712481784654784392
+    second: Ignivar-flame_slash_and_fireball_26
+  - first:
+      213: 1916057919152469629
+    second: Ignivar-flame_slash_and_fireball_27
+  - first:
+      213: 1699757213056099797
+    second: Ignivar-flame_slash_and_fireball_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 1045
+        width: 129
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6340d990589347870800000000000000
+      internalID: 8679625625404507190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_1
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1045
+        width: 163
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b85c1c4617a9c860800000000000000
+      internalID: 7550749964471392441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_2
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1045
+        width: 116
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af0976ea5dc9fdf0800000000000000
+      internalID: -145859722615386201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_3
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1045
+        width: 174
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3fd17379a8493d0800000000000000
+      internalID: -3200781053084175397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_4
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 1045
+        width: 170
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36eaeac0bdbc36020800000000000000
+      internalID: 2333933173579099747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_5
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 789
+        width: 172
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdf64f58ce2f2a80800000000000000
+      internalID: -8489515334443270715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_6
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 789
+        width: 246
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55dfa63f16552c0a0800000000000000
+      internalID: -6862829002975150763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_7
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 789
+        width: 211
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598913062e8b2bb20800000000000000
+      internalID: 3148782371901380757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_8
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 786
+        width: 207
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11daeb3a926360970800000000000000
+      internalID: 8720717280918285585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_9
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 789
+        width: 195
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156f6221f8305cbe0800000000000000
+      internalID: -1457754991364737455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_10
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 533
+        width: 202
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04ba46cc8762fa60800000000000000
+      internalID: 7706335766704206859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_11
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 533
+        width: 197
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0113dd15fe9f840800000000000000
+      internalID: 5258497174814134496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_12
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 533
+        width: 168
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad7a413cc50008b0800000000000000
+      internalID: -5188140396172378720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_13
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 533
+        width: 199
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc30261394d626f0800000000000000
+      internalID: -709646163067781898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_14
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 533
+        width: 212
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d64c6345665f920800000000000000
+      internalID: 3023435236731284833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_15
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 276
+        width: 188
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ada4730d14247c0800000000000000
+      internalID: -4088633149162333579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_17
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 277
+        width: 194
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbea883bb619ae6d0800000000000000
+      internalID: -2960393913283072321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_18
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 277
+        width: 187
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75db3abd002c41020800000000000000
+      internalID: 2311685817688636759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_19
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 277
+        width: 167
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c88a76262d4e0a90800000000000000
+      internalID: -7345849115945039676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_20
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 277
+        width: 213
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704f9746bc5675810800000000000000
+      internalID: 1753982504122577927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_24
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 21
+        width: 208
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3b33710a6238140800000000000000
+      internalID: 4720659303440298961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_25
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 21
+        width: 163
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0b8eb1f451eb380800000000000000
+      internalID: -8953695579651133197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_26
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 21
+        width: 152
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887e012dfcba4a520800000000000000
+      internalID: 2712481784654784392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_27
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 21
+        width: 136
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7638289684379a10800000000000000
+      internalID: 1916057919152469629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-flame_slash_and_fireball_28
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 21
+        width: 132
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5ed98fd20c69710800000000000000
+      internalID: 1699757213056099797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6efa9b21738e36e4d989a57f07873b7a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ignivar-flame_slash_and_fireball_0: 8679625625404507190
+      Ignivar-flame_slash_and_fireball_1: 7550749964471392441
+      Ignivar-flame_slash_and_fireball_10: 7706335766704206859
+      Ignivar-flame_slash_and_fireball_11: 5258497174814134496
+      Ignivar-flame_slash_and_fireball_12: -5188140396172378720
+      Ignivar-flame_slash_and_fireball_13: -709646163067781898
+      Ignivar-flame_slash_and_fireball_14: 3023435236731284833
+      Ignivar-flame_slash_and_fireball_15: -4088633149162333579
+      Ignivar-flame_slash_and_fireball_16: -623231660591411798
+      Ignivar-flame_slash_and_fireball_17: -2960393913283072321
+      Ignivar-flame_slash_and_fireball_18: 2311685817688636759
+      Ignivar-flame_slash_and_fireball_19: -7345849115945039676
+      Ignivar-flame_slash_and_fireball_2: -145859722615386201
+      Ignivar-flame_slash_and_fireball_20: 1753982504122577927
+      Ignivar-flame_slash_and_fireball_21: -8829491525718245644
+      Ignivar-flame_slash_and_fireball_22: 151832895276032002
+      Ignivar-flame_slash_and_fireball_23: 8336595471552408211
+      Ignivar-flame_slash_and_fireball_24: 4720659303440298961
+      Ignivar-flame_slash_and_fireball_25: -8953695579651133197
+      Ignivar-flame_slash_and_fireball_26: 2712481784654784392
+      Ignivar-flame_slash_and_fireball_27: 1916057919152469629
+      Ignivar-flame_slash_and_fireball_28: 1699757213056099797
+      Ignivar-flame_slash_and_fireball_3: -3200781053084175397
+      Ignivar-flame_slash_and_fireball_4: 2333933173579099747
+      Ignivar-flame_slash_and_fireball_5: -8489515334443270715
+      Ignivar-flame_slash_and_fireball_6: -6862829002975150763
+      Ignivar-flame_slash_and_fireball_7: 3148782371901380757
+      Ignivar-flame_slash_and_fireball_8: 8720717280918285585
+      Ignivar-flame_slash_and_fireball_9: -1457754991364737455
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

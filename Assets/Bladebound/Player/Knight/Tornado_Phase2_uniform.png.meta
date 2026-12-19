@@ -1,0 +1,868 @@
+fileFormatVersion: 2
+guid: b2cec37fb698a2c4fbf4cc485ad83138
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2754369956081660625
+    second: Tornado_Phase2_uniform_0
+  - first:
+      213: 5759786065900086705
+    second: Tornado_Phase2_uniform_1
+  - first:
+      213: -6629940301377297733
+    second: Tornado_Phase2_uniform_2
+  - first:
+      213: -6753899237361712271
+    second: Tornado_Phase2_uniform_3
+  - first:
+      213: 8875647918536686455
+    second: Tornado_Phase2_uniform_4
+  - first:
+      213: 2409143104734730449
+    second: Tornado_Phase2_uniform_5
+  - first:
+      213: -7117596078538006978
+    second: Tornado_Phase2_uniform_6
+  - first:
+      213: -3368093801611226145
+    second: Tornado_Phase2_uniform_7
+  - first:
+      213: 4171652224924378427
+    second: Tornado_Phase2_uniform_8
+  - first:
+      213: 407405422388965989
+    second: Tornado_Phase2_uniform_9
+  - first:
+      213: -1302872632350693866
+    second: Tornado_Phase2_uniform_10
+  - first:
+      213: 7349255241157616633
+    second: Tornado_Phase2_uniform_11
+  - first:
+      213: -2522799821829513265
+    second: Tornado_Phase2_uniform_12
+  - first:
+      213: -7653584307667368921
+    second: Tornado_Phase2_uniform_13
+  - first:
+      213: 7833886886662153501
+    second: Tornado_Phase2_uniform_14
+  - first:
+      213: 2396200554841523449
+    second: Tornado_Phase2_uniform_15
+  - first:
+      213: 2884030999278040584
+    second: Tornado_Phase2_uniform_16
+  - first:
+      213: -8231311277746131422
+    second: Tornado_Phase2_uniform_17
+  - first:
+      213: 1389085058949530726
+    second: Tornado_Phase2_uniform_18
+  - first:
+      213: -6522949605003566141
+    second: Tornado_Phase2_uniform_19
+  - first:
+      213: -6561289550105895778
+    second: Tornado_Phase2_uniform_20
+  - first:
+      213: -7395747626546869138
+    second: Tornado_Phase2_uniform_21
+  - first:
+      213: -9065949025379098731
+    second: Tornado_Phase2_uniform_22
+  - first:
+      213: 979874759874876898
+    second: Tornado_Phase2_uniform_23
+  - first:
+      213: 1321227411053548112
+    second: Tornado_Phase2_uniform_24
+  - first:
+      213: -3639581392319180942
+    second: Tornado_Phase2_uniform_25
+  - first:
+      213: 1935746720031134903
+    second: Tornado_Phase2_uniform_26
+  - first:
+      213: -8261366034461186837
+    second: Tornado_Phase2_uniform_27
+  - first:
+      213: 1851802865402034097
+    second: Tornado_Phase2_uniform_28
+  - first:
+      213: 4482776116855605478
+    second: Tornado_Phase2_uniform_29
+  - first:
+      213: -4491811130015179474
+    second: Tornado_Phase2_uniform_30
+  - first:
+      213: -6919559522591006963
+    second: Tornado_Phase2_uniform_31
+  - first:
+      213: -3585284852738949505
+    second: Tornado_Phase2_uniform_32
+  - first:
+      213: -3652896213813433802
+    second: Tornado_Phase2_uniform_33
+  - first:
+      213: -3834217635270029822
+    second: Tornado_Phase2_uniform_34
+  - first:
+      213: 2916887873897160580
+    second: Tornado_Phase2_uniform_35
+  - first:
+      213: -4657981746833900856
+    second: Tornado_Phase2_uniform_36
+  - first:
+      213: -453621509156040835
+    second: Tornado_Phase2_uniform_37
+  - first:
+      213: -4272065224362817713
+    second: Tornado_Phase2_uniform_38
+  - first:
+      213: -423526280020025754
+    second: Tornado_Phase2_uniform_39
+  - first:
+      213: -3264970068055544177
+    second: Tornado_Phase2_uniform_40
+  - first:
+      213: -987876595250701149
+    second: Tornado_Phase2_uniform_41
+  - first:
+      213: 8712743379677928708
+    second: Tornado_Phase2_uniform_42
+  - first:
+      213: -2202958453635336102
+    second: Tornado_Phase2_uniform_43
+  - first:
+      213: 5986136338656205953
+    second: Tornado_Phase2_uniform_44
+  - first:
+      213: 5142643230502854908
+    second: Tornado_Phase2_uniform_45
+  - first:
+      213: 947239489923628300
+    second: Tornado_Phase2_uniform_46
+  - first:
+      213: -2211826866853196466
+    second: Tornado_Phase2_uniform_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 36.827194
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: p2_windup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e820c5d1dea5548ab397749837fed0
+      internalID: 1154337161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_windup_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d95a9e39ad1f3499d5ce9f525f17d8
+      internalID: 1416849038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_windup_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792fdc7f4e9f42c479515e165bc34af0
+      internalID: 713552624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_windup_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77f79e5d9632ac458c8e34c8815df53
+      internalID: -1998513383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_windup_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c4314ef8f9c144698ea4975403a153
+      internalID: -1617629550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf159a4d93584744480a1faab661dada
+      internalID: -1523044433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2104c8cb2e7a2439942e478e6bd3b0
+      internalID: -1674204810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396bab62ede256e458676d924d643300
+      internalID: 825538215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c5e0b60cc302014186617b2d6a1b38f
+      internalID: 828951057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c867853585e8b4248ac226d561859f31
+      internalID: -1016752491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7b5c7a828b26e40897131352c3e576
+      internalID: -1019671940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_slash_6
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c92738939550fc429f21882b2c4e995
+      internalID: -1013362947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cc2074951636441b3041b1eea57bf2
+      internalID: 1830257002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6ca57618f75ab144ab10421419b3913
+      internalID: 1985921721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32de48e761f26ed4b8af261685c6db4a
+      internalID: -1429057888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9079b348bdb25b04a972ff889312e31a
+      internalID: -195620167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dc513222e68a2d469cf5a359dfe95b9
+      internalID: -1281239386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7db6576fd674b64a8ecc6386b8abe50
+      internalID: 1739015304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_dissipate_6
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 388fe6efc5b3ddc418a6055539eb400e
+      internalID: 2102290633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_recover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d71bb29b0900e64cb643495ca3277de
+      internalID: -944996179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_recover_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222ed59e13c38da4f8accd5662cd2e80
+      internalID: 1013798777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_recover_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d169f262baa98954aa9e8f357ee90c28
+      internalID: 1199901448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: p2_recover_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.40177697}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3224d0ea5e48d4e890acdec5ff8e4c
+      internalID: -256549090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 278bc5bb1721d244890bd28b23983569
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tornado_Phase2_uniform_0: -2754369956081660625
+      Tornado_Phase2_uniform_1: 5759786065900086705
+      Tornado_Phase2_uniform_10: -1302872632350693866
+      Tornado_Phase2_uniform_11: 7349255241157616633
+      Tornado_Phase2_uniform_12: -2522799821829513265
+      Tornado_Phase2_uniform_13: -7653584307667368921
+      Tornado_Phase2_uniform_14: 7833886886662153501
+      Tornado_Phase2_uniform_15: 2396200554841523449
+      Tornado_Phase2_uniform_16: 2884030999278040584
+      Tornado_Phase2_uniform_17: -8231311277746131422
+      Tornado_Phase2_uniform_18: 1389085058949530726
+      Tornado_Phase2_uniform_19: -6522949605003566141
+      Tornado_Phase2_uniform_2: -6629940301377297733
+      Tornado_Phase2_uniform_20: -6561289550105895778
+      Tornado_Phase2_uniform_21: -7395747626546869138
+      Tornado_Phase2_uniform_22: -9065949025379098731
+      Tornado_Phase2_uniform_23: 979874759874876898
+      Tornado_Phase2_uniform_24: 1321227411053548112
+      Tornado_Phase2_uniform_25: -3639581392319180942
+      Tornado_Phase2_uniform_26: 1935746720031134903
+      Tornado_Phase2_uniform_27: -8261366034461186837
+      Tornado_Phase2_uniform_28: 1851802865402034097
+      Tornado_Phase2_uniform_29: 4482776116855605478
+      Tornado_Phase2_uniform_3: -6753899237361712271
+      Tornado_Phase2_uniform_30: -4491811130015179474
+      Tornado_Phase2_uniform_31: -6919559522591006963
+      Tornado_Phase2_uniform_32: -3585284852738949505
+      Tornado_Phase2_uniform_33: -3652896213813433802
+      Tornado_Phase2_uniform_34: -3834217635270029822
+      Tornado_Phase2_uniform_35: 2916887873897160580
+      Tornado_Phase2_uniform_36: -4657981746833900856
+      Tornado_Phase2_uniform_37: -453621509156040835
+      Tornado_Phase2_uniform_38: -4272065224362817713
+      Tornado_Phase2_uniform_39: -423526280020025754
+      Tornado_Phase2_uniform_4: 8875647918536686455
+      Tornado_Phase2_uniform_40: -3264970068055544177
+      Tornado_Phase2_uniform_41: -987876595250701149
+      Tornado_Phase2_uniform_42: 8712743379677928708
+      Tornado_Phase2_uniform_43: -2202958453635336102
+      Tornado_Phase2_uniform_44: 5986136338656205953
+      Tornado_Phase2_uniform_45: 5142643230502854908
+      Tornado_Phase2_uniform_46: 947239489923628300
+      Tornado_Phase2_uniform_47: -2211826866853196466
+      Tornado_Phase2_uniform_5: 2409143104734730449
+      Tornado_Phase2_uniform_6: -7117596078538006978
+      Tornado_Phase2_uniform_7: -3368093801611226145
+      Tornado_Phase2_uniform_8: 4171652224924378427
+      Tornado_Phase2_uniform_9: 407405422388965989
+      p2_dissipate_0: 1830257002
+      p2_dissipate_1: 1985921721
+      p2_dissipate_2: -1429057888
+      p2_dissipate_3: -195620167
+      p2_dissipate_4: -1281239386
+      p2_dissipate_5: 1739015304
+      p2_dissipate_6: 2102290633
+      p2_recover_0: -944996179
+      p2_recover_1: 1013798777
+      p2_recover_2: 1199901448
+      p2_recover_3: -256549090
+      p2_slash_0: -1523044433
+      p2_slash_1: -1674204810
+      p2_slash_2: 825538215
+      p2_slash_3: 828951057
+      p2_slash_4: -1016752491
+      p2_slash_5: -1019671940
+      p2_slash_6: -1013362947
+      p2_wind_0: 1440867364
+      p2_wind_1: 1982149268
+      p2_wind_2: -1482732338
+      p2_wind_3: -1405519325
+      p2_windup_0: 1154337161
+      p2_windup_1: 1416849038
+      p2_windup_2: 713552624
+      p2_windup_3: -1998513383
+      p2_windup_4: -1617629550
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

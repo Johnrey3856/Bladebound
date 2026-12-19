@@ -1,0 +1,2873 @@
+fileFormatVersion: 2
+guid: 7eae38b54de03fd48bc4d81d9ef612e2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5939151360190293230
+    second: Skills_alignment_0
+  - first:
+      213: 2147100056071810988
+    second: Skills_alignment_1
+  - first:
+      213: -4516217504237934084
+    second: Skills_alignment_2
+  - first:
+      213: -7533470359200833025
+    second: Skills_alignment_3
+  - first:
+      213: -2426120290776143488
+    second: Skills_alignment_4
+  - first:
+      213: 6962274339764577795
+    second: Skills_alignment_5
+  - first:
+      213: -3384130525231247794
+    second: Skills_alignment_6
+  - first:
+      213: 6603731810174760466
+    second: Skills_alignment_7
+  - first:
+      213: -7704652841147230073
+    second: Skills_alignment_8
+  - first:
+      213: 8847088243727724567
+    second: Skills_alignment_9
+  - first:
+      213: 3618418101641277047
+    second: Skills_alignment_10
+  - first:
+      213: -3675616127587780591
+    second: Skills_alignment_11
+  - first:
+      213: -4883718356430959419
+    second: Skills_alignment_12
+  - first:
+      213: -6127861948666843290
+    second: Skills_alignment_13
+  - first:
+      213: 9151287485013792823
+    second: Skills_alignment_14
+  - first:
+      213: -3892836231885680785
+    second: Skills_alignment_15
+  - first:
+      213: -3215640469513963075
+    second: Skills_alignment_16
+  - first:
+      213: -5564517630382235337
+    second: Skills_alignment_17
+  - first:
+      213: -8137812907865745523
+    second: Skills_alignment_18
+  - first:
+      213: 2515405510421715369
+    second: Skills_alignment_19
+  - first:
+      213: -4073793531173123998
+    second: Skills_alignment_20
+  - first:
+      213: 4483992999084082891
+    second: Skills_alignment_21
+  - first:
+      213: -8441467132549638971
+    second: Skills_alignment_22
+  - first:
+      213: -5737169420228480746
+    second: Skills_alignment_23
+  - first:
+      213: 1305120900693492163
+    second: Skills_alignment_24
+  - first:
+      213: -759205604748310228
+    second: Skills_alignment_25
+  - first:
+      213: 6382141675470037830
+    second: Skills_alignment_26
+  - first:
+      213: 6904470528581396597
+    second: Skills_alignment_27
+  - first:
+      213: -2622336239022290348
+    second: Skills_alignment_28
+  - first:
+      213: -4493821264154942843
+    second: Skills_alignment_29
+  - first:
+      213: 1733308305816384374
+    second: Skills_alignment_30
+  - first:
+      213: 4664111366877697001
+    second: Skills_alignment_31
+  - first:
+      213: 5507261098023576729
+    second: Skills_alignment_32
+  - first:
+      213: 4866851911269444632
+    second: Skills_alignment_33
+  - first:
+      213: -1134542029101718178
+    second: Skills_alignment_34
+  - first:
+      213: 2851448181991546586
+    second: Skills_alignment_35
+  - first:
+      213: 6928019228239400285
+    second: Skills_alignment_36
+  - first:
+      213: -2322672885634443460
+    second: Skills_alignment_37
+  - first:
+      213: 4356179877615263008
+    second: Skills_alignment_38
+  - first:
+      213: -1829526260438098140
+    second: Skills_alignment_39
+  - first:
+      213: 4005098630051797985
+    second: Skills_alignment_40
+  - first:
+      213: -7790784436576653784
+    second: Skills_alignment_41
+  - first:
+      213: -5019234685355798021
+    second: Skills_alignment_42
+  - first:
+      213: 6016852853974670113
+    second: Skills_alignment_43
+  - first:
+      213: -8665101227314983326
+    second: Skills_alignment_44
+  - first:
+      213: -3730457380148772580
+    second: Skills_alignment_45
+  - first:
+      213: 6784594777686814030
+    second: Skills_alignment_46
+  - first:
+      213: -960132542066349259
+    second: Skills_alignment_47
+  - first:
+      213: -309500664485000617
+    second: Skills_alignment_48
+  - first:
+      213: 7845038058284625291
+    second: Skills_alignment_49
+  - first:
+      213: 6021633909076117653
+    second: Skills_alignment_50
+  - first:
+      213: 3001580047493529060
+    second: Skills_alignment_51
+  - first:
+      213: 512191970689616700
+    second: Skills_alignment_52
+  - first:
+      213: 28492551582012895
+    second: Skills_alignment_53
+  - first:
+      213: 5529523947335322749
+    second: Skills_alignment_54
+  - first:
+      213: 1237241613224771074
+    second: Skills_alignment_55
+  - first:
+      213: -506557532045857163
+    second: Skills_alignment_56
+  - first:
+      213: -1758478914046604676
+    second: Skills_alignment_57
+  - first:
+      213: -7853295542182595096
+    second: Skills_alignment_58
+  - first:
+      213: -4467238757700227459
+    second: Skills_alignment_59
+  - first:
+      213: -8174719667155532793
+    second: Skills_alignment_60
+  - first:
+      213: -3803804908887144393
+    second: Skills_alignment_61
+  - first:
+      213: -7160613726083780829
+    second: Skills_alignment_62
+  - first:
+      213: -1594957472686273871
+    second: Skills_alignment_63
+  - first:
+      213: 3220348985827674329
+    second: Skills_alignment_64
+  - first:
+      213: -3229096954608318594
+    second: Skills_alignment_65
+  - first:
+      213: 116212487127778406
+    second: Skills_alignment_66
+  - first:
+      213: -588529219916920774
+    second: Skills_alignment_67
+  - first:
+      213: 298390895303218646
+    second: Skills_alignment_68
+  - first:
+      213: -5689675535833643488
+    second: Skills_alignment_69
+  - first:
+      213: -1581430691351372759
+    second: Skills_alignment_70
+  - first:
+      213: -9149724168998156132
+    second: Skills_alignment_71
+  - first:
+      213: -8362476569486141991
+    second: Skills_alignment_72
+  - first:
+      213: 8512240201566615939
+    second: Skills_alignment_73
+  - first:
+      213: 4647769668078088921
+    second: Skills_alignment_74
+  - first:
+      213: -4724275488398051487
+    second: Skills_alignment_75
+  - first:
+      213: 6807474513461539408
+    second: Skills_alignment_76
+  - first:
+      213: 4121091388549703047
+    second: Skills_alignment_77
+  - first:
+      213: 8825217129497190384
+    second: Skills_alignment_78
+  - first:
+      213: -1441158788909501964
+    second: Skills_alignment_79
+  - first:
+      213: 5518943302968017780
+    second: Skills_alignment_80
+  - first:
+      213: -3446996289113211049
+    second: Skills_alignment_81
+  - first:
+      213: -5992716898846587887
+    second: Skills_alignment_82
+  - first:
+      213: 1504168090372202153
+    second: Skills_alignment_83
+  - first:
+      213: -5351476526597202869
+    second: Skills_alignment_84
+  - first:
+      213: 4800106807954359446
+    second: Skills_alignment_85
+  - first:
+      213: -2997651094083094040
+    second: Skills_alignment_86
+  - first:
+      213: 5562505069263557149
+    second: Skills_alignment_87
+  - first:
+      213: -3848110847691159671
+    second: Skills_alignment_88
+  - first:
+      213: 4948076393646747719
+    second: Skills_alignment_89
+  - first:
+      213: -2966097535353302296
+    second: Skills_alignment_90
+  - first:
+      213: -1589185329268888799
+    second: Skills_alignment_91
+  - first:
+      213: -518196008988928681
+    second: Skills_alignment_92
+  - first:
+      213: -5973987524503231939
+    second: Skills_alignment_93
+  - first:
+      213: 4086060574026623836
+    second: Skills_alignment_94
+  - first:
+      213: 1758457509189201592
+    second: Skills_alignment_95
+  - first:
+      213: 9057295030100680061
+    second: Skills_alignment_96
+  - first:
+      213: -7698058295001957375
+    second: Skills_alignment_97
+  - first:
+      213: -6697338554541419361
+    second: Skills_alignment_98
+  - first:
+      213: -746973605997567821
+    second: Skills_alignment_99
+  - first:
+      213: -6668502229704932638
+    second: Skills_alignment_100
+  - first:
+      213: -5391378632243991284
+    second: Skills_alignment_101
+  - first:
+      213: 6735191332514573815
+    second: Skills_alignment_102
+  - first:
+      213: -8275262948129717560
+    second: Skills_alignment_103
+  - first:
+      213: 7059072938957208443
+    second: Skills_alignment_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skills_alignment_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 507
+        width: 1007
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b549c0e45e39da0800000000000000
+      internalID: -5939151360190293230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_1
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 454
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafa16b00280ccd10800000000000000
+      internalID: 2147100056071810988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 438
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf92f7b9b1c2351c0800000000000000
+      internalID: -4516217504237934084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_3
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff166e15f9cb37790800000000000000
+      internalID: -7533470359200833025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_4
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 433
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089abed1370b45ed0800000000000000
+      internalID: -2426120290776143488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 438
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3062c72df97fe9060800000000000000
+      internalID: 6962274339764577795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 438
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4e090a97372901d0800000000000000
+      internalID: -3384130525231247794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_7
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 438
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216f961e71b25ab50800000000000000
+      internalID: 6603731810174760466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_8
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 438
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78817bddf03931590800000000000000
+      internalID: -7704652841147230073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_9
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710fcef32eb27ca70800000000000000
+      internalID: 8847088243727724567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_10
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 438
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77eeb2d9714373230800000000000000
+      internalID: 3618418101641277047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_11
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118fe603b969dfcc0800000000000000
+      internalID: -3675616127587780591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_12
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 433
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccc0e5a70c893cb0800000000000000
+      internalID: -4883718356430959419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 438
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f6415460675faa0800000000000000
+      internalID: -6127861948666843290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_14
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 438
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73899b56b77effe70800000000000000
+      internalID: 9151287485013792823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_15
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f0fad721ed9f9c0800000000000000
+      internalID: -3892836231885680785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_16
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 438
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9ff39b700cf53d0800000000000000
+      internalID: -3215640469513963075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_17
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7312bae72bcd6c2b0800000000000000
+      internalID: -5564517630382235337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_18
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 433
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87d21ab64ea01f80800000000000000
+      internalID: -8137812907865745523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_19
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 438
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a91fba0cf388e220800000000000000
+      internalID: 2515405510421715369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_20
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 438
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26844260e5af677c0800000000000000
+      internalID: -4073793531173123998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_21
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6cebd10e75a3e30800000000000000
+      internalID: 4483992999084082891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_22
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 438
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c45e352e52e9da80800000000000000
+      internalID: -8441467132549638971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_23
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6113c032fca7160b0800000000000000
+      internalID: -5737169420228480746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_24
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 433
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c106ca5b88bc1210800000000000000
+      internalID: 1305120900693492163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_25
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 438
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29cd716682c675f0800000000000000
+      internalID: -759205604748310228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_26
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 438
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643ab903a0ce19850800000000000000
+      internalID: 6382141675470037830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_27
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 454
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5786f324d5b91df50800000000000000
+      internalID: 6904470528581396597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_28
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 438
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45a417795179b9bd0800000000000000
+      internalID: -2622336239022290348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_29
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582a2f99e5db2a1c0800000000000000
+      internalID: -4493821264154942843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_30
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 438
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6737b6e78b2fd0810800000000000000
+      internalID: 1733308305816384374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_31
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e35b9f93904ab040800000000000000
+      internalID: 4664111366877697001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_32
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 433
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994e5093ac8bd6c40800000000000000
+      internalID: 5507261098023576729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_33
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 438
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c65a117088a8340800000000000000
+      internalID: 4866851911269444632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_34
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 454
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5524ac190c4140f0800000000000000
+      internalID: -1134542029101718178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_35
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade1a0f8301629720800000000000000
+      internalID: 2851448181991546586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_36
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 438
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d094828c4452060800000000000000
+      internalID: 6928019228239400285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_37
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 438
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37d35a015534cfd0800000000000000
+      internalID: -2322672885634443460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_38
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 433
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d56f6c482447c30800000000000000
+      internalID: 4356179877615263008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 292
+        width: 1045
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f96533f873c96e0800000000000000
+      internalID: -1829526260438098140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_40
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 224
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb14aeebf7f49730800000000000000
+      internalID: 4005098630051797985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_41
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 224
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ee43015d291e390800000000000000
+      internalID: -7790784436576653784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_42
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 229
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf15c0f85a8185ab0800000000000000
+      internalID: -5019234685355798021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_43
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 218
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b94f2cac7208350800000000000000
+      internalID: 6016852853974670113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_44
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec61be7506fb780800000000000000
+      internalID: -8665101227314983326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_45
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 224
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c118f7e07c0ca3cc0800000000000000
+      internalID: -3730457380148772580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_46
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 223
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d2ef40109b72e50800000000000000
+      internalID: 6784594777686814030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_47
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 223
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ba7dc3a8ceca2f0800000000000000
+      internalID: -960132542066349259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_48
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 224
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75acf9319ce64bbf0800000000000000
+      internalID: -309500664485000617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_49
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 223
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8da9799c8c2fdc60800000000000000
+      internalID: 7845038058284625291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_50
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 223
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598cde5e224219350800000000000000
+      internalID: 6021633909076117653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_51
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 224
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed70cf6621c7a920800000000000000
+      internalID: 3001580047493529060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_52
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 223
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b03c532ebab1700800000000000000
+      internalID: 512191970689616700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_53
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 223
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd55acf13d9356000800000000000000
+      internalID: 28492551582012895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_54
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c00f1cbb0dcbc40800000000000000
+      internalID: 5529523947335322749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_55
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 223
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ef79921b09b2110800000000000000
+      internalID: 1237241613224771074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_56
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 224
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eab14cb9858f8f0800000000000000
+      internalID: -506557532045857163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_57
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 224
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7acc379eb0a897e0800000000000000
+      internalID: -1758478914046604676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_58
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 223
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e53c0c105d730390800000000000000
+      internalID: -7853295542182595096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_59
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7eab60b40e2102c0800000000000000
+      internalID: -4467238757700227459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_60
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 223
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7048bc436cf8d8e80800000000000000
+      internalID: -8174719667155532793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_61
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 224
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73805eab69b263bc0800000000000000
+      internalID: -3803804908887144393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_62
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 224
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f6df231c360ac90800000000000000
+      internalID: -7160613726083780829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_63
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 223
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba0ea801a29dd9e0800000000000000
+      internalID: -1594957472686273871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_64
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 223
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d84c09275af0bc20800000000000000
+      internalID: 3220348985827674329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_65
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 224
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e778643ad61ff23d0800000000000000
+      internalID: -3229096954608318594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_66
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 223
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66447bd24aedc9100800000000000000
+      internalID: 116212487127778406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_67
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 223
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a380aeaeacf15d7f0800000000000000
+      internalID: -588529219916920774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_68
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 223
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d552c630f8142400800000000000000
+      internalID: 298390895303218646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_69
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 224
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026c76fce363a01b0800000000000000
+      internalID: -5689675535833643488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_70
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 224
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cd91d3a21ad0ae0800000000000000
+      internalID: -1581430691351372759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_71
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 223
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c980f0a7856a50180800000000000000
+      internalID: -9149724168998156132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_72
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 223
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d55049cdd382fb80800000000000000
+      internalID: -8362476569486141991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_73
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 224
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3897d211d5d812670800000000000000
+      internalID: 8512240201566615939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_74
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 223
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d231af53e1308040800000000000000
+      internalID: 4647769668078088921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_75
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 223
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167f2fc3970007eb0800000000000000
+      internalID: -4724275488398051487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_76
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 223
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0527660a002097e50800000000000000
+      internalID: 6807474513461539408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_77
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 224
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7852d6d88ce013930800000000000000
+      internalID: 4121091388549703047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_78
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 223
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff5f55a838797a70800000000000000
+      internalID: 8825217129497190384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_79
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 223
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1fd1297b9fffbe0800000000000000
+      internalID: -1441158788909501964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_80
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 224
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4730ee481b9379c40800000000000000
+      internalID: 5518943302968017780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_81
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 224
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f3155532fc920d0800000000000000
+      internalID: -3446996289113211049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_82
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 82
+        width: 146
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114c4c43bb795dca0800000000000000
+      internalID: -5992716898846587887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_83
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 81
+        width: 132
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aedc15a8e0efd410800000000000000
+      internalID: 1504168090372202153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_84
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 81
+        width: 122
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c1550d37cbbb5b0800000000000000
+      internalID: -5351476526597202869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_85
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 78
+        width: 135
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694cd04b5b76d9240800000000000000
+      internalID: 4800106807954359446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_86
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 0
+        width: 100
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9bd9056343666d0800000000000000
+      internalID: -2997651094083094040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_87
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 10
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1293ca93ecf13d40800000000000000
+      internalID: 5562505069263557149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_88
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9878a0b7293c89ac0800000000000000
+      internalID: -3848110847691159671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_89
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 10
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7407fc493491ba440800000000000000
+      internalID: 4948076393646747719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_90
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 9
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2da14b10e46d6d0800000000000000
+      internalID: -2966097535353302296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_91
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 10
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b6aa6ec5412f9e0800000000000000
+      internalID: -1589185329268888799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_92
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7559030b97ffec8f0800000000000000
+      internalID: -518196008988928681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_93
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 10
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32ae5d7ff1281da0800000000000000
+      internalID: -5973987524503231939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_94
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 9
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5be595717a94b830800000000000000
+      internalID: 4086060574026623836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_95
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 10
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be27d3b9cb476810800000000000000
+      internalID: 1758457509189201592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_96
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ddf0f97d9f1bd70800000000000000
+      internalID: 9057295030100680061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_97
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 10
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cb82a44c00b2590800000000000000
+      internalID: -7698058295001957375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_98
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 10
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94d70491164e03a0800000000000000
+      internalID: -6697338554541419361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_99
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 9
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b02ce5867732a5f0800000000000000
+      internalID: -746973605997567821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_100
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 9
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e28986ad88b473a0800000000000000
+      internalID: -6668502229704932638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_101
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 10
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d277fd2b9fd25b0800000000000000
+      internalID: -5391378632243991284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_102
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 10
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd22d415d4387d50800000000000000
+      internalID: 6735191332514573815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_103
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 9
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2c6c1613c582d80800000000000000
+      internalID: -8275262948129717560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skills_alignment_104
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 9
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bfd1aff6dd6f160800000000000000
+      internalID: 7059072938957208443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skills_alignment_0: -5939151360190293230
+      Skills_alignment_1: 2147100056071810988
+      Skills_alignment_10: 3618418101641277047
+      Skills_alignment_100: -6668502229704932638
+      Skills_alignment_101: -5391378632243991284
+      Skills_alignment_102: 6735191332514573815
+      Skills_alignment_103: -8275262948129717560
+      Skills_alignment_104: 7059072938957208443
+      Skills_alignment_11: -3675616127587780591
+      Skills_alignment_12: -4883718356430959419
+      Skills_alignment_13: -6127861948666843290
+      Skills_alignment_14: 9151287485013792823
+      Skills_alignment_15: -3892836231885680785
+      Skills_alignment_16: -3215640469513963075
+      Skills_alignment_17: -5564517630382235337
+      Skills_alignment_18: -8137812907865745523
+      Skills_alignment_19: 2515405510421715369
+      Skills_alignment_2: -4516217504237934084
+      Skills_alignment_20: -4073793531173123998
+      Skills_alignment_21: 4483992999084082891
+      Skills_alignment_22: -8441467132549638971
+      Skills_alignment_23: -5737169420228480746
+      Skills_alignment_24: 1305120900693492163
+      Skills_alignment_25: -759205604748310228
+      Skills_alignment_26: 6382141675470037830
+      Skills_alignment_27: 6904470528581396597
+      Skills_alignment_28: -2622336239022290348
+      Skills_alignment_29: -4493821264154942843
+      Skills_alignment_3: -7533470359200833025
+      Skills_alignment_30: 1733308305816384374
+      Skills_alignment_31: 4664111366877697001
+      Skills_alignment_32: 5507261098023576729
+      Skills_alignment_33: 4866851911269444632
+      Skills_alignment_34: -1134542029101718178
+      Skills_alignment_35: 2851448181991546586
+      Skills_alignment_36: 6928019228239400285
+      Skills_alignment_37: -2322672885634443460
+      Skills_alignment_38: 4356179877615263008
+      Skills_alignment_39: -1829526260438098140
+      Skills_alignment_4: -2426120290776143488
+      Skills_alignment_40: 4005098630051797985
+      Skills_alignment_41: -7790784436576653784
+      Skills_alignment_42: -5019234685355798021
+      Skills_alignment_43: 6016852853974670113
+      Skills_alignment_44: -8665101227314983326
+      Skills_alignment_45: -3730457380148772580
+      Skills_alignment_46: 6784594777686814030
+      Skills_alignment_47: -960132542066349259
+      Skills_alignment_48: -309500664485000617
+      Skills_alignment_49: 7845038058284625291
+      Skills_alignment_5: 6962274339764577795
+      Skills_alignment_50: 6021633909076117653
+      Skills_alignment_51: 3001580047493529060
+      Skills_alignment_52: 512191970689616700
+      Skills_alignment_53: 28492551582012895
+      Skills_alignment_54: 5529523947335322749
+      Skills_alignment_55: 1237241613224771074
+      Skills_alignment_56: -506557532045857163
+      Skills_alignment_57: -1758478914046604676
+      Skills_alignment_58: -7853295542182595096
+      Skills_alignment_59: -4467238757700227459
+      Skills_alignment_6: -3384130525231247794
+      Skills_alignment_60: -8174719667155532793
+      Skills_alignment_61: -3803804908887144393
+      Skills_alignment_62: -7160613726083780829
+      Skills_alignment_63: -1594957472686273871
+      Skills_alignment_64: 3220348985827674329
+      Skills_alignment_65: -3229096954608318594
+      Skills_alignment_66: 116212487127778406
+      Skills_alignment_67: -588529219916920774
+      Skills_alignment_68: 298390895303218646
+      Skills_alignment_69: -5689675535833643488
+      Skills_alignment_7: 6603731810174760466
+      Skills_alignment_70: -1581430691351372759
+      Skills_alignment_71: -9149724168998156132
+      Skills_alignment_72: -8362476569486141991
+      Skills_alignment_73: 8512240201566615939
+      Skills_alignment_74: 4647769668078088921
+      Skills_alignment_75: -4724275488398051487
+      Skills_alignment_76: 6807474513461539408
+      Skills_alignment_77: 4121091388549703047
+      Skills_alignment_78: 8825217129497190384
+      Skills_alignment_79: -1441158788909501964
+      Skills_alignment_8: -7704652841147230073
+      Skills_alignment_80: 5518943302968017780
+      Skills_alignment_81: -3446996289113211049
+      Skills_alignment_82: -5992716898846587887
+      Skills_alignment_83: 1504168090372202153
+      Skills_alignment_84: -5351476526597202869
+      Skills_alignment_85: 4800106807954359446
+      Skills_alignment_86: -2997651094083094040
+      Skills_alignment_87: 5562505069263557149
+      Skills_alignment_88: -3848110847691159671
+      Skills_alignment_89: 4948076393646747719
+      Skills_alignment_9: 8847088243727724567
+      Skills_alignment_90: -2966097535353302296
+      Skills_alignment_91: -1589185329268888799
+      Skills_alignment_92: -518196008988928681
+      Skills_alignment_93: -5973987524503231939
+      Skills_alignment_94: 4086060574026623836
+      Skills_alignment_95: 1758457509189201592
+      Skills_alignment_96: 9057295030100680061
+      Skills_alignment_97: -7698058295001957375
+      Skills_alignment_98: -6697338554541419361
+      Skills_alignment_99: -746973605997567821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

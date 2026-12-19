@@ -1,0 +1,1397 @@
+fileFormatVersion: 2
+guid: de847abdf6ee3f04185ad6ed87fd49ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8596378001036009726
+    second: ignivareffects_0
+  - first:
+      213: 845766498341785376
+    second: ignivareffects_1
+  - first:
+      213: 1873733516267806296
+    second: ignivareffects_2
+  - first:
+      213: 2935512656094798426
+    second: ignivareffects_3
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ign_fx_slash_0
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1037
+        width: 126
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afabcf4053ee8a0409b20be981d0c495
+      internalID: -870542121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_1
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1038
+        width: 116
+        height: 122
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 358a0028d73eb0049999dbed40b178f6
+      internalID: 1389644699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_2
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1038
+        width: 111
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0964594d05569fa4385dca1065ee6504
+      internalID: 782371441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_3
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1038
+        width: 108
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a25719d0aca4ddb44809b2ae7edffa14
+      internalID: 1361077563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_4
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1037
+        width: 105
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb13e7975852bb24bb3d5371c1a7f2c4
+      internalID: -1131410454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_5
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1038
+        width: 112
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbb6fc2c1a004244898cb702901a8809
+      internalID: 69339087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_6
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1039
+        width: 103
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b188061e17589489be39495c873fa4
+      internalID: -897437212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_slash_7
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1052
+        width: 70
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607b21969b7a71645bba61c72027c444
+      internalID: -1608675932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_0
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 648
+        width: 110
+        height: 107
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d115f8e1b954cce4b88f46ab6222ae6d
+      internalID: 2025577499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_1
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 649
+        width: 85
+        height: 99
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e280d085e409426429127043dfc0015e
+      internalID: -1921507233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_2
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 634
+        width: 86
+        height: 111
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a0c46fe7c76f9448f5189dca89f93b
+      internalID: 1913244352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_3
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 633
+        width: 91
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1cac68c0a94a34ba38f9ba5d60405a
+      internalID: 109385216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_4
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 627
+        width: 93
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19792c7a4319603428e62b15deea3b61
+      internalID: -267014010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorfall_5
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 612
+        width: 93
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea109dec5fa332459a86329902480f5
+      internalID: -1047515125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorhit_0
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 612
+        width: 117
+        height: 134
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 123e8f04b4dbd7a4baa1cc2c6302f396
+      internalID: 748287351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorhit_1
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 612
+        width: 92
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74df3ff50f4a90e45b48a2a39c7f4998
+      internalID: 1844914907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorhit_2
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 612
+        width: 84
+        height: 119
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1374913e70fa44a8dd49dd3ebe9be3
+      internalID: -215423781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_meteorhit_3
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 612
+        width: 81
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fa058a52b0f6954dab5577f1bad228c
+      internalID: 418101106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_0
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 472
+        width: 109
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a904bd1e37f8241b7a16d3a963202b
+      internalID: 222634569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 472
+        width: 105
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe28f580a26021c4ca1434269bf95e38
+      internalID: -786275268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_2
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 471
+        width: 113
+        height: 54
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bd4953bfe6b45a45924bb8b3381e6fd
+      internalID: -138505218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_3
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 470
+        width: 107
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a91db260c49cc34282be0a6c28ac119
+      internalID: -1282600874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_4
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 468
+        width: 98
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea3e0f5f727dd914f9d5d8fbcd8e70ef
+      internalID: -1806587546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_fireball_5
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 469
+        width: 89
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af029c486e0e76845b4ce8d2206522a3
+      internalID: -1760008001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_0
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 235
+        width: 127
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ba8567de95e8a46a999d6280e19a9a
+      internalID: 1156083697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_1
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 242
+        width: 112
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5762ba42fc3ade499f1cce0bd569062
+      internalID: 1939282303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_2
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 244
+        width: 113
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e081a1eb7a09167438c1ffdc31a019e1
+      internalID: -1220521643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_3
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 244
+        width: 110
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afb7f4c956e70674ea939f4f497e7128
+      internalID: -883558891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_4
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 245
+        width: 108
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9774102ac8976e84f8236230827c9c3f
+      internalID: -436420742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 245
+        width: 106
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e9c15eaf65d2b4cb7485efa58e912f
+      internalID: 1765123842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_6
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 244
+        width: 101
+        height: 105
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f8b17fdf7ff80448b233550d558a7f
+      internalID: -601761449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_7
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 245
+        width: 97
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5004af84c4b4cf148bc8bef7f0af7999
+      internalID: 1815950930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_combo_8
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 245
+        width: 86
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f03332e662c311459161bf28c27a4ef
+      internalID: 1385339906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_0
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 44
+        width: 117
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf9a547f3b67cb14aa2988c3f2a37c00
+      internalID: 168169233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 44
+        width: 104
+        height: 123
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53b741065109ba4087e51bb15e73496
+      internalID: -1614566506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_2
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 44
+        width: 98
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d88f914637f34a4fbfa9db1cd1a0e87
+      internalID: 1111997783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_3
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 44
+        width: 95
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c0d9a6481765b42ac73ec573f1fd6f
+      internalID: 23689047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_4
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 44
+        width: 93
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a5d27a6262f83c49b8637361204ab00
+      internalID: -748831193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 44
+        width: 88
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55f6e764835939b47b5dff6ca3c0be63
+      internalID: 2085888832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_6
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 44
+        width: 89
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 863b90463e02d7b4f9c444c9c9239e4e
+      internalID: -14939284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_7
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 44
+        width: 81
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e51ec2b770ddb14ab11ffc5d7202746
+      internalID: -1966242866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_dust_8
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 44
+        width: 80
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b1af9bb75272f40acc8163db76f900
+      internalID: -1932933129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 834
+        width: 99
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff172eba21a9bd4db46eae3e0bf9c0a
+      internalID: 1762145989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 834
+        width: 87
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f48ddf640a7a5f4bb46cbdfb8efd0a6
+      internalID: 736948301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_2
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 834
+        width: 92
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5876c190242d9b04e934d7e569a955a0
+      internalID: 1781113587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_3
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 834
+        width: 88
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7855ece04a033f1409a340acb260202d
+      internalID: 1013736748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_4
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 834
+        width: 92
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a840b7021c25844fab40bab91daf7cd
+      internalID: -664509781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_5
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 834
+        width: 87
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4b9d0513922b954c8ce744002b68eb8
+      internalID: -690813946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_6
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 834
+        width: 87
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92bd9947fd4673a4da4ed28d3d196f27
+      internalID: -1356841488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_7
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 834
+        width: 87
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6aa665fbd2c1dac48a65aaa9906122a9
+      internalID: 1999765642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_8
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 834
+        width: 82
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c04de761d41272145b74a24f739371d9
+      internalID: 1022842303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_9
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 834
+        width: 81
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 632ac452d3ee43347890beb0e42791cc
+      internalID: -632724114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_10
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 834
+        width: 79
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087a50fa489875f40b7989389be03367
+      internalID: 2131509005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_fx_eruption_11
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 834
+        width: 79
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d7ebe384d4dc14e873d7af222dcce6
+      internalID: -1193289563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4dcc66f3c92ae5541b23dcf3e1f9fea4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ign_fx_combo_0: 1156083697
+      ign_fx_combo_1: 1939282303
+      ign_fx_combo_2: -1220521643
+      ign_fx_combo_3: -883558891
+      ign_fx_combo_4: -436420742
+      ign_fx_combo_5: 1765123842
+      ign_fx_combo_6: -601761449
+      ign_fx_combo_7: 1815950930
+      ign_fx_combo_8: 1385339906
+      ign_fx_dust_0: 168169233
+      ign_fx_dust_1: -1614566506
+      ign_fx_dust_2: 1111997783
+      ign_fx_dust_3: 23689047
+      ign_fx_dust_4: -748831193
+      ign_fx_dust_5: 2085888832
+      ign_fx_dust_6: -14939284
+      ign_fx_dust_7: -1966242866
+      ign_fx_dust_8: -1932933129
+      ign_fx_eruption_0: 1762145989
+      ign_fx_eruption_1: 736948301
+      ign_fx_eruption_10: 2131509005
+      ign_fx_eruption_11: -1193289563
+      ign_fx_eruption_2: 1781113587
+      ign_fx_eruption_3: 1013736748
+      ign_fx_eruption_4: -664509781
+      ign_fx_eruption_5: -690813946
+      ign_fx_eruption_6: -1356841488
+      ign_fx_eruption_7: 1999765642
+      ign_fx_eruption_8: 1022842303
+      ign_fx_eruption_9: -632724114
+      ign_fx_fireball_0: 222634569
+      ign_fx_fireball_1: -786275268
+      ign_fx_fireball_2: -138505218
+      ign_fx_fireball_3: -1282600874
+      ign_fx_fireball_4: -1806587546
+      ign_fx_fireball_5: -1760008001
+      ign_fx_meteorfall_0: 2025577499
+      ign_fx_meteorfall_1: -1921507233
+      ign_fx_meteorfall_2: 1913244352
+      ign_fx_meteorfall_3: 109385216
+      ign_fx_meteorfall_4: -267014010
+      ign_fx_meteorfall_5: -1047515125
+      ign_fx_meteorhit_0: 748287351
+      ign_fx_meteorhit_1: 1844914907
+      ign_fx_meteorhit_2: -215423781
+      ign_fx_meteorhit_3: 418101106
+      ign_fx_slash_0: -870542121
+      ign_fx_slash_1: 1389644699
+      ign_fx_slash_2: 782371441
+      ign_fx_slash_3: 1361077563
+      ign_fx_slash_4: -1131410454
+      ign_fx_slash_5: 69339087
+      ign_fx_slash_6: -897437212
+      ign_fx_slash_7: -1608675932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1634 @@
+fileFormatVersion: 2
+guid: 95ba947c1cad78a4abeb74829f93b2ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7867387701432325155
+    second: CloudGriffin_clean_0
+  - first:
+      213: 3795018244763790891
+    second: CloudGriffin_clean_1
+  - first:
+      213: 1100346934050127158
+    second: CloudGriffin_clean_2
+  - first:
+      213: 1107512861206397082
+    second: CloudGriffin_clean_3
+  - first:
+      213: 1423318986014943071
+    second: CloudGriffin_clean_4
+  - first:
+      213: -28853096731122214
+    second: CloudGriffin_clean_5
+  - first:
+      213: 5718315736211948651
+    second: CloudGriffin_clean_6
+  - first:
+      213: 6876480996524072359
+    second: CloudGriffin_clean_7
+  - first:
+      213: 897235203801580115
+    second: CloudGriffin_clean_8
+  - first:
+      213: -6443231705404085543
+    second: CloudGriffin_clean_9
+  - first:
+      213: -4137054962318275770
+    second: CloudGriffin_clean_10
+  - first:
+      213: 8442941680162769493
+    second: CloudGriffin_clean_11
+  - first:
+      213: -3632841078284086680
+    second: CloudGriffin_clean_12
+  - first:
+      213: 7906980649315587319
+    second: CloudGriffin_clean_13
+  - first:
+      213: 5374292935690936732
+    second: CloudGriffin_clean_14
+  - first:
+      213: 7539871765990912823
+    second: CloudGriffin_clean_15
+  - first:
+      213: 7717327382014393422
+    second: CloudGriffin_clean_16
+  - first:
+      213: -4692413021478161997
+    second: CloudGriffin_clean_17
+  - first:
+      213: -6792863852036649838
+    second: CloudGriffin_clean_18
+  - first:
+      213: 4844032714095671809
+    second: CloudGriffin_clean_19
+  - first:
+      213: -6396486492018566522
+    second: CloudGriffin_clean_20
+  - first:
+      213: -4127998820530103517
+    second: CloudGriffin_clean_21
+  - first:
+      213: -6631042590067524213
+    second: CloudGriffin_clean_22
+  - first:
+      213: -7731057747958351577
+    second: CloudGriffin_clean_23
+  - first:
+      213: 7017593170173532890
+    second: CloudGriffin_clean_24
+  - first:
+      213: -3317246342905607589
+    second: CloudGriffin_clean_25
+  - first:
+      213: -3123824694340228771
+    second: CloudGriffin_clean_26
+  - first:
+      213: 3526310534959910233
+    second: CloudGriffin_clean_27
+  - first:
+      213: -7022610441928887365
+    second: CloudGriffin_clean_28
+  - first:
+      213: 388244764771359554
+    second: CloudGriffin_clean_29
+  - first:
+      213: 2628148137886348018
+    second: CloudGriffin_clean_30
+  - first:
+      213: 1708254884727232775
+    second: CloudGriffin_clean_31
+  - first:
+      213: -3138954383843801037
+    second: CloudGriffin_clean_32
+  - first:
+      213: -1748393355947918061
+    second: CloudGriffin_clean_33
+  - first:
+      213: 1828467769330595750
+    second: CloudGriffin_clean_34
+  - first:
+      213: -5698458705942944309
+    second: CloudGriffin_clean_35
+  - first:
+      213: -2120438987095299471
+    second: CloudGriffin_clean_36
+  - first:
+      213: 3688998368092199450
+    second: CloudGriffin_clean_37
+  - first:
+      213: -4457310751418262379
+    second: CloudGriffin_clean_38
+  - first:
+      213: -7421521947038938693
+    second: CloudGriffin_clean_39
+  - first:
+      213: -7626376978521614912
+    second: CloudGriffin_clean_40
+  - first:
+      213: 833618986073972732
+    second: CloudGriffin_clean_41
+  - first:
+      213: 3881319193664837159
+    second: CloudGriffin_clean_42
+  - first:
+      213: 4189200347258537915
+    second: CloudGriffin_clean_43
+  - first:
+      213: 20758115417205968
+    second: CloudGriffin_clean_44
+  - first:
+      213: -23259841282337942
+    second: CloudGriffin_clean_45
+  - first:
+      213: -1591720642195687007
+    second: CloudGriffin_clean_46
+  - first:
+      213: 4548431778571575565
+    second: CloudGriffin_clean_47
+  - first:
+      213: -2216114510571730450
+    second: CloudGriffin_clean_48
+  - first:
+      213: 2200004439847871422
+    second: CloudGriffin_clean_49
+  - first:
+      213: 1134559050001800970
+    second: CloudGriffin_clean_50
+  - first:
+      213: -1952931646091247737
+    second: CloudGriffin_clean_51
+  - first:
+      213: 4714908723671389496
+    second: CloudGriffin_clean_52
+  - first:
+      213: -6685195488178659870
+    second: CloudGriffin_clean_53
+  - first:
+      213: 7986090163603978252
+    second: CloudGriffin_clean_54
+  - first:
+      213: -5350388587392343432
+    second: CloudGriffin_clean_55
+  - first:
+      213: 3987024516497238134
+    second: CloudGriffin_clean_56
+  - first:
+      213: -2573437929851554501
+    second: CloudGriffin_clean_57
+  - first:
+      213: 466818538840440792
+    second: CloudGriffin_clean_58
+  - first:
+      213: 3421609508574965167
+    second: CloudGriffin_clean_59
+  - first:
+      213: 2548237279599783320
+    second: CloudGriffin_clean_60
+  - first:
+      213: 6626167098006737055
+    second: CloudGriffin_clean_61
+  - first:
+      213: 8721611057388044863
+    second: CloudGriffin_clean_62
+  - first:
+      213: -7583092595368264020
+    second: CloudGriffin_clean_63
+  - first:
+      213: 4064901613910799813
+    second: CloudGriffin_clean_64
+  - first:
+      213: -1947219458475597384
+    second: CloudGriffin_clean_65
+  - first:
+      213: 4248998898983882201
+    second: CloudGriffin_clean_66
+  - first:
+      213: -2656997035824933175
+    second: CloudGriffin_clean_67
+  - first:
+      213: 4975903805714713024
+    second: CloudGriffin_clean_68
+  - first:
+      213: 6461452579105329128
+    second: CloudGriffin_clean_69
+  - first:
+      213: 7435017829364061592
+    second: CloudGriffin_clean_70
+  - first:
+      213: 984956381043535745
+    second: CloudGriffin_clean_71
+  - first:
+      213: 4616647567551843741
+    second: CloudGriffin_clean_72
+  - first:
+      213: 862625233289437374
+    second: CloudGriffin_clean_73
+  - first:
+      213: 2396368052610528615
+    second: CloudGriffin_clean_74
+  - first:
+      213: 6118036038705457421
+    second: CloudGriffin_clean_75
+  - first:
+      213: 179903983783666890
+    second: CloudGriffin_clean_76
+  - first:
+      213: -1012735060801505898
+    second: CloudGriffin_clean_77
+  - first:
+      213: 9200912059807430559
+    second: CloudGriffin_clean_78
+  - first:
+      213: 1659177467445959679
+    second: CloudGriffin_clean_79
+  - first:
+      213: -132882263923612230
+    second: CloudGriffin_clean_80
+  - first:
+      213: 5001169984751808874
+    second: CloudGriffin_clean_81
+  - first:
+      213: 3366442574105691373
+    second: CloudGriffin_clean_82
+  - first:
+      213: -7348074063017526294
+    second: CloudGriffin_clean_83
+  - first:
+      213: 1498504260875299378
+    second: CloudGriffin_clean_84
+  - first:
+      213: -7988247419184697498
+    second: CloudGriffin_clean_85
+  - first:
+      213: 4263923921310548453
+    second: CloudGriffin_clean_86
+  - first:
+      213: -3760857122199484703
+    second: CloudGriffin_clean_87
+  - first:
+      213: -3731242352313105390
+    second: CloudGriffin_clean_88
+  - first:
+      213: 7370001302974645216
+    second: CloudGriffin_clean_89
+  - first:
+      213: -2207112900205083957
+    second: CloudGriffin_clean_90
+  - first:
+      213: 3588284996323632442
+    second: CloudGriffin_clean_91
+  - first:
+      213: 1990632324666943048
+    second: CloudGriffin_clean_92
+  - first:
+      213: -4824653003614345538
+    second: CloudGriffin_clean_93
+  - first:
+      213: 3393689111134289922
+    second: CloudGriffin_clean_94
+  - first:
+      213: -995367964283869307
+    second: CloudGriffin_clean_95
+  - first:
+      213: -2602965525745747886
+    second: CloudGriffin_clean_96
+  - first:
+      213: -734935839604634627
+    second: CloudGriffin_clean_97
+  - first:
+      213: 5465823406980801302
+    second: CloudGriffin_clean_98
+  - first:
+      213: 166203045381585641
+    second: CloudGriffin_clean_99
+  - first:
+      213: -6499913841585563003
+    second: CloudGriffin_clean_100
+  - first:
+      213: -6250065984392294146
+    second: CloudGriffin_clean_101
+  - first:
+      213: -1790862728753305540
+    second: CloudGriffin_clean_102
+  - first:
+      213: -2109216087842458314
+    second: CloudGriffin_clean_103
+  - first:
+      213: 6078641115450314900
+    second: CloudGriffin_clean_104
+  - first:
+      213: -3668591790242071974
+    second: CloudGriffin_clean_105
+  - first:
+      213: 2440544942312692524
+    second: CloudGriffin_clean_106
+  - first:
+      213: 8873799166332441934
+    second: CloudGriffin_clean_107
+  - first:
+      213: 5587758453277550406
+    second: CloudGriffin_clean_108
+  - first:
+      213: 5636102777762126054
+    second: CloudGriffin_clean_109
+  - first:
+      213: -268526217378120983
+    second: CloudGriffin_clean_110
+  - first:
+      213: -1952655216597288317
+    second: CloudGriffin_clean_111
+  - first:
+      213: 5471826339839277916
+    second: CloudGriffin_clean_112
+  - first:
+      213: -7886574604672529538
+    second: CloudGriffin_clean_113
+  - first:
+      213: 9048347344592987142
+    second: CloudGriffin_clean_114
+  - first:
+      213: 6562629737735820854
+    second: CloudGriffin_clean_115
+  - first:
+      213: -3959100257053752299
+    second: CloudGriffin_clean_116
+  - first:
+      213: -4925152035809640073
+    second: CloudGriffin_clean_117
+  - first:
+      213: -4631105530712343767
+    second: CloudGriffin_clean_118
+  - first:
+      213: 5741838537363516454
+    second: CloudGriffin_clean_119
+  - first:
+      213: 7924232061300870205
+    second: CloudGriffin_clean_120
+  - first:
+      213: 2743257038906728035
+    second: CloudGriffin_clean_121
+  - first:
+      213: -8631324609435163937
+    second: CloudGriffin_clean_122
+  - first:
+      213: -2789561492983471880
+    second: CloudGriffin_clean_123
+  - first:
+      213: 4107763737861428697
+    second: CloudGriffin_clean_124
+  - first:
+      213: -1812629369652649103
+    second: CloudGriffin_clean_125
+  - first:
+      213: -4823389566643130689
+    second: CloudGriffin_clean_126
+  - first:
+      213: -2558337793248085747
+    second: CloudGriffin_clean_127
+  - first:
+      213: -1688254490309809065
+    second: CloudGriffin_clean_128
+  - first:
+      213: 2494216279902051757
+    second: CloudGriffin_clean_129
+  - first:
+      213: 7668141154740719539
+    second: CloudGriffin_clean_130
+  - first:
+      213: -3379934916431201996
+    second: CloudGriffin_clean_131
+  - first:
+      213: -2534840820434356462
+    second: CloudGriffin_clean_132
+  - first:
+      213: 8944214326571037003
+    second: CloudGriffin_clean_133
+  - first:
+      213: 4869594266581673029
+    second: CloudGriffin_clean_134
+  - first:
+      213: -8072693343849555094
+    second: CloudGriffin_clean_135
+  - first:
+      213: -4337216690713528202
+    second: CloudGriffin_clean_136
+  - first:
+      213: 8025438591006726849
+    second: CloudGriffin_clean_137
+  - first:
+      213: -333291400518812231
+    second: CloudGriffin_clean_138
+  - first:
+      213: 5739646976152082134
+    second: CloudGriffin_clean_139
+  - first:
+      213: 8451495775145519074
+    second: CloudGriffin_clean_140
+  - first:
+      213: 3800680358530334037
+    second: CloudGriffin_clean_141
+  - first:
+      213: -644448472723039040
+    second: CloudGriffin_clean_142
+  - first:
+      213: -7423921372665544299
+    second: CloudGriffin_clean_143
+  - first:
+      213: 6213984532262843253
+    second: CloudGriffin_clean_144
+  - first:
+      213: -9041568953929950407
+    second: CloudGriffin_clean_145
+  - first:
+      213: 7443869802161324020
+    second: CloudGriffin_clean_146
+  - first:
+      213: 3458528571287640889
+    second: CloudGriffin_clean_147
+  - first:
+      213: -7196685277773131538
+    second: CloudGriffin_clean_148
+  - first:
+      213: -1549694779301710848
+    second: CloudGriffin_clean_149
+  - first:
+      213: 2192025880033718794
+    second: CloudGriffin_clean_150
+  - first:
+      213: -8670448379317392269
+    second: CloudGriffin_clean_151
+  - first:
+      213: -1182790769966384543
+    second: CloudGriffin_clean_152
+  - first:
+      213: 4965195453828921911
+    second: CloudGriffin_clean_153
+  - first:
+      213: -6975975689713960932
+    second: CloudGriffin_clean_154
+  - first:
+      213: -8464611804176063535
+    second: CloudGriffin_clean_155
+  - first:
+      213: -4507157567314668532
+    second: CloudGriffin_clean_156
+  - first:
+      213: -999338333526534519
+    second: CloudGriffin_clean_157
+  - first:
+      213: -5093497900869124817
+    second: CloudGriffin_clean_158
+  - first:
+      213: -2106403882426850389
+    second: CloudGriffin_clean_159
+  - first:
+      213: -3798882650381047181
+    second: CloudGriffin_clean_160
+  - first:
+      213: -6923006242206063147
+    second: CloudGriffin_clean_161
+  - first:
+      213: 5668397987670715503
+    second: CloudGriffin_clean_162
+  - first:
+      213: 8433103656084546779
+    second: CloudGriffin_clean_163
+  - first:
+      213: -484097355044511320
+    second: CloudGriffin_clean_164
+  - first:
+      213: -1842372470905699443
+    second: CloudGriffin_clean_165
+  - first:
+      213: 4277882816684699988
+    second: CloudGriffin_clean_166
+  - first:
+      213: -1619904619294033150
+    second: CloudGriffin_clean_167
+  - first:
+      213: -1130278897825021171
+    second: CloudGriffin_clean_168
+  - first:
+      213: 4719829937210397449
+    second: CloudGriffin_clean_169
+  - first:
+      213: 1951110881656648422
+    second: CloudGriffin_clean_170
+  - first:
+      213: 3450995492389613298
+    second: CloudGriffin_clean_171
+  - first:
+      213: 4718395478083239616
+    second: CloudGriffin_clean_172
+  - first:
+      213: 8301537385176915429
+    second: CloudGriffin_clean_173
+  - first:
+      213: -3552553738876909388
+    second: CloudGriffin_clean_174
+  - first:
+      213: -1011790020023969001
+    second: CloudGriffin_clean_175
+  - first:
+      213: 7381739348588067274
+    second: CloudGriffin_clean_176
+  - first:
+      213: 8581467213188722492
+    second: CloudGriffin_clean_177
+  - first:
+      213: 5438440901266382656
+    second: CloudGriffin_clean_178
+  - first:
+      213: -861693406633506040
+    second: CloudGriffin_clean_179
+  - first:
+      213: 4707626565898051484
+    second: CloudGriffin_clean_180
+  - first:
+      213: -4521809065898010605
+    second: CloudGriffin_clean_181
+  - first:
+      213: -7999952717026609310
+    second: CloudGriffin_clean_182
+  - first:
+      213: 1560325237638805995
+    second: CloudGriffin_clean_183
+  - first:
+      213: -8106996148945483109
+    second: CloudGriffin_clean_184
+  - first:
+      213: 7191571484822198948
+    second: CloudGriffin_clean_185
+  - first:
+      213: 7330882421637580914
+    second: CloudGriffin_clean_186
+  - first:
+      213: 7993517536498523886
+    second: CloudGriffin_clean_187
+  - first:
+      213: 5604960949075170761
+    second: CloudGriffin_clean_188
+  - first:
+      213: -1335525169847903776
+    second: CloudGriffin_clean_189
+  - first:
+      213: -3298321249342756181
+    second: CloudGriffin_clean_190
+  - first:
+      213: -4071778591330788198
+    second: CloudGriffin_clean_191
+  - first:
+      213: 337672925789010104
+    second: CloudGriffin_clean_192
+  - first:
+      213: -3897870159722339652
+    second: CloudGriffin_clean_193
+  - first:
+      213: -2521835416656528763
+    second: CloudGriffin_clean_194
+  - first:
+      213: -7788229801127223660
+    second: CloudGriffin_clean_195
+  - first:
+      213: -6881366756651543318
+    second: CloudGriffin_clean_196
+  - first:
+      213: -3383629422373224123
+    second: CloudGriffin_clean_197
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gf_idle_0
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 810
+        width: 119
+        height: 123
+      alignment: 9
+      pivot: {x: 0.5516962, y: 0.501553}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30c1db3544142bb44a3b2d992b8fb88e
+      internalID: -843257227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_idle_1
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 810
+        width: 102
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5291086, y: 0.5132627}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9a73f1d68ce9b4ea21d6caa5e8115c
+      internalID: -1427234697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_idle_2
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 809
+        width: 106
+        height: 137
+      alignment: 9
+      pivot: {x: 0.44573963, y: 0.5077126}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93591b8d1d18eea4f806205ac3c30364
+      internalID: 1765867539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_idle_3
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 809
+        width: 116
+        height: 131
+      alignment: 9
+      pivot: {x: 0.48529658, y: 0.523723}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad85e50193b1354dab827f4cc39965b
+      internalID: -507658289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_idle_4
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 808
+        width: 103
+        height: 123
+      alignment: 9
+      pivot: {x: 0.51662475, y: 0.51119274}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97420e89ffb9ec14abb84a2bab0561d2
+      internalID: 1688019634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fly_0
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 819
+        width: 153
+        height: 140
+      alignment: 9
+      pivot: {x: 0.51178664, y: 0.4643923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4c305ef27785634eb04781dc24ffc97
+      internalID: 1037333604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fly_1
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 813
+        width: 158
+        height: 152
+      alignment: 9
+      pivot: {x: 0.51886773, y: 0.43857506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75ed63c67aadf0042b1619598ceb4349
+      internalID: -1035908514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fly_2
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 807
+        width: 135
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5323785, y: 0.49453264}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8a11b31e11071f4fa77fde0ba5a56b9
+      internalID: 1768875617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fly_3
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 824
+        width: 114
+        height: 111
+      alignment: 9
+      pivot: {x: 0.50809836, y: 0.5399611}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d2a583325d09d459020d4b99b656dd
+      internalID: -2141376915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_land_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 597
+        width: 125
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5334089, y: 0.49801645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 384ea4d2618b46a46a4b5f65164d525c
+      internalID: -1558133890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_land_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 602
+        width: 121
+        height: 117
+      alignment: 9
+      pivot: {x: 0.519039, y: 0.5204203}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b202a6ea30a4a41aff4fa8f70e2eba
+      internalID: 528399558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_land_2
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 592
+        width: 114
+        height: 122
+      alignment: 9
+      pivot: {x: 0.47145432, y: 0.41273677}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4ddd65bc2dbcf46984aab4d82ff32c
+      internalID: -506049542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_land_3
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 596
+        width: 135
+        height: 93
+      alignment: 9
+      pivot: {x: 0.53200203, y: 0.54746246}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24c43900c2b54543ae8915663f3ab8a
+      internalID: 1038664981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_claw_0
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 595
+        width: 114
+        height: 105
+      alignment: 9
+      pivot: {x: 0.51789266, y: 0.51016665}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7aa05e3bee55ad4aa3120fd9578269a
+      internalID: -442547714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_claw_1
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 592
+        width: 128
+        height: 121
+      alignment: 9
+      pivot: {x: 0.47038114, y: 0.43511105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71c64d30ecfcba489bd266532e9eb2a
+      internalID: 1395080695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_claw_2
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 596
+        width: 160
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5195852, y: 0.48720378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c6ecafc1e9ad4418761db7cded81f2
+      internalID: -565464737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_claw_3
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 594
+        width: 117
+        height: 121
+      alignment: 9
+      pivot: {x: 0.5335314, y: 0.45614365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bd5972d7aef0dd4194b9df5bab3d353
+      internalID: -755377809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 377
+        width: 118
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5084458, y: 0.47694632}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c472175e886bc44db5b85f661be3b88
+      internalID: -603845078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 390
+        width: 124
+        height: 149
+      alignment: 9
+      pivot: {x: 0.50285125, y: 0.46890435}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcefd86a38c980e4ca64b4b59fb72f20
+      internalID: 1352536261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_2
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 377
+        width: 113
+        height: 146
+      alignment: 9
+      pivot: {x: 0.51089376, y: 0.50251144}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3ed630efadb844c88a571186b06453
+      internalID: 1555089773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 385
+        width: 153
+        height: 144
+      alignment: 9
+      pivot: {x: 0.56128997, y: 0.56473595}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa9a2f530c4c904db0bffc69991dced
+      internalID: 174001727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_4
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 371
+        width: 120
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5038337, y: 0.39549953}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a841008b56e5d084e91a80f84ef2e275
+      internalID: -410735483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_pounce_5
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 368
+        width: 111
+        height: 81
+      alignment: 9
+      pivot: {x: 0.4796605, y: 0.4076242}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4100650084b00a342a73082d29d0ad4f
+      internalID: 1684059380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_gust_0
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 381
+        width: 223
+        height: 129
+      alignment: 9
+      pivot: {x: 0.46603858, y: 0.5609389}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14aebd57c9ce0db479390cb61c376718
+      internalID: -56797117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_gust_1
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 381
+        width: 181
+        height: 139
+      alignment: 9
+      pivot: {x: 0.49302837, y: 0.49059218}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c66abf62684a0439936a08800c4dfc
+      internalID: 1550379006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_gust_2
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 385
+        width: 94
+        height: 132
+      alignment: 9
+      pivot: {x: 0.4127251, y: 0.55186266}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99524451f63fdde4db52e80e3f554ddb
+      internalID: 2128329824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_gust_3
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 384
+        width: 166
+        height: 131
+      alignment: 9
+      pivot: {x: 0.47816354, y: 0.5152722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa857bebc762a374ca2279082130eeb7
+      internalID: -651519967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 210
+        width: 117
+        height: 100
+      alignment: 9
+      pivot: {x: 0.53804886, y: 0.5170101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5fee365da09b1439ae80a46698808d
+      internalID: 324702001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 209
+        width: 113
+        height: 105
+      alignment: 9
+      pivot: {x: 0.54060465, y: 0.5019797}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a590ceff013752a45b374eb81f43050a
+      internalID: -925938926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 208
+        width: 141
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5194721, y: 0.5087297}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795ce5214c3aac649ae4908b1a7d5a95
+      internalID: -1764424669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 209
+        width: 117
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5002145, y: 0.4786627}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 055956fa7c2cf3941af80bfc5e45ad53
+      internalID: -1312237401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_death_0
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 208
+        width: 100
+        height: 91
+      alignment: 9
+      pivot: {x: 0.53405154, y: 0.46462628}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c64355ccd8dda446953c0d3577c00ed
+      internalID: -1075512686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_death_1
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 208
+        width: 116
+        height: 91
+      alignment: 9
+      pivot: {x: 0.54914606, y: 0.42294258}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0eef76e038480bd49984f965391bd208
+      internalID: -1748517995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_death_2
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 208
+        width: 90
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5261452, y: 0.42388612}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4280ca1eca485645b1064fd2b7390c9
+      internalID: 1814862779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_death_3
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 209
+        width: 112
+        height: 67
+      alignment: 9
+      pivot: {x: 0.4618713, y: 0.44793522}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c448308a6db1b34eb29b7ffff4f7eca
+      internalID: 1906607783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fx_slash
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 58
+        width: 116
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03831264ddb954943a14ab68fe45c7a1
+      internalID: -1400107507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fx_impact
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 49
+        width: 129
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a767a05f5522e54ebc006cc30860b6e
+      internalID: -1359238384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fx_gust
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 55
+        width: 216
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35151e00b9cff6b49a75e1b7d74bcb88
+      internalID: 752787820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gf_fx_feather
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 107
+        width: 44
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91307a27df1814468d27af28de1ff63
+      internalID: -2064847928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d1f564ee3e2477846a13939739fd4d23
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gf_claw_0: -442547714
+      gf_claw_1: 1395080695
+      gf_claw_2: -565464737
+      gf_claw_3: -755377809
+      gf_death_0: -1075512686
+      gf_death_1: -1748517995
+      gf_death_2: 1814862779
+      gf_death_3: 1906607783
+      gf_fly_0: 1037333604
+      gf_fly_1: -1035908514
+      gf_fly_2: 1768875617
+      gf_fly_3: -2141376915
+      gf_fx_feather: -2064847928
+      gf_fx_gust: 752787820
+      gf_fx_impact: -1359238384
+      gf_fx_slash: -1400107507
+      gf_gust_0: -56797117
+      gf_gust_1: 1550379006
+      gf_gust_2: 2128329824
+      gf_gust_3: -651519967
+      gf_hurt_0: 324702001
+      gf_hurt_1: -925938926
+      gf_hurt_2: -1764424669
+      gf_hurt_3: -1312237401
+      gf_idle_0: -843257227
+      gf_idle_1: -1427234697
+      gf_idle_2: 1765867539
+      gf_idle_3: -507658289
+      gf_idle_4: 1688019634
+      gf_land_0: -1558133890
+      gf_land_1: 528399558
+      gf_land_2: -506049542
+      gf_land_3: 1038664981
+      gf_pounce_0: -603845078
+      gf_pounce_1: 1352536261
+      gf_pounce_2: 1555089773
+      gf_pounce_3: 174001727
+      gf_pounce_4: -410735483
+      gf_pounce_5: 1684059380
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

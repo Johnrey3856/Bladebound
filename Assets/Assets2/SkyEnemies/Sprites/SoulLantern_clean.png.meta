@@ -1,0 +1,1757 @@
+fileFormatVersion: 2
+guid: 86b03c64c214bad47ab2e7c3e0fd3cd0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2575295120927649727
+    second: SoulLantern_clean_0
+  - first:
+      213: -3346650080260804635
+    second: SoulLantern_clean_1
+  - first:
+      213: 2233814169630023221
+    second: SoulLantern_clean_2
+  - first:
+      213: -4563652534199794710
+    second: SoulLantern_clean_3
+  - first:
+      213: 1614165976236601922
+    second: SoulLantern_clean_4
+  - first:
+      213: 4004416422520360841
+    second: SoulLantern_clean_5
+  - first:
+      213: -34530220052934694
+    second: SoulLantern_clean_6
+  - first:
+      213: 7509018034000703408
+    second: SoulLantern_clean_7
+  - first:
+      213: 8162600520949628214
+    second: SoulLantern_clean_8
+  - first:
+      213: 1534599989305327512
+    second: SoulLantern_clean_9
+  - first:
+      213: -7059609219540663462
+    second: SoulLantern_clean_10
+  - first:
+      213: -3127193406517279254
+    second: SoulLantern_clean_11
+  - first:
+      213: 5689824437287180892
+    second: SoulLantern_clean_12
+  - first:
+      213: -7102966601357080833
+    second: SoulLantern_clean_13
+  - first:
+      213: -8651054481419371447
+    second: SoulLantern_clean_14
+  - first:
+      213: 164318562400622811
+    second: SoulLantern_clean_15
+  - first:
+      213: -5729994573875870347
+    second: SoulLantern_clean_16
+  - first:
+      213: 5978762129233419200
+    second: SoulLantern_clean_17
+  - first:
+      213: 8091626269128283873
+    second: SoulLantern_clean_18
+  - first:
+      213: -1626932657414979432
+    second: SoulLantern_clean_19
+  - first:
+      213: -8453748812807073909
+    second: SoulLantern_clean_20
+  - first:
+      213: 5177722144584459183
+    second: SoulLantern_clean_21
+  - first:
+      213: -1375101319419427324
+    second: SoulLantern_clean_22
+  - first:
+      213: 455546481264918592
+    second: SoulLantern_clean_23
+  - first:
+      213: 2126861648868628076
+    second: SoulLantern_clean_24
+  - first:
+      213: -5218374223805300422
+    second: SoulLantern_clean_25
+  - first:
+      213: -5590314760798933796
+    second: SoulLantern_clean_26
+  - first:
+      213: 8761728163596057891
+    second: SoulLantern_clean_27
+  - first:
+      213: -7541686439010312289
+    second: SoulLantern_clean_28
+  - first:
+      213: -537505292259777027
+    second: SoulLantern_clean_29
+  - first:
+      213: 7764302086858306804
+    second: SoulLantern_clean_30
+  - first:
+      213: 5822325094646310484
+    second: SoulLantern_clean_31
+  - first:
+      213: 4060273270223160489
+    second: SoulLantern_clean_32
+  - first:
+      213: 5191730846297964084
+    second: SoulLantern_clean_33
+  - first:
+      213: 5794393929861183417
+    second: SoulLantern_clean_34
+  - first:
+      213: 7412406674297418009
+    second: SoulLantern_clean_35
+  - first:
+      213: 3134428073299248211
+    second: SoulLantern_clean_36
+  - first:
+      213: 7101292711943605353
+    second: SoulLantern_clean_37
+  - first:
+      213: -2767052805378673377
+    second: SoulLantern_clean_38
+  - first:
+      213: 2250199248953691078
+    second: SoulLantern_clean_39
+  - first:
+      213: 5988024389508834030
+    second: SoulLantern_clean_40
+  - first:
+      213: 1624970505413377315
+    second: SoulLantern_clean_41
+  - first:
+      213: 2558975693682303738
+    second: SoulLantern_clean_42
+  - first:
+      213: -8816267395258434430
+    second: SoulLantern_clean_43
+  - first:
+      213: 8909999032732614639
+    second: SoulLantern_clean_44
+  - first:
+      213: 8634721214814949928
+    second: SoulLantern_clean_45
+  - first:
+      213: -1420598288617988644
+    second: SoulLantern_clean_46
+  - first:
+      213: -4936436396869000857
+    second: SoulLantern_clean_47
+  - first:
+      213: -2091028555603462154
+    second: SoulLantern_clean_48
+  - first:
+      213: -5089515697819314467
+    second: SoulLantern_clean_49
+  - first:
+      213: -5032847520941288810
+    second: SoulLantern_clean_50
+  - first:
+      213: 6788326799767212430
+    second: SoulLantern_clean_51
+  - first:
+      213: 1547370855751797833
+    second: SoulLantern_clean_52
+  - first:
+      213: -1374249688635860387
+    second: SoulLantern_clean_53
+  - first:
+      213: -2108580804927082885
+    second: SoulLantern_clean_54
+  - first:
+      213: -7918842490481171784
+    second: SoulLantern_clean_55
+  - first:
+      213: -2422010440195682793
+    second: SoulLantern_clean_56
+  - first:
+      213: 3077965336904009932
+    second: SoulLantern_clean_57
+  - first:
+      213: -7993193267793380969
+    second: SoulLantern_clean_58
+  - first:
+      213: -1703290416442768383
+    second: SoulLantern_clean_59
+  - first:
+      213: -1095877425797963106
+    second: SoulLantern_clean_60
+  - first:
+      213: -1885555251669489186
+    second: SoulLantern_clean_61
+  - first:
+      213: -1627511013018644325
+    second: SoulLantern_clean_62
+  - first:
+      213: -2602527146068379299
+    second: SoulLantern_clean_63
+  - first:
+      213: 3162797242156496797
+    second: SoulLantern_clean_64
+  - first:
+      213: 1971489488680338301
+    second: SoulLantern_clean_65
+  - first:
+      213: -6697042738980623620
+    second: SoulLantern_clean_66
+  - first:
+      213: 5383546040728219102
+    second: SoulLantern_clean_67
+  - first:
+      213: 3092223117423720292
+    second: SoulLantern_clean_68
+  - first:
+      213: -6953604313329409117
+    second: SoulLantern_clean_69
+  - first:
+      213: -7993732066089399924
+    second: SoulLantern_clean_70
+  - first:
+      213: -3827089872572520844
+    second: SoulLantern_clean_71
+  - first:
+      213: -7322175446766944778
+    second: SoulLantern_clean_72
+  - first:
+      213: -3759236672571057679
+    second: SoulLantern_clean_73
+  - first:
+      213: -2761930143449197101
+    second: SoulLantern_clean_74
+  - first:
+      213: 5615856581000504543
+    second: SoulLantern_clean_75
+  - first:
+      213: 6134389458270113749
+    second: SoulLantern_clean_76
+  - first:
+      213: 7488824090810244408
+    second: SoulLantern_clean_77
+  - first:
+      213: -2619606127753829284
+    second: SoulLantern_clean_78
+  - first:
+      213: 6800911800051057922
+    second: SoulLantern_clean_79
+  - first:
+      213: 1375594200329497834
+    second: SoulLantern_clean_80
+  - first:
+      213: -3622764599531930349
+    second: SoulLantern_clean_81
+  - first:
+      213: -95556223696875069
+    second: SoulLantern_clean_82
+  - first:
+      213: 4383677019421240357
+    second: SoulLantern_clean_83
+  - first:
+      213: -8784809103773365258
+    second: SoulLantern_clean_84
+  - first:
+      213: -6490284567183790550
+    second: SoulLantern_clean_85
+  - first:
+      213: -4379435226930076551
+    second: SoulLantern_clean_86
+  - first:
+      213: -3844752874321055346
+    second: SoulLantern_clean_87
+  - first:
+      213: -8093744716926545044
+    second: SoulLantern_clean_88
+  - first:
+      213: -5584314945138106136
+    second: SoulLantern_clean_89
+  - first:
+      213: -4728132929224831701
+    second: SoulLantern_clean_90
+  - first:
+      213: -4624489410909795800
+    second: SoulLantern_clean_91
+  - first:
+      213: -8814431295049754123
+    second: SoulLantern_clean_92
+  - first:
+      213: -4937728824356579017
+    second: SoulLantern_clean_93
+  - first:
+      213: -669369322739658697
+    second: SoulLantern_clean_94
+  - first:
+      213: 1704720606543440734
+    second: SoulLantern_clean_95
+  - first:
+      213: -1274898659913702190
+    second: SoulLantern_clean_96
+  - first:
+      213: 7323596957465884030
+    second: SoulLantern_clean_97
+  - first:
+      213: 5781492710905496083
+    second: SoulLantern_clean_98
+  - first:
+      213: -5209422286803758793
+    second: SoulLantern_clean_99
+  - first:
+      213: -6455777472287408831
+    second: SoulLantern_clean_100
+  - first:
+      213: 4973806777051493338
+    second: SoulLantern_clean_101
+  - first:
+      213: 162592622611812108
+    second: SoulLantern_clean_102
+  - first:
+      213: -2094002880162228813
+    second: SoulLantern_clean_103
+  - first:
+      213: -7011698696341808103
+    second: SoulLantern_clean_104
+  - first:
+      213: -7708879743222746241
+    second: SoulLantern_clean_105
+  - first:
+      213: -3348876647254477147
+    second: SoulLantern_clean_106
+  - first:
+      213: 5065390348890267770
+    second: SoulLantern_clean_107
+  - first:
+      213: -4818951356862852186
+    second: SoulLantern_clean_108
+  - first:
+      213: 7258588734331626982
+    second: SoulLantern_clean_109
+  - first:
+      213: -3262462379490932091
+    second: SoulLantern_clean_110
+  - first:
+      213: -2120842218178310582
+    second: SoulLantern_clean_111
+  - first:
+      213: 2864031480494943
+    second: SoulLantern_clean_112
+  - first:
+      213: -4034057450622413568
+    second: SoulLantern_clean_113
+  - first:
+      213: 919732091328564814
+    second: SoulLantern_clean_114
+  - first:
+      213: -4592454450230319829
+    second: SoulLantern_clean_115
+  - first:
+      213: -2872191351533764280
+    second: SoulLantern_clean_116
+  - first:
+      213: 1392768897862032034
+    second: SoulLantern_clean_117
+  - first:
+      213: -1251588086495200709
+    second: SoulLantern_clean_118
+  - first:
+      213: -6283301649280451732
+    second: SoulLantern_clean_119
+  - first:
+      213: 4785642056597340822
+    second: SoulLantern_clean_120
+  - first:
+      213: -3163973093625024994
+    second: SoulLantern_clean_121
+  - first:
+      213: 1416692127892658734
+    second: SoulLantern_clean_122
+  - first:
+      213: 8093076605133447236
+    second: SoulLantern_clean_123
+  - first:
+      213: 53097237134739196
+    second: SoulLantern_clean_124
+  - first:
+      213: 6212159953229806226
+    second: SoulLantern_clean_125
+  - first:
+      213: 2428973836846857093
+    second: SoulLantern_clean_126
+  - first:
+      213: 5834370595766244101
+    second: SoulLantern_clean_127
+  - first:
+      213: -3421165897922806292
+    second: SoulLantern_clean_128
+  - first:
+      213: 7635342955591414275
+    second: SoulLantern_clean_129
+  - first:
+      213: 7908407408937128349
+    second: SoulLantern_clean_130
+  - first:
+      213: 1522143981338315843
+    second: SoulLantern_clean_131
+  - first:
+      213: -6785446182609681474
+    second: SoulLantern_clean_132
+  - first:
+      213: 7125834069885531773
+    second: SoulLantern_clean_133
+  - first:
+      213: -163407736703218963
+    second: SoulLantern_clean_134
+  - first:
+      213: -4092879678985592351
+    second: SoulLantern_clean_135
+  - first:
+      213: -8049702140253167478
+    second: SoulLantern_clean_136
+  - first:
+      213: 876116552540184289
+    second: SoulLantern_clean_137
+  - first:
+      213: 178927962857692206
+    second: SoulLantern_clean_138
+  - first:
+      213: -6819076668795398717
+    second: SoulLantern_clean_139
+  - first:
+      213: 2480424055597590403
+    second: SoulLantern_clean_140
+  - first:
+      213: 5685631906174455021
+    second: SoulLantern_clean_141
+  - first:
+      213: -3592822645567493003
+    second: SoulLantern_clean_142
+  - first:
+      213: -8630633987578486998
+    second: SoulLantern_clean_143
+  - first:
+      213: -7754315216904447566
+    second: SoulLantern_clean_144
+  - first:
+      213: 6939693009181780439
+    second: SoulLantern_clean_145
+  - first:
+      213: 7518555758212949455
+    second: SoulLantern_clean_146
+  - first:
+      213: -1641074940289392267
+    second: SoulLantern_clean_147
+  - first:
+      213: 6442868995628795352
+    second: SoulLantern_clean_148
+  - first:
+      213: -384417814896606133
+    second: SoulLantern_clean_149
+  - first:
+      213: 3472508377868353270
+    second: SoulLantern_clean_150
+  - first:
+      213: 8176380543894124963
+    second: SoulLantern_clean_151
+  - first:
+      213: -7614004054229488252
+    second: SoulLantern_clean_152
+  - first:
+      213: -4508443941269477601
+    second: SoulLantern_clean_153
+  - first:
+      213: -761361477992524492
+    second: SoulLantern_clean_154
+  - first:
+      213: -5329494552493474895
+    second: SoulLantern_clean_155
+  - first:
+      213: 8250027022427606798
+    second: SoulLantern_clean_156
+  - first:
+      213: 2496518179484372477
+    second: SoulLantern_clean_157
+  - first:
+      213: 8756104862993203994
+    second: SoulLantern_clean_158
+  - first:
+      213: -2734146633984955539
+    second: SoulLantern_clean_159
+  - first:
+      213: 6480109755316564266
+    second: SoulLantern_clean_160
+  - first:
+      213: 267155106779820662
+    second: SoulLantern_clean_161
+  - first:
+      213: -1613958538220862144
+    second: SoulLantern_clean_162
+  - first:
+      213: -8877561707291483239
+    second: SoulLantern_clean_163
+  - first:
+      213: 1395204541611549112
+    second: SoulLantern_clean_164
+  - first:
+      213: -6702441504332765751
+    second: SoulLantern_clean_165
+  - first:
+      213: 5606076084690487994
+    second: SoulLantern_clean_166
+  - first:
+      213: 1125253756866563331
+    second: SoulLantern_clean_167
+  - first:
+      213: 5701767113515370107
+    second: SoulLantern_clean_168
+  - first:
+      213: -6013552774245245906
+    second: SoulLantern_clean_169
+  - first:
+      213: 6209860850867993313
+    second: SoulLantern_clean_170
+  - first:
+      213: 6272906447552726210
+    second: SoulLantern_clean_171
+  - first:
+      213: -8162843746672219548
+    second: SoulLantern_clean_172
+  - first:
+      213: 3039484146323186653
+    second: SoulLantern_clean_173
+  - first:
+      213: 2842723817504564858
+    second: SoulLantern_clean_174
+  - first:
+      213: -999765063570330914
+    second: SoulLantern_clean_175
+  - first:
+      213: 1464180945313104487
+    second: SoulLantern_clean_176
+  - first:
+      213: 5373917361069433039
+    second: SoulLantern_clean_177
+  - first:
+      213: 2035399624988688759
+    second: SoulLantern_clean_178
+  - first:
+      213: 6082817079421042144
+    second: SoulLantern_clean_179
+  - first:
+      213: -5607654369453518465
+    second: SoulLantern_clean_180
+  - first:
+      213: 6001183302847958473
+    second: SoulLantern_clean_181
+  - first:
+      213: -5801133643301408573
+    second: SoulLantern_clean_182
+  - first:
+      213: 7718421347693054629
+    second: SoulLantern_clean_183
+  - first:
+      213: -6474288174317723906
+    second: SoulLantern_clean_184
+  - first:
+      213: 4902200405668227115
+    second: SoulLantern_clean_185
+  - first:
+      213: -1483112102057182933
+    second: SoulLantern_clean_186
+  - first:
+      213: -5805560798044894143
+    second: SoulLantern_clean_187
+  - first:
+      213: -2423292856963806233
+    second: SoulLantern_clean_188
+  - first:
+      213: -5787526567787369571
+    second: SoulLantern_clean_189
+  - first:
+      213: -1930298009424701716
+    second: SoulLantern_clean_190
+  - first:
+      213: -4365436893056815473
+    second: SoulLantern_clean_191
+  - first:
+      213: -621162139331698364
+    second: SoulLantern_clean_192
+  - first:
+      213: 1729192296470517632
+    second: SoulLantern_clean_193
+  - first:
+      213: -3010485689519843289
+    second: SoulLantern_clean_194
+  - first:
+      213: -4504118848654833809
+    second: SoulLantern_clean_195
+  - first:
+      213: -7625849558943004926
+    second: SoulLantern_clean_196
+  - first:
+      213: -5850248164672307095
+    second: SoulLantern_clean_197
+  - first:
+      213: 4532911087647845426
+    second: SoulLantern_clean_198
+  - first:
+      213: -4953389142730731789
+    second: SoulLantern_clean_199
+  - first:
+      213: 7497350523338538858
+    second: SoulLantern_clean_200
+  - first:
+      213: 2932022141296544412
+    second: SoulLantern_clean_201
+  - first:
+      213: -4694287638394953869
+    second: SoulLantern_clean_202
+  - first:
+      213: 3418854011898671246
+    second: SoulLantern_clean_203
+  - first:
+      213: -5899122173444648425
+    second: SoulLantern_clean_204
+  - first:
+      213: -286710800081252694
+    second: SoulLantern_clean_205
+  - first:
+      213: -4919361500322939351
+    second: SoulLantern_clean_206
+  - first:
+      213: 8346490337661476495
+    second: SoulLantern_clean_207
+  - first:
+      213: -4545452313650452754
+    second: SoulLantern_clean_208
+  - first:
+      213: -1661672682443933828
+    second: SoulLantern_clean_209
+  - first:
+      213: -3268455393065196164
+    second: SoulLantern_clean_210
+  - first:
+      213: -9044550065829681400
+    second: SoulLantern_clean_211
+  - first:
+      213: 8228310577021085510
+    second: SoulLantern_clean_212
+  - first:
+      213: -8060573462023442073
+    second: SoulLantern_clean_213
+  - first:
+      213: 3773755412754222495
+    second: SoulLantern_clean_214
+  - first:
+      213: -5812325914614929342
+    second: SoulLantern_clean_215
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sl_idle_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 814
+        width: 110
+        height: 167
+      alignment: 9
+      pivot: {x: 0.51916796, y: 0.50335073}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953750d93b53a0c4cb51658d5b06862e
+      internalID: 1188581221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_1
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 816
+        width: 98
+        height: 162
+      alignment: 9
+      pivot: {x: 0.51190084, y: 0.51506966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5525fd8e2c38acc488d71712c1482b4a
+      internalID: 2030555351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_2
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 815
+        width: 95
+        height: 165
+      alignment: 9
+      pivot: {x: 0.4822229, y: 0.51352483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21afe7e03293c9b4fafd0c376b557ec2
+      internalID: -726721228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_3
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 814
+        width: 88
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5014472, y: 0.5279359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3a7cc04808d9ad478b2e7c584ed0faf
+      internalID: 1954900408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_4
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 815
+        width: 94
+        height: 160
+      alignment: 9
+      pivot: {x: 0.52824616, y: 0.5156731}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5492256baa729114a981ddf9108e523b
+      internalID: -1200017604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_5
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 814
+        width: 90
+        height: 162
+      alignment: 9
+      pivot: {x: 0.5071016, y: 0.5226916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8cfda12b2a319748897578f9fb2c563
+      internalID: 93579735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_idle_6
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 815
+        width: 98
+        height: 160
+      alignment: 9
+      pivot: {x: 0.47141272, y: 0.5165342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba943338284d5d46ae84dfa040bc42d
+      internalID: -326999602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 813
+        width: 85
+        height: 162
+      alignment: 9
+      pivot: {x: 0.53790045, y: 0.51214844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6a04b6d37c513468e6f1fd41487de0
+      internalID: 182936033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 814
+        width: 71
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5558543, y: 0.5126234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 404fd58700e745943a3f371e4c37facf
+      internalID: 335154397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 822
+        width: 72
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5304793, y: 0.5356299}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a24301cb97a73a4b88d30034c4fc734
+      internalID: 1230322571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 816
+        width: 62
+        height: 130
+      alignment: 9
+      pivot: {x: 0.54739594, y: 0.49269623}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c0cff67e6ceed4a901f2d8854ec641
+      internalID: 247772155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_hurt_4
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 822
+        width: 60
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5143792, y: 0.4979239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebde331a32e97c241ba18246ddfbcc52
+      internalID: -565587107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_death_0
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 816
+        width: 87
+        height: 155
+      alignment: 9
+      pivot: {x: 0.5478097, y: 0.49342272}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eee2594391b0212428909dfaee1cc021
+      internalID: -530697847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_death_1
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 810
+        width: 89
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5188921, y: 0.48571503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed04fc266485fa34fb22aea0768fb7fc
+      internalID: -2060112655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_death_2
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 810
+        width: 69
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49691775, y: 0.4442555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60cbf63798172ea4fa677aa4ecf28430
+      internalID: -178027853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_death_3
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 818
+        width: 50
+        height: 134
+      alignment: 9
+      pivot: {x: 0.4506794, y: 0.3818797}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2744e676fc58434e96c53732eb3f818
+      internalID: 1608202684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_death_4
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 810
+        width: 51
+        height: 147
+      alignment: 9
+      pivot: {x: 0.49375188, y: 0.40799746}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede65703088b2564da53dfeabc45f4a1
+      internalID: -720736295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_bolt_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 589
+        width: 108
+        height: 155
+      alignment: 9
+      pivot: {x: 0.49649268, y: 0.49070174}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e47d9ea7057074480a40e2d1a6a335
+      internalID: -854244413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_bolt_1
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 603
+        width: 100
+        height: 144
+      alignment: 9
+      pivot: {x: 0.537567, y: 0.4674586}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ff1cb81e8a23c438edff000fcbfe89
+      internalID: -347270766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_bolt_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 597
+        width: 93
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5071775, y: 0.50403327}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4ddc7a91ee4d84fbee556a8cc1ee11
+      internalID: -671728916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_bolt_3
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 600
+        width: 92
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49915516, y: 0.51407933}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a1a124827352f428c22c0a163d75ed
+      internalID: -268244044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_bolt_4
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 592
+        width: 96
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5154476, y: 0.51817054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f13220a10d408469cba393ec84e7c2
+      internalID: -517985373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_triple_0
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 589
+        width: 106
+        height: 153
+      alignment: 9
+      pivot: {x: 0.5228717, y: 0.4922514}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c34635a8333bf24eadc54625e47041e
+      internalID: -534733321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_triple_1
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 594
+        width: 95
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5288032, y: 0.5033293}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2447298f8da6217439aca5c063195706
+      internalID: -863430283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_triple_2
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 599
+        width: 137
+        height: 146
+      alignment: 9
+      pivot: {x: 0.35710537, y: 0.49208537}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec32c8d9156dd6b4485c47725256458a
+      internalID: -927095286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_triple_3
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 589
+        width: 103
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5233593, y: 0.5040201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299297376d3586b459f3946c52d3d022
+      internalID: 616472272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 376
+        width: 94
+        height: 149
+      alignment: 9
+      pivot: {x: 0.50872535, y: 0.49602026}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 258ef1000b4d73c4e9fbdabf56b73693
+      internalID: -1084318192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 377
+        width: 98
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5021717, y: 0.4939288}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad2daf20957a2e846893330a0e09cd1d
+      internalID: -1963613777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 376
+        width: 205
+        height: 144
+      alignment: 9
+      pivot: {x: 0.26417035, y: 0.5028284}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5360e9bd46154848bc9902ad10c3e9a
+      internalID: -1508141368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_3
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 377
+        width: 101
+        height: 142
+      alignment: 9
+      pivot: {x: 0.50353056, y: 0.5023625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57424522f63efde4dabfe3c420557ed9
+      internalID: 1947604228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_4
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 378
+        width: 93
+        height: 143
+      alignment: 9
+      pivot: {x: 0.5554212, y: 0.5039566}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a27f6d56de9e124789f80932ccaf0c8
+      internalID: -316874752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_drain_5
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 378
+        width: 103
+        height: 147
+      alignment: 9
+      pivot: {x: 0.53210145, y: 0.48821357}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a93de6c506e1bd44949c068efd084da
+      internalID: 1489652573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_teleout_0
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 378
+        width: 90
+        height: 151
+      alignment: 9
+      pivot: {x: 0.51903, y: 0.49177647}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98c5f5a2803afb44a30b343229ac203
+      internalID: 1627850902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_teleout_1
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 377
+        width: 94
+        height: 140
+      alignment: 9
+      pivot: {x: 0.49512923, y: 0.49584717}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61400bdf0c76acb488024d35a32dccd9
+      internalID: 1489508205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_teleout_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 360
+        width: 79
+        height: 173
+      alignment: 9
+      pivot: {x: 0.5160908, y: 0.42765367}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984336b3443f489499e608d627ee32f6
+      internalID: 681236722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_teleout_3
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 360
+        width: 91
+        height: 148
+      alignment: 9
+      pivot: {x: 0.4954548, y: 0.472698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0cb60a688ef30540856ca440da18e0c
+      internalID: 252229874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_telein_0
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 361
+        width: 100
+        height: 171
+      alignment: 9
+      pivot: {x: 0.50579536, y: 0.38572046}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b0812aec98a4c4eaed23315bf012e1
+      internalID: -691006100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_telein_1
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 378
+        width: 85
+        height: 149
+      alignment: 9
+      pivot: {x: 0.52592546, y: 0.48783636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab343733a2b67db47af3dd0796357415
+      internalID: -1821451628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_telein_2
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 375
+        width: 90
+        height: 154
+      alignment: 9
+      pivot: {x: 0.51748013, y: 0.5092036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ba58c7aa191804cb63c2fbb3de9363
+      internalID: -1754070430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_fx_bolt
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 652
+        width: 72
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1750b2557ad47c849a97d787c559bcf5
+      internalID: -33453268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_fx_impact
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 185
+        width: 122
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a78ed12571815f445990c750731b54d7
+      internalID: 66995268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sl_fx_beam
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 210
+        width: 262
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9257dc3adf7f02479594034130c9670
+      internalID: -499863518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 62ae32abad7b3df418c1dcdba931a5d0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sl_bolt_0: -854244413
+      sl_bolt_1: -347270766
+      sl_bolt_2: -671728916
+      sl_bolt_3: -268244044
+      sl_bolt_4: -517985373
+      sl_death_0: -530697847
+      sl_death_1: -2060112655
+      sl_death_2: -178027853
+      sl_death_3: 1608202684
+      sl_death_4: -720736295
+      sl_drain_0: -1084318192
+      sl_drain_1: -1963613777
+      sl_drain_2: -1508141368
+      sl_drain_3: 1947604228
+      sl_drain_4: -316874752
+      sl_drain_5: 1489652573
+      sl_fx_beam: -499863518
+      sl_fx_bolt: -33453268
+      sl_fx_impact: 66995268
+      sl_hurt_0: 182936033
+      sl_hurt_1: 335154397
+      sl_hurt_2: 1230322571
+      sl_hurt_3: 247772155
+      sl_hurt_4: -565587107
+      sl_idle_0: 1188581221
+      sl_idle_1: 2030555351
+      sl_idle_2: -726721228
+      sl_idle_3: 1954900408
+      sl_idle_4: -1200017604
+      sl_idle_5: 93579735
+      sl_idle_6: -326999602
+      sl_telein_0: -691006100
+      sl_telein_1: -1821451628
+      sl_telein_2: -1754070430
+      sl_teleout_0: 1627850902
+      sl_teleout_1: 1489508205
+      sl_teleout_2: 681236722
+      sl_teleout_3: 252229874
+      sl_triple_0: -534733321
+      sl_triple_1: -863430283
+      sl_triple_2: -927095286
+      sl_triple_3: 616472272
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

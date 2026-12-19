@@ -1,0 +1,4589 @@
+fileFormatVersion: 2
+guid: 8c69c8ad1d7d8c440983b1de1cf1b280
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -878214085402143809
+    second: EnemyAttack_B_1_0
+  - first:
+      213: -7376034137144602794
+    second: EnemyAttack_B_1_1
+  - first:
+      213: 1983920354800746472
+    second: EnemyAttack_B_1_2
+  - first:
+      213: 4945237175780470887
+    second: EnemyAttack_B_1_3
+  - first:
+      213: -2329286276902867366
+    second: EnemyAttack_B_1_4
+  - first:
+      213: -743877194829343311
+    second: EnemyAttack_B_1_5
+  - first:
+      213: 5927404397128093284
+    second: EnemyAttack_B_1_6
+  - first:
+      213: -4163102529782541792
+    second: EnemyAttack_B_1_7
+  - first:
+      213: 6547595526739911688
+    second: EnemyAttack_B_1_8
+  - first:
+      213: 2190006069518455958
+    second: EnemyAttack_B_1_9
+  - first:
+      213: -4266511605756050671
+    second: EnemyAttack_B_1_10
+  - first:
+      213: 7203235861232542537
+    second: EnemyAttack_B_1_11
+  - first:
+      213: -5620376135189234667
+    second: EnemyAttack_B_1_12
+  - first:
+      213: -8334226516695224221
+    second: EnemyAttack_B_1_13
+  - first:
+      213: 5458489128682602289
+    second: EnemyAttack_B_1_14
+  - first:
+      213: 8535762628773422724
+    second: EnemyAttack_B_1_15
+  - first:
+      213: 381381425338053488
+    second: EnemyAttack_B_1_16
+  - first:
+      213: 7616832585108945927
+    second: EnemyAttack_B_1_17
+  - first:
+      213: -480991544374022697
+    second: EnemyAttack_B_1_18
+  - first:
+      213: -2939203677646805205
+    second: EnemyAttack_B_1_19
+  - first:
+      213: 5104668010994693634
+    second: EnemyAttack_B_1_20
+  - first:
+      213: 8262450794142305067
+    second: EnemyAttack_B_1_21
+  - first:
+      213: -3189217180074701994
+    second: EnemyAttack_B_1_22
+  - first:
+      213: -3867566173008361693
+    second: EnemyAttack_B_1_23
+  - first:
+      213: 1533342012655455007
+    second: EnemyAttack_B_1_24
+  - first:
+      213: -3548109614197836623
+    second: EnemyAttack_B_1_25
+  - first:
+      213: -4067654002136521672
+    second: EnemyAttack_B_1_26
+  - first:
+      213: 7042956060824002592
+    second: EnemyAttack_B_1_27
+  - first:
+      213: 143649583394533299
+    second: EnemyAttack_B_1_28
+  - first:
+      213: -7228507909625307608
+    second: EnemyAttack_B_1_29
+  - first:
+      213: -7706949312303089504
+    second: EnemyAttack_B_1_30
+  - first:
+      213: 4337284027374699303
+    second: EnemyAttack_B_1_31
+  - first:
+      213: -1647245683217240184
+    second: EnemyAttack_B_1_32
+  - first:
+      213: -3434981087638106486
+    second: EnemyAttack_B_1_33
+  - first:
+      213: 7380541843250354870
+    second: EnemyAttack_B_1_34
+  - first:
+      213: 6426721803206526744
+    second: EnemyAttack_B_1_35
+  - first:
+      213: -3861812596501290777
+    second: EnemyAttack_B_1_36
+  - first:
+      213: 4378205600605312832
+    second: EnemyAttack_B_1_37
+  - first:
+      213: -4043210479523516967
+    second: EnemyAttack_B_1_38
+  - first:
+      213: 9025200810453682890
+    second: EnemyAttack_B_1_39
+  - first:
+      213: 1573014403940822001
+    second: EnemyAttack_B_1_40
+  - first:
+      213: -2997229901559985591
+    second: EnemyAttack_B_1_41
+  - first:
+      213: 3389064042901201802
+    second: EnemyAttack_B_1_42
+  - first:
+      213: 6473580239089746725
+    second: EnemyAttack_B_1_43
+  - first:
+      213: 1466427464006970617
+    second: EnemyAttack_B_1_44
+  - first:
+      213: -6346486674015473647
+    second: EnemyAttack_B_1_45
+  - first:
+      213: -1982844192845880116
+    second: EnemyAttack_B_1_46
+  - first:
+      213: 3875665773985622916
+    second: EnemyAttack_B_1_47
+  - first:
+      213: -7989916587177057203
+    second: EnemyAttack_B_1_48
+  - first:
+      213: 5493048426695751363
+    second: EnemyAttack_B_1_49
+  - first:
+      213: 5746337635641680309
+    second: EnemyAttack_B_1_50
+  - first:
+      213: 1867181636245840758
+    second: EnemyAttack_B_1_51
+  - first:
+      213: 6639523722066928426
+    second: EnemyAttack_B_1_52
+  - first:
+      213: -1814494582121453905
+    second: EnemyAttack_B_1_53
+  - first:
+      213: 3358014521785094065
+    second: EnemyAttack_B_1_54
+  - first:
+      213: 1122765612680798811
+    second: EnemyAttack_B_1_55
+  - first:
+      213: -3321174954900607246
+    second: EnemyAttack_B_1_56
+  - first:
+      213: -4187971846191699682
+    second: EnemyAttack_B_1_57
+  - first:
+      213: -8873900600273082517
+    second: EnemyAttack_B_1_58
+  - first:
+      213: 3839040248314212127
+    second: EnemyAttack_B_1_59
+  - first:
+      213: -8951622235937565582
+    second: EnemyAttack_B_1_60
+  - first:
+      213: 5290859294516882033
+    second: EnemyAttack_B_1_61
+  - first:
+      213: -6926280185356112108
+    second: EnemyAttack_B_1_62
+  - first:
+      213: 7271007841654823095
+    second: EnemyAttack_B_1_63
+  - first:
+      213: 3065283528396933286
+    second: EnemyAttack_B_1_64
+  - first:
+      213: -6170262996583312002
+    second: EnemyAttack_B_1_65
+  - first:
+      213: 6474740208506688144
+    second: EnemyAttack_B_1_66
+  - first:
+      213: 3661632128638083777
+    second: EnemyAttack_B_1_67
+  - first:
+      213: -6749801899907586911
+    second: EnemyAttack_B_1_68
+  - first:
+      213: -1406682360188662050
+    second: EnemyAttack_B_1_69
+  - first:
+      213: 6560598085048904715
+    second: EnemyAttack_B_1_70
+  - first:
+      213: -1616876270564593046
+    second: EnemyAttack_B_1_71
+  - first:
+      213: 300660522297852246
+    second: EnemyAttack_B_1_72
+  - first:
+      213: 3865043053010242114
+    second: EnemyAttack_B_1_73
+  - first:
+      213: -384740532717718889
+    second: EnemyAttack_B_1_74
+  - first:
+      213: 5853210768263241619
+    second: EnemyAttack_B_1_75
+  - first:
+      213: 9160499652551928192
+    second: EnemyAttack_B_1_76
+  - first:
+      213: -7849589971311961984
+    second: EnemyAttack_B_1_77
+  - first:
+      213: -9212391204641528148
+    second: EnemyAttack_B_1_78
+  - first:
+      213: -2939338692367292764
+    second: EnemyAttack_B_1_79
+  - first:
+      213: -5794218449106965931
+    second: EnemyAttack_B_1_80
+  - first:
+      213: -6374948841756021652
+    second: EnemyAttack_B_1_81
+  - first:
+      213: 4820702512142852669
+    second: EnemyAttack_B_1_82
+  - first:
+      213: -8343223121591926035
+    second: EnemyAttack_B_1_83
+  - first:
+      213: 8453322970905307760
+    second: EnemyAttack_B_1_84
+  - first:
+      213: 2597623776417050891
+    second: EnemyAttack_B_1_85
+  - first:
+      213: -8581494613870253987
+    second: EnemyAttack_B_1_86
+  - first:
+      213: 5453658764195919084
+    second: EnemyAttack_B_1_87
+  - first:
+      213: 167195081662394384
+    second: EnemyAttack_B_1_88
+  - first:
+      213: 7238368136286046881
+    second: EnemyAttack_B_1_89
+  - first:
+      213: 193107008823200884
+    second: EnemyAttack_B_1_90
+  - first:
+      213: -5837152252369336179
+    second: EnemyAttack_B_1_91
+  - first:
+      213: 6001164962443587017
+    second: EnemyAttack_B_1_92
+  - first:
+      213: -4461623347681508067
+    second: EnemyAttack_B_1_93
+  - first:
+      213: -1305233058787083993
+    second: EnemyAttack_B_1_94
+  - first:
+      213: -87888408053882044
+    second: EnemyAttack_B_1_95
+  - first:
+      213: -5377460267511550851
+    second: EnemyAttack_B_1_96
+  - first:
+      213: 3874764877887778874
+    second: EnemyAttack_B_1_97
+  - first:
+      213: -4264203510587647756
+    second: EnemyAttack_B_1_98
+  - first:
+      213: -7776273475317008079
+    second: EnemyAttack_B_1_99
+  - first:
+      213: 8334664968012831676
+    second: EnemyAttack_B_1_100
+  - first:
+      213: -1097732831033541789
+    second: EnemyAttack_B_1_101
+  - first:
+      213: -3438183370269974997
+    second: EnemyAttack_B_1_102
+  - first:
+      213: -514978606571708049
+    second: EnemyAttack_B_1_103
+  - first:
+      213: 1142252838494032459
+    second: EnemyAttack_B_1_104
+  - first:
+      213: 909632863309634394
+    second: EnemyAttack_B_1_105
+  - first:
+      213: 5610010240013917635
+    second: EnemyAttack_B_1_106
+  - first:
+      213: -4199760901344012475
+    second: EnemyAttack_B_1_107
+  - first:
+      213: 6145148590788464709
+    second: EnemyAttack_B_1_108
+  - first:
+      213: 4041825025681140680
+    second: EnemyAttack_B_1_109
+  - first:
+      213: 4381111496302163328
+    second: EnemyAttack_B_1_110
+  - first:
+      213: 2171900225807054038
+    second: EnemyAttack_B_1_111
+  - first:
+      213: 545699441189237229
+    second: EnemyAttack_B_1_112
+  - first:
+      213: -3209656460792104738
+    second: EnemyAttack_B_1_113
+  - first:
+      213: 156561297616232461
+    second: EnemyAttack_B_1_114
+  - first:
+      213: -365185250653055752
+    second: EnemyAttack_B_1_115
+  - first:
+      213: -7550245881754794255
+    second: EnemyAttack_B_1_116
+  - first:
+      213: -3522438543559195354
+    second: EnemyAttack_B_1_117
+  - first:
+      213: -889140047955910952
+    second: EnemyAttack_B_1_118
+  - first:
+      213: -6292072773164442910
+    second: EnemyAttack_B_1_119
+  - first:
+      213: 2105819854600613873
+    second: EnemyAttack_B_1_120
+  - first:
+      213: 1522058714246603718
+    second: EnemyAttack_B_1_121
+  - first:
+      213: 7764327183785629614
+    second: EnemyAttack_B_1_122
+  - first:
+      213: 8554109662210705947
+    second: EnemyAttack_B_1_123
+  - first:
+      213: -2165701184898889797
+    second: EnemyAttack_B_1_124
+  - first:
+      213: 7487879732353437962
+    second: EnemyAttack_B_1_125
+  - first:
+      213: 3799766881223984707
+    second: EnemyAttack_B_1_126
+  - first:
+      213: 1207959384836820729
+    second: EnemyAttack_B_1_127
+  - first:
+      213: -668450259367864831
+    second: EnemyAttack_B_1_128
+  - first:
+      213: 3728145237745212303
+    second: EnemyAttack_B_1_129
+  - first:
+      213: -8695608741325318799
+    second: EnemyAttack_B_1_130
+  - first:
+      213: -3047941944414764621
+    second: EnemyAttack_B_1_131
+  - first:
+      213: -2419375241796220236
+    second: EnemyAttack_B_1_132
+  - first:
+      213: 4243534831460334516
+    second: EnemyAttack_B_1_133
+  - first:
+      213: 1090647466584642369
+    second: EnemyAttack_B_1_134
+  - first:
+      213: 3422899879852286330
+    second: EnemyAttack_B_1_135
+  - first:
+      213: 4307540695343046138
+    second: EnemyAttack_B_1_136
+  - first:
+      213: -2005411015694520440
+    second: EnemyAttack_B_1_137
+  - first:
+      213: 1422418135300282289
+    second: EnemyAttack_B_1_138
+  - first:
+      213: -4761738008263127704
+    second: EnemyAttack_B_1_139
+  - first:
+      213: 4181734686976170230
+    second: EnemyAttack_B_1_140
+  - first:
+      213: -3970241711411355109
+    second: EnemyAttack_B_1_141
+  - first:
+      213: 5221757870740940667
+    second: EnemyAttack_B_1_142
+  - first:
+      213: 55434226102728963
+    second: EnemyAttack_B_1_143
+  - first:
+      213: -4740732802931070777
+    second: EnemyAttack_B_1_144
+  - first:
+      213: 8802668367497613667
+    second: EnemyAttack_B_1_145
+  - first:
+      213: 3793773493910331473
+    second: EnemyAttack_B_1_146
+  - first:
+      213: 4712774491459654095
+    second: EnemyAttack_B_1_147
+  - first:
+      213: 3655495792329307399
+    second: EnemyAttack_B_1_148
+  - first:
+      213: -5463167767178250473
+    second: EnemyAttack_B_1_149
+  - first:
+      213: -968807150637603048
+    second: EnemyAttack_B_1_150
+  - first:
+      213: 8132748651195857325
+    second: EnemyAttack_B_1_151
+  - first:
+      213: -5768071437644060878
+    second: EnemyAttack_B_1_152
+  - first:
+      213: -8421086234173828348
+    second: EnemyAttack_B_1_153
+  - first:
+      213: 5923166322989583635
+    second: EnemyAttack_B_1_154
+  - first:
+      213: -8807900345958906860
+    second: EnemyAttack_B_1_155
+  - first:
+      213: -2199574061945889320
+    second: EnemyAttack_B_1_156
+  - first:
+      213: -5017649232659768601
+    second: EnemyAttack_B_1_157
+  - first:
+      213: 3677470945784166006
+    second: EnemyAttack_B_1_158
+  - first:
+      213: -6643402561906804058
+    second: EnemyAttack_B_1_159
+  - first:
+      213: -7170759059367392016
+    second: EnemyAttack_B_1_160
+  - first:
+      213: -2173780952668139302
+    second: EnemyAttack_B_1_161
+  - first:
+      213: -3039600764761074876
+    second: EnemyAttack_B_1_162
+  - first:
+      213: 6855236143508122202
+    second: EnemyAttack_B_1_163
+  - first:
+      213: -301182445440429208
+    second: EnemyAttack_B_1_164
+  - first:
+      213: -5535862340389341136
+    second: EnemyAttack_B_1_165
+  - first:
+      213: -3825326361492110651
+    second: EnemyAttack_B_1_166
+  - first:
+      213: -4773559984335305269
+    second: EnemyAttack_B_1_167
+  - first:
+      213: 6451328059896395073
+    second: EnemyAttack_B_1_168
+  - first:
+      213: 3653525403142570232
+    second: EnemyAttack_B_1_169
+  - first:
+      213: -2886541951592557837
+    second: EnemyAttack_B_1_170
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 605
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb35cda31f4ffc3f0800000000000000
+      internalID: -878214085402143809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 605
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f475c380013a990800000000000000
+      internalID: -7376034137144602794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 605
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efb09a2d0d488b10800000000000000
+      internalID: 1983920354800746472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 605
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7607378a20301a440800000000000000
+      internalID: 4945237175780470887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_4
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 605
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2305e876bcafd0800000000000000
+      internalID: -2329286276902867366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_5
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 605
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5deade1a73da5f0800000000000000
+      internalID: -743877194829343311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_6
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 558
+        width: 73
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e88eaf4ee524250800000000000000
+      internalID: 5927404397128093284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_7
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 558
+        width: 71
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02218c46e40b936c0800000000000000
+      internalID: -4163102529782541792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_8
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 558
+        width: 76
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804e440e07bbdda50800000000000000
+      internalID: 6547595526739911688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_9
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 558
+        width: 80
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694d895cae6746e10800000000000000
+      internalID: 2190006069518455958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_10
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 558
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11344dcac4e4ac4c0800000000000000
+      internalID: -4266511605756050671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 568
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943ee16f9d807f360800000000000000
+      internalID: 7203235861232542537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_12
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 567
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c76fddea96002b0800000000000000
+      internalID: -5620376135189234667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 567
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3607db2c321e65c80800000000000000
+      internalID: -8334226516695224221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_14
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 567
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f357531f270cb40800000000000000
+      internalID: 5458489128682602289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_15
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 568
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486281fe2ee157670800000000000000
+      internalID: 8535762628773422724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_16
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 529
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073f43db260fa4500800000000000000
+      internalID: 381381425338053488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_17
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 530
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cf90561ec64b960800000000000000
+      internalID: 7616832585108945927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_18
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 529
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddae912dbc2359f0800000000000000
+      internalID: -480991544374022697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 529
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b272757e3d9d537d0800000000000000
+      internalID: -2939203677646805205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_20
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 529
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20673a3a28c67d640800000000000000
+      internalID: 5104668010994693634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_21
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 530
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b0ffe883f1aa270800000000000000
+      internalID: 8262450794142305067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_22
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 530
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b03163fdf9db3d0800000000000000
+      internalID: -3189217180074701994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_23
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32705809e05a35ac0800000000000000
+      internalID: -3867566173008361693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_24
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bc28fbf66874510800000000000000
+      internalID: 1533342012655455007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_25
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 530
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4f695ca1592cec0800000000000000
+      internalID: -3548109614197836623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_26
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 530
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834e4758c3acc87c0800000000000000
+      internalID: -4067654002136521672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_27
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 530
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020691ed83b9db160800000000000000
+      internalID: 7042956060824002592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_28
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf2d56f8885ef100800000000000000
+      internalID: 143649583394533299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_29
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 530
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e9eaeba5e2fab90800000000000000
+      internalID: -7228507909625307608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_30
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 530
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8bb320f6a6b0590800000000000000
+      internalID: -7706949312303089504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_31
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72305adc7d0213c30800000000000000
+      internalID: 4337284027374699303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_32
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f6a0257cec329e0800000000000000
+      internalID: -1647245683217240184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_33
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 530
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e452d66ee7450d0800000000000000
+      internalID: -3434981087638106486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_34
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 529
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba18d0e3b3fc6660800000000000000
+      internalID: 7380541843250354870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_35
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 530
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81702660e6d403950800000000000000
+      internalID: 6426721803206526744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 476
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0696c77e5186ac0800000000000000
+      internalID: -3861812596501290777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_37
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 454
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04794b90cc282cc30800000000000000
+      internalID: 4378205600605312832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_38
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 480
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd2ddf9d71a3e7c0800000000000000
+      internalID: -4043210479523516967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_39
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 460
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acac8adc154ff3d70800000000000000
+      internalID: 9025200810453682890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_40
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 460
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb2775244874d510800000000000000
+      internalID: 1573014403940822001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_41
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 460
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a8657d843b766d0800000000000000
+      internalID: -2997229901559985591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_42
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 460
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83ec2e7acf580f20800000000000000
+      internalID: 3389064042901201802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_43
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 413
+        width: 136
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523ceefcde6c6d950800000000000000
+      internalID: 6473580239089746725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_44
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 413
+        width: 120
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc2301520cc95410800000000000000
+      internalID: 1466427464006970617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_45
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 413
+        width: 120
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110be8fbeffbce7a0800000000000000
+      internalID: -6346486674015473647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_46
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 413
+        width: 120
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4a97056b58b74e0800000000000000
+      internalID: -1982844192845880116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_47
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 414
+        width: 120
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b6d8ebc7129c530800000000000000
+      internalID: 3875665773985622916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_48
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 413
+        width: 114
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d446f44423d1e1190800000000000000
+      internalID: -7989916587177057203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_49
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 414
+        width: 120
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6f73fc07a3b3c40800000000000000
+      internalID: 5493048426695751363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 460
+        width: 6
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b161eb52a71fbf40800000000000000
+      internalID: 5746337635641680309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 423
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e09f2ecf89e910800000000000000
+      internalID: 1867181636245840758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_52
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 423
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a232493c5a3542c50800000000000000
+      internalID: 6639523722066928426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_53
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 423
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6a7c98ace91d6e0800000000000000
+      internalID: -1814494582121453905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_54
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 423
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf8a918a601a9e20800000000000000
+      internalID: 3358014521785094065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_55
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52ecd5406dd49f00800000000000000
+      internalID: 1122765612680798811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_56
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fea93099f0d8e1d0800000000000000
+      internalID: -3321174954900607246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_57
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1928627bc551e5c0800000000000000
+      internalID: -4187971846191699682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_58
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67e8948b6299d480800000000000000
+      internalID: -8873900600273082517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_59
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f223704c2074530800000000000000
+      internalID: 3839040248314212127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_60
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274147f010375c380800000000000000
+      internalID: -8951622235937565582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_61
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 385
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17aa0460f78ec6940800000000000000
+      internalID: 5290859294516882033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_62
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 385
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fa5015ed8e0ef90800000000000000
+      internalID: -6926280185356112108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_63
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b85ae8cb1fc7e460800000000000000
+      internalID: 7271007841654823095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_64
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 385
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a884f5e0231a8a20800000000000000
+      internalID: 3065283528396933286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_65
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751aedfe72de5aa0800000000000000
+      internalID: -6170262996583312002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_66
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092dafc3ae5ead950800000000000000
+      internalID: 6474740208506688144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_67
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c261a5550bb0d230800000000000000
+      internalID: 3661632128638083777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_68
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 385
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a460cb1fe2e352a0800000000000000
+      internalID: -6749801899907586911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_69
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 385
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede8529a8d57a7ce0800000000000000
+      internalID: -1406682360188662050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_70
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ca275e23deb0b50800000000000000
+      internalID: 6560598085048904715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_71
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a623d373993bf89e0800000000000000
+      internalID: -1616876270564593046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_72
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 385
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6510c8de6292c2400800000000000000
+      internalID: 300660522297852246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_73
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a4448cd2463a530800000000000000
+      internalID: 3865043053010242114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_74
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 385
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7927aa0268029aaf0800000000000000
+      internalID: -384740532717718889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_75
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f52dd9e28ca3150800000000000000
+      internalID: 5853210768263241619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_76
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089627b46e1a02f70800000000000000
+      internalID: 9160499652551928192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_77
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0885b7f8287a01390800000000000000
+      internalID: -7849589971311961984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_78
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6a86b3203072080800000000000000
+      internalID: -9212391204641528148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_79
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 385
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6e2e6580f5537d0800000000000000
+      internalID: -2939338692367292764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_80
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 385
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ae6f5050dc69fa0800000000000000
+      internalID: -5794218449106965931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_81
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 385
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c28d9edc1a787a0800000000000000
+      internalID: -6374948841756021652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_82
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 385
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32ab14c46396e240800000000000000
+      internalID: 4820702512142852669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_83
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 315
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de200b376cae63c80800000000000000
+      internalID: -8343223121591926035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_84
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 309
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae574547c305570800000000000000
+      internalID: 8453322970905307760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_85
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b017275df0d9c0420800000000000000
+      internalID: 2597623776417050891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_86
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 315
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58e55a8d1868e880800000000000000
+      internalID: -8581494613870253987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_87
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 315
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4f71650c94fab40800000000000000
+      internalID: 5453658764195919084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_88
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 315
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010fdaa7a0ff15200800000000000000
+      internalID: 167195081662394384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_89
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 268
+        width: 111
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa06dc2879d37460800000000000000
+      internalID: 7238368136286046881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_90
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 268
+        width: 95
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c8b882dcd0ea200800000000000000
+      internalID: 193107008823200884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_91
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 268
+        width: 104
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8887a9f3f44efea0800000000000000
+      internalID: -5837152252369336179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_92
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 268
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd68f0ecbb684350800000000000000
+      internalID: 6001164962443587017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_93
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 268
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15cad734312512c0800000000000000
+      internalID: -4461623347681508067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_94
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 268
+        width: 105
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72936edc271e2ede0800000000000000
+      internalID: -1305233058787083993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_95
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 268
+        width: 100
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443e21265f1c7cef0800000000000000
+      internalID: -87888408053882044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_96
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 268
+        width: 64
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c6231b06c6f55b0800000000000000
+      internalID: -5377460267511550851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_97
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 278
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3039a6802ee5c530800000000000000
+      internalID: 3874764877887778874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_98
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 278
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f81375ff7182d4c0800000000000000
+      internalID: -4264203510587647756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_99
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 278
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139ff638970251490800000000000000
+      internalID: -7776273475317008079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_100
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 278
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb1c4421adaaa370800000000000000
+      internalID: 8334664968012831676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_101
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b36f36ec114c0f0800000000000000
+      internalID: -1097732831033541789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_102
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e1766e07e1940d0800000000000000
+      internalID: -3438183370269974997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_103
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f612e509fad6ad8f0800000000000000
+      internalID: -514978606571708049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_104
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b425e1a97e81adf00800000000000000
+      internalID: 1142252838494032459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_105
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b979d054aaf9c00800000000000000
+      internalID: 909632863309634394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_106
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd55561792cadd40800000000000000
+      internalID: 5610010240013917635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_107
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 241
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547d0d526b377b5c0800000000000000
+      internalID: -4199760901344012475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_108
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54050fdb514f74550800000000000000
+      internalID: 6145148590788464709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_109
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb22044272771830800000000000000
+      internalID: 4041825025681140680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_110
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085787a91b5dccc30800000000000000
+      internalID: 4381111496302163328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_111
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 241
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4f1d68fb3242e10800000000000000
+      internalID: 2171900225807054038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_112
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1b63220c6b29700800000000000000
+      internalID: 545699441189237229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_113
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8f27354720573d0800000000000000
+      internalID: -3209656460792104738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_114
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d006df1bba73c2200800000000000000
+      internalID: 156561297616232461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_115
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 241
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4dc9903f99eeaf0800000000000000
+      internalID: -365185250653055752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_116
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6462b9f53283790800000000000000
+      internalID: -7550245881754794255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_117
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625820caec8cd1fc0800000000000000
+      internalID: -3522438543559195354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_118
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de930656d329a3f0800000000000000
+      internalID: -889140047955910952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_119
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea50ae46211ea8a0800000000000000
+      internalID: -6292072773164442910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_120
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 241
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff2f6a2000693d10800000000000000
+      internalID: 2105819854600613873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_121
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3e4fd16507f1510800000000000000
+      internalID: 1522058714246603718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_122
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7937dbf6e60cb60800000000000000
+      internalID: 7764327183785629614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_123
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 241
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a4ec98a6d46b670800000000000000
+      internalID: 8554109662210705947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_124
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 241
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb785782f32e1f1e0800000000000000
+      internalID: -2165701184898889797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_125
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0116cfa1fa4ae760800000000000000
+      internalID: 7487879732353437962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_126
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34646a0b8db7bb430800000000000000
+      internalID: 3799766881223984707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_127
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe4c4419a883c010800000000000000
+      internalID: 1207959384836820729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_128
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 240
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1065c5cd70039b6f0800000000000000
+      internalID: -668450259367864831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_129
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 241
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b1ed657580db330800000000000000
+      internalID: 3728145237745212303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_130
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 241
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175d58bcbedf25780800000000000000
+      internalID: -8695608741325318799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_131
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 240
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1052343f883b5d0800000000000000
+      internalID: -3047941944414764621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_132
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 170
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba8c563907ac6ed0800000000000000
+      internalID: -2419375241796220236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_133
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 170
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbb03d227014ea30800000000000000
+      internalID: 4243534831460334516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_134
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 170
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14315f4a712c22f00800000000000000
+      internalID: 1090647466584642369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_135
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 171
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71a2503e45908f20800000000000000
+      internalID: 3422899879852286330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_136
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 190
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd1679a07577cb30800000000000000
+      internalID: 4307540695343046138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_137
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 171
+        width: 6
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f6fdc6e495b24e0800000000000000
+      internalID: -2005411015694520440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_138
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 123
+        width: 105
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b795acf1c17db310800000000000000
+      internalID: 1422418135300282289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_139
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 123
+        width: 73
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d0000a288eaedb0800000000000000
+      internalID: -4761738008263127704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_140
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 126
+        width: 120
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8d422ca81880a30800000000000000
+      internalID: 4181734686976170230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_141
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 129
+        width: 120
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1223eed23ed6e8c0800000000000000
+      internalID: -3970241711411355109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_142
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 123
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b772d9c0e19677840800000000000000
+      internalID: 5221757870740940667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_143
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 123
+        width: 102
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309704b8221f4c000800000000000000
+      internalID: 55434226102728963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_144
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 133
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8604a12a8853eb0800000000000000
+      internalID: -4740732802931070777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_145
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 133
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3615340ed3c592a70800000000000000
+      internalID: 8802668367497613667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_146
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 133
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15061d674e036a430800000000000000
+      internalID: 3793773493910331473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_147
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc199fd3e63276140800000000000000
+      internalID: 4712774491459654095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_148
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 96
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70539b33e0eeab230800000000000000
+      internalID: 3655495792329307399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_149
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717f9f06cddee24b0800000000000000
+      internalID: -5463167767178250473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_150
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817236a870b1e82f0800000000000000
+      internalID: -968807150637603048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_151
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9f0122fc35dd070800000000000000
+      internalID: 8132748651195857325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_152
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 96
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23726288691b3ffa0800000000000000
+      internalID: -5768071437644060878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_153
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 96
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4031325dfaa422b80800000000000000
+      internalID: -8421086234173828348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_154
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dc9537360533250800000000000000
+      internalID: 5923166322989583635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_155
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41444163d4d04c580800000000000000
+      internalID: -8807900345958906860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_156
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd5d846b0b8971e0800000000000000
+      internalID: -2199574061945889320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_157
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 96
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea9dc78b9abd5ab0800000000000000
+      internalID: -5017649232659768601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_158
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676f8435750090330800000000000000
+      internalID: 3677470945784166006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_159
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaff957194edc3a0800000000000000
+      internalID: -6643402561906804058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_160
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc0e78b0a85c7c90800000000000000
+      internalID: -7170759059367392016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_161
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad094b0adbd25d1e0800000000000000
+      internalID: -2173780952668139302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_162
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443196d753b21d5d0800000000000000
+      internalID: -3039600764761074876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_163
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a6831b3f0b22f50800000000000000
+      internalID: 6855236143508122202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_164
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86390fe592cf1dbf0800000000000000
+      internalID: -301182445440429208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_165
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03871ab188aac23b0800000000000000
+      internalID: -5535862340389341136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_166
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2435111f5b9eac0800000000000000
+      internalID: -3825326361492110651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_167
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 96
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5cca35c78e0cdb0800000000000000
+      internalID: -4773559984335305269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_168
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 96
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14572ab90b8b78950800000000000000
+      internalID: 6451328059896395073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_169
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 95
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0cd283ffde3b230800000000000000
+      internalID: 3653525403142570232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EnemyAttack_B_1_170
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2101a7361f0f7d0800000000000000
+      internalID: -2886541951592557837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EnemyAttack_B_1_0: -878214085402143809
+      EnemyAttack_B_1_1: -7376034137144602794
+      EnemyAttack_B_1_10: -4266511605756050671
+      EnemyAttack_B_1_100: 8334664968012831676
+      EnemyAttack_B_1_101: -1097732831033541789
+      EnemyAttack_B_1_102: -3438183370269974997
+      EnemyAttack_B_1_103: -514978606571708049
+      EnemyAttack_B_1_104: 1142252838494032459
+      EnemyAttack_B_1_105: 909632863309634394
+      EnemyAttack_B_1_106: 5610010240013917635
+      EnemyAttack_B_1_107: -4199760901344012475
+      EnemyAttack_B_1_108: 6145148590788464709
+      EnemyAttack_B_1_109: 4041825025681140680
+      EnemyAttack_B_1_11: 7203235861232542537
+      EnemyAttack_B_1_110: 4381111496302163328
+      EnemyAttack_B_1_111: 2171900225807054038
+      EnemyAttack_B_1_112: 545699441189237229
+      EnemyAttack_B_1_113: -3209656460792104738
+      EnemyAttack_B_1_114: 156561297616232461
+      EnemyAttack_B_1_115: -365185250653055752
+      EnemyAttack_B_1_116: -7550245881754794255
+      EnemyAttack_B_1_117: -3522438543559195354
+      EnemyAttack_B_1_118: -889140047955910952
+      EnemyAttack_B_1_119: -6292072773164442910
+      EnemyAttack_B_1_12: -5620376135189234667
+      EnemyAttack_B_1_120: 2105819854600613873
+      EnemyAttack_B_1_121: 1522058714246603718
+      EnemyAttack_B_1_122: 7764327183785629614
+      EnemyAttack_B_1_123: 8554109662210705947
+      EnemyAttack_B_1_124: -2165701184898889797
+      EnemyAttack_B_1_125: 7487879732353437962
+      EnemyAttack_B_1_126: 3799766881223984707
+      EnemyAttack_B_1_127: 1207959384836820729
+      EnemyAttack_B_1_128: -668450259367864831
+      EnemyAttack_B_1_129: 3728145237745212303
+      EnemyAttack_B_1_13: -8334226516695224221
+      EnemyAttack_B_1_130: -8695608741325318799
+      EnemyAttack_B_1_131: -3047941944414764621
+      EnemyAttack_B_1_132: -2419375241796220236
+      EnemyAttack_B_1_133: 4243534831460334516
+      EnemyAttack_B_1_134: 1090647466584642369
+      EnemyAttack_B_1_135: 3422899879852286330
+      EnemyAttack_B_1_136: 4307540695343046138
+      EnemyAttack_B_1_137: -2005411015694520440
+      EnemyAttack_B_1_138: 1422418135300282289
+      EnemyAttack_B_1_139: -4761738008263127704
+      EnemyAttack_B_1_14: 5458489128682602289
+      EnemyAttack_B_1_140: 4181734686976170230
+      EnemyAttack_B_1_141: -3970241711411355109
+      EnemyAttack_B_1_142: 5221757870740940667
+      EnemyAttack_B_1_143: 55434226102728963
+      EnemyAttack_B_1_144: -4740732802931070777
+      EnemyAttack_B_1_145: 8802668367497613667
+      EnemyAttack_B_1_146: 3793773493910331473
+      EnemyAttack_B_1_147: 4712774491459654095
+      EnemyAttack_B_1_148: 3655495792329307399
+      EnemyAttack_B_1_149: -5463167767178250473
+      EnemyAttack_B_1_15: 8535762628773422724
+      EnemyAttack_B_1_150: -968807150637603048
+      EnemyAttack_B_1_151: 8132748651195857325
+      EnemyAttack_B_1_152: -5768071437644060878
+      EnemyAttack_B_1_153: -8421086234173828348
+      EnemyAttack_B_1_154: 5923166322989583635
+      EnemyAttack_B_1_155: -8807900345958906860
+      EnemyAttack_B_1_156: -2199574061945889320
+      EnemyAttack_B_1_157: -5017649232659768601
+      EnemyAttack_B_1_158: 3677470945784166006
+      EnemyAttack_B_1_159: -6643402561906804058
+      EnemyAttack_B_1_16: 381381425338053488
+      EnemyAttack_B_1_160: -7170759059367392016
+      EnemyAttack_B_1_161: -2173780952668139302
+      EnemyAttack_B_1_162: -3039600764761074876
+      EnemyAttack_B_1_163: 6855236143508122202
+      EnemyAttack_B_1_164: -301182445440429208
+      EnemyAttack_B_1_165: -5535862340389341136
+      EnemyAttack_B_1_166: -3825326361492110651
+      EnemyAttack_B_1_167: -4773559984335305269
+      EnemyAttack_B_1_168: 6451328059896395073
+      EnemyAttack_B_1_169: 3653525403142570232
+      EnemyAttack_B_1_17: 7616832585108945927
+      EnemyAttack_B_1_170: -2886541951592557837
+      EnemyAttack_B_1_18: -480991544374022697
+      EnemyAttack_B_1_19: -2939203677646805205
+      EnemyAttack_B_1_2: 1983920354800746472
+      EnemyAttack_B_1_20: 5104668010994693634
+      EnemyAttack_B_1_21: 8262450794142305067
+      EnemyAttack_B_1_22: -3189217180074701994
+      EnemyAttack_B_1_23: -3867566173008361693
+      EnemyAttack_B_1_24: 1533342012655455007
+      EnemyAttack_B_1_25: -3548109614197836623
+      EnemyAttack_B_1_26: -4067654002136521672
+      EnemyAttack_B_1_27: 7042956060824002592
+      EnemyAttack_B_1_28: 143649583394533299
+      EnemyAttack_B_1_29: -7228507909625307608
+      EnemyAttack_B_1_3: 4945237175780470887
+      EnemyAttack_B_1_30: -7706949312303089504
+      EnemyAttack_B_1_31: 4337284027374699303
+      EnemyAttack_B_1_32: -1647245683217240184
+      EnemyAttack_B_1_33: -3434981087638106486
+      EnemyAttack_B_1_34: 7380541843250354870
+      EnemyAttack_B_1_35: 6426721803206526744
+      EnemyAttack_B_1_36: -3861812596501290777
+      EnemyAttack_B_1_37: 4378205600605312832
+      EnemyAttack_B_1_38: -4043210479523516967
+      EnemyAttack_B_1_39: 9025200810453682890
+      EnemyAttack_B_1_4: -2329286276902867366
+      EnemyAttack_B_1_40: 1573014403940822001
+      EnemyAttack_B_1_41: -2997229901559985591
+      EnemyAttack_B_1_42: 3389064042901201802
+      EnemyAttack_B_1_43: 6473580239089746725
+      EnemyAttack_B_1_44: 1466427464006970617
+      EnemyAttack_B_1_45: -6346486674015473647
+      EnemyAttack_B_1_46: -1982844192845880116
+      EnemyAttack_B_1_47: 3875665773985622916
+      EnemyAttack_B_1_48: -7989916587177057203
+      EnemyAttack_B_1_49: 5493048426695751363
+      EnemyAttack_B_1_5: -743877194829343311
+      EnemyAttack_B_1_50: 5746337635641680309
+      EnemyAttack_B_1_51: 1867181636245840758
+      EnemyAttack_B_1_52: 6639523722066928426
+      EnemyAttack_B_1_53: -1814494582121453905
+      EnemyAttack_B_1_54: 3358014521785094065
+      EnemyAttack_B_1_55: 1122765612680798811
+      EnemyAttack_B_1_56: -3321174954900607246
+      EnemyAttack_B_1_57: -4187971846191699682
+      EnemyAttack_B_1_58: -8873900600273082517
+      EnemyAttack_B_1_59: 3839040248314212127
+      EnemyAttack_B_1_6: 5927404397128093284
+      EnemyAttack_B_1_60: -8951622235937565582
+      EnemyAttack_B_1_61: 5290859294516882033
+      EnemyAttack_B_1_62: -6926280185356112108
+      EnemyAttack_B_1_63: 7271007841654823095
+      EnemyAttack_B_1_64: 3065283528396933286
+      EnemyAttack_B_1_65: -6170262996583312002
+      EnemyAttack_B_1_66: 6474740208506688144
+      EnemyAttack_B_1_67: 3661632128638083777
+      EnemyAttack_B_1_68: -6749801899907586911
+      EnemyAttack_B_1_69: -1406682360188662050
+      EnemyAttack_B_1_7: -4163102529782541792
+      EnemyAttack_B_1_70: 6560598085048904715
+      EnemyAttack_B_1_71: -1616876270564593046
+      EnemyAttack_B_1_72: 300660522297852246
+      EnemyAttack_B_1_73: 3865043053010242114
+      EnemyAttack_B_1_74: -384740532717718889
+      EnemyAttack_B_1_75: 5853210768263241619
+      EnemyAttack_B_1_76: 9160499652551928192
+      EnemyAttack_B_1_77: -7849589971311961984
+      EnemyAttack_B_1_78: -9212391204641528148
+      EnemyAttack_B_1_79: -2939338692367292764
+      EnemyAttack_B_1_8: 6547595526739911688
+      EnemyAttack_B_1_80: -5794218449106965931
+      EnemyAttack_B_1_81: -6374948841756021652
+      EnemyAttack_B_1_82: 4820702512142852669
+      EnemyAttack_B_1_83: -8343223121591926035
+      EnemyAttack_B_1_84: 8453322970905307760
+      EnemyAttack_B_1_85: 2597623776417050891
+      EnemyAttack_B_1_86: -8581494613870253987
+      EnemyAttack_B_1_87: 5453658764195919084
+      EnemyAttack_B_1_88: 167195081662394384
+      EnemyAttack_B_1_89: 7238368136286046881
+      EnemyAttack_B_1_9: 2190006069518455958
+      EnemyAttack_B_1_90: 193107008823200884
+      EnemyAttack_B_1_91: -5837152252369336179
+      EnemyAttack_B_1_92: 6001164962443587017
+      EnemyAttack_B_1_93: -4461623347681508067
+      EnemyAttack_B_1_94: -1305233058787083993
+      EnemyAttack_B_1_95: -87888408053882044
+      EnemyAttack_B_1_96: -5377460267511550851
+      EnemyAttack_B_1_97: 3874764877887778874
+      EnemyAttack_B_1_98: -4264203510587647756
+      EnemyAttack_B_1_99: -7776273475317008079
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3341 @@
+fileFormatVersion: 2
+guid: b28625ceed6270b448058e85c5a05047
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3020402473154886194
+    second: Desert_sprites_0
+  - first:
+      213: 3950763611462286185
+    second: Desert_sprites_1
+  - first:
+      213: -2895838303230633291
+    second: Desert_sprites_2
+  - first:
+      213: 6054299206884661194
+    second: Desert_sprites_3
+  - first:
+      213: -8833227392804926574
+    second: Desert_sprites_4
+  - first:
+      213: 4090724892730157553
+    second: Desert_sprites_5
+  - first:
+      213: 5393861526132927941
+    second: Desert_sprites_6
+  - first:
+      213: -6559809362984201343
+    second: Desert_sprites_7
+  - first:
+      213: 7693261324631334371
+    second: Desert_sprites_8
+  - first:
+      213: -1308623699337787884
+    second: Desert_sprites_9
+  - first:
+      213: 5757685739341553606
+    second: Desert_sprites_10
+  - first:
+      213: -3592673088727875495
+    second: Desert_sprites_11
+  - first:
+      213: -4357134171968565988
+    second: Desert_sprites_12
+  - first:
+      213: -2147691676538247134
+    second: Desert_sprites_13
+  - first:
+      213: 5288300814787711367
+    second: Desert_sprites_14
+  - first:
+      213: 1704673324043506415
+    second: Desert_sprites_15
+  - first:
+      213: -3025456274258453045
+    second: Desert_sprites_16
+  - first:
+      213: 9047056687257850008
+    second: Desert_sprites_17
+  - first:
+      213: -1942731365429984276
+    second: Desert_sprites_18
+  - first:
+      213: 4409605228426488094
+    second: Desert_sprites_19
+  - first:
+      213: 2549866302486571325
+    second: Desert_sprites_20
+  - first:
+      213: -8086690613611900527
+    second: Desert_sprites_21
+  - first:
+      213: 6822315216436997352
+    second: Desert_sprites_22
+  - first:
+      213: -7468281644335555652
+    second: Desert_sprites_23
+  - first:
+      213: 1552640094349434705
+    second: Desert_sprites_24
+  - first:
+      213: 7236042805687753210
+    second: Desert_sprites_25
+  - first:
+      213: -5947098358831514930
+    second: Desert_sprites_26
+  - first:
+      213: 8295482844526500691
+    second: Desert_sprites_27
+  - first:
+      213: -545462202060298018
+    second: Desert_sprites_28
+  - first:
+      213: 4633688737214372675
+    second: Desert_sprites_29
+  - first:
+      213: -6540323124960803054
+    second: Desert_sprites_30
+  - first:
+      213: -901333629740720644
+    second: Desert_sprites_31
+  - first:
+      213: 3110441324160349339
+    second: Desert_sprites_32
+  - first:
+      213: -3492729749482449567
+    second: Desert_sprites_33
+  - first:
+      213: -6728958316554881158
+    second: Desert_sprites_34
+  - first:
+      213: -2090016678874180363
+    second: Desert_sprites_35
+  - first:
+      213: 721126702842963859
+    second: Desert_sprites_36
+  - first:
+      213: -4377859639923617962
+    second: Desert_sprites_37
+  - first:
+      213: -7998489607774749588
+    second: Desert_sprites_38
+  - first:
+      213: 4514115884913198971
+    second: Desert_sprites_39
+  - first:
+      213: -5825677867005578852
+    second: Desert_sprites_40
+  - first:
+      213: -904796927640800986
+    second: Desert_sprites_41
+  - first:
+      213: -3523596705184765195
+    second: Desert_sprites_42
+  - first:
+      213: -1079852442925598081
+    second: Desert_sprites_43
+  - first:
+      213: 2595967955595164258
+    second: Desert_sprites_44
+  - first:
+      213: -2002070464269551308
+    second: Desert_sprites_45
+  - first:
+      213: 8866742114806493739
+    second: Desert_sprites_46
+  - first:
+      213: 193408541465427172
+    second: Desert_sprites_47
+  - first:
+      213: -8460316637046780247
+    second: Desert_sprites_48
+  - first:
+      213: -1889387251617776898
+    second: Desert_sprites_49
+  - first:
+      213: 5717073407042955759
+    second: Desert_sprites_50
+  - first:
+      213: -1824470259501470261
+    second: Desert_sprites_51
+  - first:
+      213: -6884063922388060541
+    second: Desert_sprites_52
+  - first:
+      213: -8578934487878318555
+    second: Desert_sprites_53
+  - first:
+      213: -7447786508323422289
+    second: Desert_sprites_54
+  - first:
+      213: 7766128570224465325
+    second: Desert_sprites_55
+  - first:
+      213: -8914259195683788662
+    second: Desert_sprites_56
+  - first:
+      213: 8257598941983564882
+    second: Desert_sprites_57
+  - first:
+      213: 1400927497707527439
+    second: Desert_sprites_58
+  - first:
+      213: 7735652784782210777
+    second: Desert_sprites_59
+  - first:
+      213: -1114888745529965181
+    second: Desert_sprites_60
+  - first:
+      213: -5127702660267323839
+    second: Desert_sprites_61
+  - first:
+      213: 9172558247808290678
+    second: Desert_sprites_62
+  - first:
+      213: -3867072714899577491
+    second: Desert_sprites_63
+  - first:
+      213: 3640662695471716303
+    second: Desert_sprites_64
+  - first:
+      213: -3954025866310304659
+    second: Desert_sprites_65
+  - first:
+      213: 8408974901567655051
+    second: Desert_sprites_66
+  - first:
+      213: 3231853167285047843
+    second: Desert_sprites_67
+  - first:
+      213: 7426780717164151998
+    second: Desert_sprites_68
+  - first:
+      213: 6541165134970600340
+    second: Desert_sprites_69
+  - first:
+      213: 1965157986088499343
+    second: Desert_sprites_70
+  - first:
+      213: -6323558745877293834
+    second: Desert_sprites_71
+  - first:
+      213: -209802708025971609
+    second: Desert_sprites_72
+  - first:
+      213: 3154341110136104393
+    second: Desert_sprites_73
+  - first:
+      213: 7782657114832925251
+    second: Desert_sprites_74
+  - first:
+      213: 4341584744567803964
+    second: Desert_sprites_75
+  - first:
+      213: 6004691185762666530
+    second: Desert_sprites_76
+  - first:
+      213: -8008168126866254419
+    second: Desert_sprites_77
+  - first:
+      213: 7320371174481795779
+    second: Desert_sprites_78
+  - first:
+      213: 2155345128208704144
+    second: Desert_sprites_79
+  - first:
+      213: 6662300620852498622
+    second: Desert_sprites_80
+  - first:
+      213: -7471707188553664740
+    second: Desert_sprites_81
+  - first:
+      213: -6351008118463221536
+    second: Desert_sprites_82
+  - first:
+      213: 1170445979509521166
+    second: Desert_sprites_83
+  - first:
+      213: 5857066138042006988
+    second: Desert_sprites_84
+  - first:
+      213: 8026327865755104856
+    second: Desert_sprites_85
+  - first:
+      213: -6534399974808605691
+    second: Desert_sprites_86
+  - first:
+      213: -3628689992124249015
+    second: Desert_sprites_87
+  - first:
+      213: -5223392152246831755
+    second: Desert_sprites_88
+  - first:
+      213: -4855785545371136018
+    second: Desert_sprites_89
+  - first:
+      213: 7038428582156562197
+    second: Desert_sprites_90
+  - first:
+      213: 3200708018203231234
+    second: Desert_sprites_91
+  - first:
+      213: -5305220155377595039
+    second: Desert_sprites_92
+  - first:
+      213: -7104040297820280401
+    second: Desert_sprites_93
+  - first:
+      213: -867409602984241217
+    second: Desert_sprites_94
+  - first:
+      213: 6479633585299840726
+    second: Desert_sprites_95
+  - first:
+      213: 6324681165577069124
+    second: Desert_sprites_96
+  - first:
+      213: 6205031862397865210
+    second: Desert_sprites_97
+  - first:
+      213: -3350711213735683227
+    second: Desert_sprites_98
+  - first:
+      213: 5840540613751501456
+    second: Desert_sprites_99
+  - first:
+      213: -7293249184372472367
+    second: Desert_sprites_100
+  - first:
+      213: 7211370976637811273
+    second: Desert_sprites_101
+  - first:
+      213: -5068392995196339763
+    second: Desert_sprites_102
+  - first:
+      213: -7307174272745086585
+    second: Desert_sprites_103
+  - first:
+      213: -5459361992259128195
+    second: Desert_sprites_104
+  - first:
+      213: -6068908524985713149
+    second: Desert_sprites_105
+  - first:
+      213: -1066086517483309831
+    second: Desert_sprites_106
+  - first:
+      213: -7422705014597405503
+    second: Desert_sprites_107
+  - first:
+      213: 5578331091707470847
+    second: Desert_sprites_108
+  - first:
+      213: 316888692205714346
+    second: Desert_sprites_109
+  - first:
+      213: -3833123940347641376
+    second: Desert_sprites_110
+  - first:
+      213: -3233609799671547809
+    second: Desert_sprites_111
+  - first:
+      213: 478486964578972297
+    second: Desert_sprites_112
+  - first:
+      213: 4162725114501174687
+    second: Desert_sprites_113
+  - first:
+      213: -5516171969567688288
+    second: Desert_sprites_114
+  - first:
+      213: -842771161911820496
+    second: Desert_sprites_115
+  - first:
+      213: -4429388133451590696
+    second: Desert_sprites_116
+  - first:
+      213: 184889434873421481
+    second: Desert_sprites_117
+  - first:
+      213: -4259956091868854268
+    second: Desert_sprites_118
+  - first:
+      213: -5950499584175807282
+    second: Desert_sprites_119
+  - first:
+      213: -7653050281831873634
+    second: Desert_sprites_120
+  - first:
+      213: -8666743769551495503
+    second: Desert_sprites_121
+  - first:
+      213: 7949982748058212133
+    second: Desert_sprites_122
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Desert_sprites_0
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 263
+        width: 69
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23abb1beb00aae920800000000000000
+      internalID: 3020402473154886194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 253
+        width: 60
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bbfb4929ee3d630800000000000000
+      internalID: 3950763611462286185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 253
+        width: 70
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bad7f0f76aefc7d0800000000000000
+      internalID: -2895838303230633291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 263
+        width: 67
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac71a463d01350450800000000000000
+      internalID: 6054299206884661194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_4
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 259
+        width: 66
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bcc979c721a6580800000000000000
+      internalID: -8833227392804926574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 259
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f96709cd9c25c830800000000000000
+      internalID: 4090724892730157553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 260
+        width: 50
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdacc8ea78dada40800000000000000
+      internalID: 5393861526132927941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 219
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1839b05c320e6f4a0800000000000000
+      internalID: -6559809362984201343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_8
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 222
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3edd6e20a64f3ca60800000000000000
+      internalID: 7693261324631334371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 222
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4164058cda5d6dde0800000000000000
+      internalID: -1308623699337787884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_10
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 222
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf19c5aca867ef40800000000000000
+      internalID: 5757685739341553606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 219
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95005405cd2442ec0800000000000000
+      internalID: -3592673088727875495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_12
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 222
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d09114e895883c0800000000000000
+      internalID: -4357134171968565988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_13
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 223
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228efd49ccdd132e0800000000000000
+      internalID: -2147691676538247134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_14
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78194da8291d36940800000000000000
+      internalID: 5288300814787711367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_15
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 222
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe292b14b5738a710800000000000000
+      internalID: 1704673324043506415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_16
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 223
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd19515c8b6306d0800000000000000
+      internalID: -3025456274258453045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_17
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89093daaf1a9d8d70800000000000000
+      internalID: 9047056687257850008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_18
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 219
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3498dbd180a05e0800000000000000
+      internalID: -1942731365429984276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_19
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 223
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19e0189790123d30800000000000000
+      internalID: 4409605228426488094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_20
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 223
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39637074e1f26320800000000000000
+      internalID: 2549866302486571325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 223
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1915d276bbd46cf80800000000000000
+      internalID: -8086690613611900527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_22
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 223
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec287d0b8bbdae50800000000000000
+      internalID: 6822315216436997352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_23
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb1fc2c9655b5890800000000000000
+      internalID: -7468281644335555652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 219
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f1ab780f51c8510800000000000000
+      internalID: 1552640094349434705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_25
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af91a84f7969b6460800000000000000
+      internalID: 7236042805687753210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_26
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 222
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaf98d3d89a77da0800000000000000
+      internalID: -5947098358831514930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_27
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 223
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b595c12b97f1370800000000000000
+      internalID: 8295482844526500691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_28
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 223
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed82bc764012e68f0800000000000000
+      internalID: -545462202060298018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_29
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 219
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34b146d2b5b2e4040800000000000000
+      internalID: 4633688737214372675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_30
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 222
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 217407c15ca1c35a0800000000000000
+      internalID: -6540323124960803054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_31
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 223
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdd037d6d1dd73f0800000000000000
+      internalID: -901333629740720644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_32
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 219
+        width: 55
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94f54d87e18a2b20800000000000000
+      internalID: 3110441324160349339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_33
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 222
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165d8a15cc4578fc0800000000000000
+      internalID: -3492729749482449567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_34
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 223
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77f5590010fd92a0800000000000000
+      internalID: -6728958316554881158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_35
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 219
+        width: 54
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4101967e4cef2e0800000000000000
+      internalID: -2090016678874180363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_36
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 222
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397e0016ae4f10a00800000000000000
+      internalID: 721126702842963859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_37
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 223
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f45d53ad7be33c0800000000000000
+      internalID: -4377859639923617962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_38
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 222
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cbeec5418aff090800000000000000
+      internalID: -7998489607774749588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_39
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 223
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7703330b7c55ae30800000000000000
+      internalID: 4514115884913198971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_40
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 223
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91f64188d8072fa0800000000000000
+      internalID: -5825677867005578852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_41
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 222
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621fa16fcf38173f0800000000000000
+      internalID: -904796927640800986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_42
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 222
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faa9b7277ba91fc0800000000000000
+      internalID: -3523596705184765195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_43
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 174
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7af499ace79301f0800000000000000
+      internalID: -1079852442925598081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_44
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 160
+        width: 20
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26afb810a1bb60420800000000000000
+      internalID: 2595967955595164258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_45
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 137
+        width: 46
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43979e925873734e0800000000000000
+      internalID: -2002070464269551308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_46
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 174
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b227904b9fefc0b70800000000000000
+      internalID: 8866742114806493739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_47
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 178
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecb2923b002fa200800000000000000
+      internalID: 193408541465427172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_48
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 173
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aecf71e7dae69a80800000000000000
+      internalID: -8460316637046780247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_49
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 171
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efabb281e4c87c5e0800000000000000
+      internalID: -1889387251617776898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_50
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 133
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9a0ad29ff175f40800000000000000
+      internalID: 5717073407042955759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_51
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd662727fd2ea6e0800000000000000
+      internalID: -1824470259501470261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_52
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 137
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3863afef554e670a0800000000000000
+      internalID: -6884063922388060541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_53
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5264aa2598081f880800000000000000
+      internalID: -8578934487878318555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_54
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 137
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf7f6871a524a890800000000000000
+      internalID: -7447786508323422289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_55
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5dd34b9c4d6cb60800000000000000
+      internalID: 7766128570224465325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_56
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 133
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a882285cd703a4480800000000000000
+      internalID: -8914259195683788662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2546292bc72e89270800000000000000
+      internalID: 8257598941983564882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_58
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 137
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d1fe00328117310800000000000000
+      internalID: 1400927497707527439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_59
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 136
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d674b6f83f8a5b60800000000000000
+      internalID: 7735652784782210777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_60
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3850b96c79e1780f0800000000000000
+      internalID: -1114888745529965181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_61
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 133
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ec0f4299db6d8b0800000000000000
+      internalID: -5127702660267323839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_62
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 137
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f413ac0297b4f70800000000000000
+      internalID: 9172558247808290678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_63
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 133
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d652ecbbad5655ac0800000000000000
+      internalID: -3867072714899577491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_64
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 137
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc79b96be6b368230800000000000000
+      internalID: 3640662695471716303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_65
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c3ed58c6a7029c0800000000000000
+      internalID: -3954025866310304659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_66
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c8d1dce1ea2b470800000000000000
+      internalID: 8408974901567655051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_67
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3221f322559d9dc20800000000000000
+      internalID: 3231853167285047843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_68
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb44a47a6b9311760800000000000000
+      internalID: 7426780717164151998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_69
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 133
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bb71f9803e6ca50800000000000000
+      internalID: 6541165134970600340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_70
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88b358c6c4a54b10800000000000000
+      internalID: 1965157986088499343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_71
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 137
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f45ba303d43e38a0800000000000000
+      internalID: -6323558745877293834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_72
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c62337c81a61df0800000000000000
+      internalID: -209802708025971609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_73
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 136
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5e21af68876cb20800000000000000
+      internalID: 3154341110136104393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_74
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 133
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3427842696d810c60800000000000000
+      internalID: 7782657114832925251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_75
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 137
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30183e8258604c30800000000000000
+      internalID: 4341584744567803964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_76
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 137
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2288d49b1d2f45350800000000000000
+      internalID: 6004691185762666530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_77
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5188884854dd090800000000000000
+      internalID: -8008168126866254419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_78
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 133
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca1ff65cce279560800000000000000
+      internalID: 7320371174481795779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_79
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092af3f79f259ed10800000000000000
+      internalID: 2155345128208704144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_80
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 136
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb017c4cd1f357c50800000000000000
+      internalID: 6662300620852498622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_81
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 136
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17b68816e92f4890800000000000000
+      internalID: -7471707188553664740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_82
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 137
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0b06de3cfacd7a0800000000000000
+      internalID: -6351008118463221536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_83
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bf275ca624e3010800000000000000
+      internalID: 1170445979509521166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_84
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 137
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd76f7de9a784150800000000000000
+      internalID: 5857066138042006988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_85
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 137
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856f6292bae336f60800000000000000
+      internalID: 8026327865755104856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_86
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 71
+        width: 68
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c2639f7d52155a0800000000000000
+      internalID: -6534399974808605691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_87
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 82
+        width: 70
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c4b638dad44adc0800000000000000
+      internalID: -3628689992124249015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_88
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 91
+        width: 69
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575b3c22388c287b0800000000000000
+      internalID: -5223392152246831755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_89
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 82
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef4da606c8cc9cb0800000000000000
+      internalID: -4855785545371136018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_90
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 84
+        width: 20
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fe56811858da160800000000000000
+      internalID: 7038428582156562197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_91
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 47
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2048fb60cf23b6c20800000000000000
+      internalID: 3200708018203231234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_92
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dc97f70621066b0800000000000000
+      internalID: -5305220155377595039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_93
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9ac5aecf0696d90800000000000000
+      internalID: -7104040297820280401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_94
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 50
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb79c53df8756f3f0800000000000000
+      internalID: -867409602984241217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_95
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 50
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dedc7e4a684ce950800000000000000
+      internalID: 6479633585299840726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_96
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 47
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44223dfa208c5c750800000000000000
+      internalID: 6324681165577069124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_97
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 51
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc843a6a93bc1650800000000000000
+      internalID: 6205031862397865210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_98
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 50
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bdd5867e1ef71d0800000000000000
+      internalID: -3350711213735683227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_99
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 51
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09276e26eb4cd0150800000000000000
+      internalID: 5840540613751501456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_100
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 50
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d54213128c29ca90800000000000000
+      internalID: -7293249184372472367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_101
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 50
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94afe0e12bfe31460800000000000000
+      internalID: 7211370976637811273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_102
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 51
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc97e33ac6379a9b0800000000000000
+      internalID: -5068392995196339763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_103
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 47
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781e729c6b3b79a90800000000000000
+      internalID: -7307174272745086585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_104
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74302761337c34b0800000000000000
+      internalID: -5459361992259128195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_105
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 50
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ef2e9d9d7e6cba0800000000000000
+      internalID: -6068908524985713149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_106
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4f291f5ff7431f0800000000000000
+      internalID: -1066086517483309831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_107
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4396ccd114df890800000000000000
+      internalID: -7422705014597405503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_108
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 50
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3adb892963a6d40800000000000000
+      internalID: 5578331091707470847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_109
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 51
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab724c2690d56400800000000000000
+      internalID: 316888692205714346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_110
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 47
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e18883c5120ecac0800000000000000
+      internalID: -3833123940347641376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_111
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 50
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58fa540509ef13d0800000000000000
+      internalID: -3233609799671547809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_112
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 51
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9827261fb5de3a600800000000000000
+      internalID: 478486964578972297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_113
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 51
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f959073cf68f4c930800000000000000
+      internalID: 4162725114501174687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_114
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 47
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a973f1d1de9273b0800000000000000
+      internalID: -5516171969567688288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_115
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 50
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f7d4be710ed44f0800000000000000
+      internalID: -842771161911820496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_116
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 50
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d39945e5f6a782c0800000000000000
+      internalID: -4429388133451590696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_117
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 51
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae5a5026fbd09200800000000000000
+      internalID: 184889434873421481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_118
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 51
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4084561318891e4c0800000000000000
+      internalID: -4259956091868854268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_119
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 51
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec46711c7249b6da0800000000000000
+      internalID: -5950499584175807282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_120
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 51
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e934537f057eac590800000000000000
+      internalID: -7653050281831873634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_121
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 51
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be9d80c57a89b780800000000000000
+      internalID: -8666743769551495503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Desert_sprites_122
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 50
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5275e744033045e60800000000000000
+      internalID: 7949982748058212133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Desert_sprites_0: 3020402473154886194
+      Desert_sprites_1: 3950763611462286185
+      Desert_sprites_10: 5757685739341553606
+      Desert_sprites_100: -7293249184372472367
+      Desert_sprites_101: 7211370976637811273
+      Desert_sprites_102: -5068392995196339763
+      Desert_sprites_103: -7307174272745086585
+      Desert_sprites_104: -5459361992259128195
+      Desert_sprites_105: -6068908524985713149
+      Desert_sprites_106: -1066086517483309831
+      Desert_sprites_107: -7422705014597405503
+      Desert_sprites_108: 5578331091707470847
+      Desert_sprites_109: 316888692205714346
+      Desert_sprites_11: -3592673088727875495
+      Desert_sprites_110: -3833123940347641376
+      Desert_sprites_111: -3233609799671547809
+      Desert_sprites_112: 478486964578972297
+      Desert_sprites_113: 4162725114501174687
+      Desert_sprites_114: -5516171969567688288
+      Desert_sprites_115: -842771161911820496
+      Desert_sprites_116: -4429388133451590696
+      Desert_sprites_117: 184889434873421481
+      Desert_sprites_118: -4259956091868854268
+      Desert_sprites_119: -5950499584175807282
+      Desert_sprites_12: -4357134171968565988
+      Desert_sprites_120: -7653050281831873634
+      Desert_sprites_121: -8666743769551495503
+      Desert_sprites_122: 7949982748058212133
+      Desert_sprites_13: -2147691676538247134
+      Desert_sprites_14: 5288300814787711367
+      Desert_sprites_15: 1704673324043506415
+      Desert_sprites_16: -3025456274258453045
+      Desert_sprites_17: 9047056687257850008
+      Desert_sprites_18: -1942731365429984276
+      Desert_sprites_19: 4409605228426488094
+      Desert_sprites_2: -2895838303230633291
+      Desert_sprites_20: 2549866302486571325
+      Desert_sprites_21: -8086690613611900527
+      Desert_sprites_22: 6822315216436997352
+      Desert_sprites_23: -7468281644335555652
+      Desert_sprites_24: 1552640094349434705
+      Desert_sprites_25: 7236042805687753210
+      Desert_sprites_26: -5947098358831514930
+      Desert_sprites_27: 8295482844526500691
+      Desert_sprites_28: -545462202060298018
+      Desert_sprites_29: 4633688737214372675
+      Desert_sprites_3: 6054299206884661194
+      Desert_sprites_30: -6540323124960803054
+      Desert_sprites_31: -901333629740720644
+      Desert_sprites_32: 3110441324160349339
+      Desert_sprites_33: -3492729749482449567
+      Desert_sprites_34: -6728958316554881158
+      Desert_sprites_35: -2090016678874180363
+      Desert_sprites_36: 721126702842963859
+      Desert_sprites_37: -4377859639923617962
+      Desert_sprites_38: -7998489607774749588
+      Desert_sprites_39: 4514115884913198971
+      Desert_sprites_4: -8833227392804926574
+      Desert_sprites_40: -5825677867005578852
+      Desert_sprites_41: -904796927640800986
+      Desert_sprites_42: -3523596705184765195
+      Desert_sprites_43: -1079852442925598081
+      Desert_sprites_44: 2595967955595164258
+      Desert_sprites_45: -2002070464269551308
+      Desert_sprites_46: 8866742114806493739
+      Desert_sprites_47: 193408541465427172
+      Desert_sprites_48: -8460316637046780247
+      Desert_sprites_49: -1889387251617776898
+      Desert_sprites_5: 4090724892730157553
+      Desert_sprites_50: 5717073407042955759
+      Desert_sprites_51: -1824470259501470261
+      Desert_sprites_52: -6884063922388060541
+      Desert_sprites_53: -8578934487878318555
+      Desert_sprites_54: -7447786508323422289
+      Desert_sprites_55: 7766128570224465325
+      Desert_sprites_56: -8914259195683788662
+      Desert_sprites_57: 8257598941983564882
+      Desert_sprites_58: 1400927497707527439
+      Desert_sprites_59: 7735652784782210777
+      Desert_sprites_6: 5393861526132927941
+      Desert_sprites_60: -1114888745529965181
+      Desert_sprites_61: -5127702660267323839
+      Desert_sprites_62: 9172558247808290678
+      Desert_sprites_63: -3867072714899577491
+      Desert_sprites_64: 3640662695471716303
+      Desert_sprites_65: -3954025866310304659
+      Desert_sprites_66: 8408974901567655051
+      Desert_sprites_67: 3231853167285047843
+      Desert_sprites_68: 7426780717164151998
+      Desert_sprites_69: 6541165134970600340
+      Desert_sprites_7: -6559809362984201343
+      Desert_sprites_70: 1965157986088499343
+      Desert_sprites_71: -6323558745877293834
+      Desert_sprites_72: -209802708025971609
+      Desert_sprites_73: 3154341110136104393
+      Desert_sprites_74: 7782657114832925251
+      Desert_sprites_75: 4341584744567803964
+      Desert_sprites_76: 6004691185762666530
+      Desert_sprites_77: -8008168126866254419
+      Desert_sprites_78: 7320371174481795779
+      Desert_sprites_79: 2155345128208704144
+      Desert_sprites_8: 7693261324631334371
+      Desert_sprites_80: 6662300620852498622
+      Desert_sprites_81: -7471707188553664740
+      Desert_sprites_82: -6351008118463221536
+      Desert_sprites_83: 1170445979509521166
+      Desert_sprites_84: 5857066138042006988
+      Desert_sprites_85: 8026327865755104856
+      Desert_sprites_86: -6534399974808605691
+      Desert_sprites_87: -3628689992124249015
+      Desert_sprites_88: -5223392152246831755
+      Desert_sprites_89: -4855785545371136018
+      Desert_sprites_9: -1308623699337787884
+      Desert_sprites_90: 7038428582156562197
+      Desert_sprites_91: 3200708018203231234
+      Desert_sprites_92: -5305220155377595039
+      Desert_sprites_93: -7104040297820280401
+      Desert_sprites_94: -867409602984241217
+      Desert_sprites_95: 6479633585299840726
+      Desert_sprites_96: 6324681165577069124
+      Desert_sprites_97: 6205031862397865210
+      Desert_sprites_98: -3350711213735683227
+      Desert_sprites_99: 5840540613751501456
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

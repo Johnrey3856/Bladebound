@@ -1,0 +1,2201 @@
+fileFormatVersion: 2
+guid: c2e01413a9d80764797f6794f9f90ee4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5765741851633185769
+    second: TempleGuardian_clean_0
+  - first:
+      213: -2919286157415333511
+    second: TempleGuardian_clean_1
+  - first:
+      213: -5876504814190369621
+    second: TempleGuardian_clean_2
+  - first:
+      213: 7718297723519595883
+    second: TempleGuardian_clean_3
+  - first:
+      213: -1384364998577339832
+    second: TempleGuardian_clean_4
+  - first:
+      213: 1783740173649048838
+    second: TempleGuardian_clean_5
+  - first:
+      213: -7985387123868137683
+    second: TempleGuardian_clean_6
+  - first:
+      213: -3686467899220965291
+    second: TempleGuardian_clean_7
+  - first:
+      213: -3691910440085882303
+    second: TempleGuardian_clean_8
+  - first:
+      213: 6946183439611515541
+    second: TempleGuardian_clean_9
+  - first:
+      213: -4424760595111625261
+    second: TempleGuardian_clean_10
+  - first:
+      213: -2893728387997825762
+    second: TempleGuardian_clean_11
+  - first:
+      213: 6890366066702952830
+    second: TempleGuardian_clean_12
+  - first:
+      213: -6159361115350290124
+    second: TempleGuardian_clean_13
+  - first:
+      213: -8528435102887538892
+    second: TempleGuardian_clean_14
+  - first:
+      213: -4366701527769393774
+    second: TempleGuardian_clean_15
+  - first:
+      213: 553120387015140832
+    second: TempleGuardian_clean_16
+  - first:
+      213: 9169214437302955636
+    second: TempleGuardian_clean_17
+  - first:
+      213: 4073094795083226633
+    second: TempleGuardian_clean_18
+  - first:
+      213: -7088428607451943395
+    second: TempleGuardian_clean_19
+  - first:
+      213: 2733102531360549733
+    second: TempleGuardian_clean_20
+  - first:
+      213: -4821141357794030273
+    second: TempleGuardian_clean_21
+  - first:
+      213: -230802129038341274
+    second: TempleGuardian_clean_22
+  - first:
+      213: -6729025556399728030
+    second: TempleGuardian_clean_23
+  - first:
+      213: 1986211536496626110
+    second: TempleGuardian_clean_24
+  - first:
+      213: 4818998112876181045
+    second: TempleGuardian_clean_25
+  - first:
+      213: 4400869786231979290
+    second: TempleGuardian_clean_26
+  - first:
+      213: -144830373849891547
+    second: TempleGuardian_clean_27
+  - first:
+      213: 6432999150749743086
+    second: TempleGuardian_clean_28
+  - first:
+      213: 3580652831360608641
+    second: TempleGuardian_clean_29
+  - first:
+      213: -4801422450778796752
+    second: TempleGuardian_clean_30
+  - first:
+      213: -5332076766008704365
+    second: TempleGuardian_clean_31
+  - first:
+      213: -8700992455145790702
+    second: TempleGuardian_clean_32
+  - first:
+      213: 7734314275513194178
+    second: TempleGuardian_clean_33
+  - first:
+      213: 6085440858458451294
+    second: TempleGuardian_clean_34
+  - first:
+      213: 6404280604149832907
+    second: TempleGuardian_clean_35
+  - first:
+      213: 3119342512220034295
+    second: TempleGuardian_clean_36
+  - first:
+      213: 7785109751980011273
+    second: TempleGuardian_clean_37
+  - first:
+      213: -3061987308559755023
+    second: TempleGuardian_clean_38
+  - first:
+      213: -8852688951720389597
+    second: TempleGuardian_clean_39
+  - first:
+      213: 3403978232681249602
+    second: TempleGuardian_clean_40
+  - first:
+      213: 3516486958443951386
+    second: TempleGuardian_clean_41
+  - first:
+      213: -5890258526070930360
+    second: TempleGuardian_clean_42
+  - first:
+      213: 5315719014154259801
+    second: TempleGuardian_clean_43
+  - first:
+      213: 6082961515033036512
+    second: TempleGuardian_clean_44
+  - first:
+      213: -2877049559350604257
+    second: TempleGuardian_clean_45
+  - first:
+      213: 6304138236911963026
+    second: TempleGuardian_clean_46
+  - first:
+      213: 4354073779789156968
+    second: TempleGuardian_clean_47
+  - first:
+      213: -4647937097019506127
+    second: TempleGuardian_clean_48
+  - first:
+      213: 2746977103552537235
+    second: TempleGuardian_clean_49
+  - first:
+      213: 5457126057187853089
+    second: TempleGuardian_clean_50
+  - first:
+      213: 1817582506792950923
+    second: TempleGuardian_clean_51
+  - first:
+      213: 1668850322133117135
+    second: TempleGuardian_clean_52
+  - first:
+      213: 4984972392977859066
+    second: TempleGuardian_clean_53
+  - first:
+      213: -5621824552664531030
+    second: TempleGuardian_clean_54
+  - first:
+      213: 2894206555525574282
+    second: TempleGuardian_clean_55
+  - first:
+      213: 2534357411112372086
+    second: TempleGuardian_clean_56
+  - first:
+      213: 7831110977461529105
+    second: TempleGuardian_clean_57
+  - first:
+      213: -2521679436164536960
+    second: TempleGuardian_clean_58
+  - first:
+      213: 5303554513617597060
+    second: TempleGuardian_clean_59
+  - first:
+      213: -5392829909356231791
+    second: TempleGuardian_clean_60
+  - first:
+      213: 7021269262894970013
+    second: TempleGuardian_clean_61
+  - first:
+      213: -690561026799548283
+    second: TempleGuardian_clean_62
+  - first:
+      213: 2122333947687200046
+    second: TempleGuardian_clean_63
+  - first:
+      213: 6595790405935719740
+    second: TempleGuardian_clean_64
+  - first:
+      213: -8815262613506697698
+    second: TempleGuardian_clean_65
+  - first:
+      213: 7561973515219055131
+    second: TempleGuardian_clean_66
+  - first:
+      213: -1043499977813788260
+    second: TempleGuardian_clean_67
+  - first:
+      213: -2086886484917120419
+    second: TempleGuardian_clean_68
+  - first:
+      213: -6634722491450535118
+    second: TempleGuardian_clean_69
+  - first:
+      213: -8347493149352276089
+    second: TempleGuardian_clean_70
+  - first:
+      213: -3903980364434334764
+    second: TempleGuardian_clean_71
+  - first:
+      213: -4164986012818852212
+    second: TempleGuardian_clean_72
+  - first:
+      213: 2778868163508264055
+    second: TempleGuardian_clean_73
+  - first:
+      213: -7736647110784498170
+    second: TempleGuardian_clean_74
+  - first:
+      213: -1089599740257804818
+    second: TempleGuardian_clean_75
+  - first:
+      213: 4652847343801699011
+    second: TempleGuardian_clean_76
+  - first:
+      213: -764225441557265484
+    second: TempleGuardian_clean_77
+  - first:
+      213: -3819416762064352190
+    second: TempleGuardian_clean_78
+  - first:
+      213: -4109191552663540244
+    second: TempleGuardian_clean_79
+  - first:
+      213: 3272032476048752906
+    second: TempleGuardian_clean_80
+  - first:
+      213: -1045468114579216082
+    second: TempleGuardian_clean_81
+  - first:
+      213: -1045689699265477377
+    second: TempleGuardian_clean_82
+  - first:
+      213: -5201802535032298857
+    second: TempleGuardian_clean_83
+  - first:
+      213: -5578806842122994373
+    second: TempleGuardian_clean_84
+  - first:
+      213: 5280500893390590419
+    second: TempleGuardian_clean_85
+  - first:
+      213: -6050479926189649872
+    second: TempleGuardian_clean_86
+  - first:
+      213: -7096352467338640222
+    second: TempleGuardian_clean_87
+  - first:
+      213: -1701950171685574456
+    second: TempleGuardian_clean_88
+  - first:
+      213: -4342346341721601607
+    second: TempleGuardian_clean_89
+  - first:
+      213: 3144205492617889217
+    second: TempleGuardian_clean_90
+  - first:
+      213: -4282814762100315923
+    second: TempleGuardian_clean_91
+  - first:
+      213: -2110698064084706518
+    second: TempleGuardian_clean_92
+  - first:
+      213: -7730877143407503544
+    second: TempleGuardian_clean_93
+  - first:
+      213: 6509886631952982306
+    second: TempleGuardian_clean_94
+  - first:
+      213: -8896834346737864879
+    second: TempleGuardian_clean_95
+  - first:
+      213: -5944908301503161938
+    second: TempleGuardian_clean_96
+  - first:
+      213: 7592033904538579562
+    second: TempleGuardian_clean_97
+  - first:
+      213: -5463466372106365615
+    second: TempleGuardian_clean_98
+  - first:
+      213: 1277113516295204249
+    second: TempleGuardian_clean_99
+  - first:
+      213: 4909765773864894165
+    second: TempleGuardian_clean_100
+  - first:
+      213: 443834500640964096
+    second: TempleGuardian_clean_101
+  - first:
+      213: -5020826330050488490
+    second: TempleGuardian_clean_102
+  - first:
+      213: 6435561787641098007
+    second: TempleGuardian_clean_103
+  - first:
+      213: 2300772147820099154
+    second: TempleGuardian_clean_104
+  - first:
+      213: -6595746228997400690
+    second: TempleGuardian_clean_105
+  - first:
+      213: -9058061213178881653
+    second: TempleGuardian_clean_106
+  - first:
+      213: 176139337289106076
+    second: TempleGuardian_clean_107
+  - first:
+      213: 2744267649605045281
+    second: TempleGuardian_clean_108
+  - first:
+      213: -7251500702108140703
+    second: TempleGuardian_clean_109
+  - first:
+      213: 3499054126576573921
+    second: TempleGuardian_clean_110
+  - first:
+      213: 7301148283368706057
+    second: TempleGuardian_clean_111
+  - first:
+      213: 7051120327958568373
+    second: TempleGuardian_clean_112
+  - first:
+      213: -8973432552452404415
+    second: TempleGuardian_clean_113
+  - first:
+      213: -1275168362160390984
+    second: TempleGuardian_clean_114
+  - first:
+      213: -3271284899158253545
+    second: TempleGuardian_clean_115
+  - first:
+      213: -6211411552219551791
+    second: TempleGuardian_clean_116
+  - first:
+      213: 8953153326556453784
+    second: TempleGuardian_clean_117
+  - first:
+      213: 7790074282410824524
+    second: TempleGuardian_clean_118
+  - first:
+      213: -5463761974236861435
+    second: TempleGuardian_clean_119
+  - first:
+      213: -3058716059526811371
+    second: TempleGuardian_clean_120
+  - first:
+      213: 4821216728730531389
+    second: TempleGuardian_clean_121
+  - first:
+      213: -1152716101452152577
+    second: TempleGuardian_clean_122
+  - first:
+      213: -6119000829750992774
+    second: TempleGuardian_clean_123
+  - first:
+      213: -4910418543548678761
+    second: TempleGuardian_clean_124
+  - first:
+      213: -2172164924987238860
+    second: TempleGuardian_clean_125
+  - first:
+      213: -8440644017057017174
+    second: TempleGuardian_clean_126
+  - first:
+      213: 2948628249010542076
+    second: TempleGuardian_clean_127
+  - first:
+      213: 3513261128464703632
+    second: TempleGuardian_clean_128
+  - first:
+      213: -6243518767279746127
+    second: TempleGuardian_clean_129
+  - first:
+      213: 3002755084641739875
+    second: TempleGuardian_clean_130
+  - first:
+      213: -1298092075499433646
+    second: TempleGuardian_clean_131
+  - first:
+      213: 5654933817310309066
+    second: TempleGuardian_clean_132
+  - first:
+      213: -8319009535217809597
+    second: TempleGuardian_clean_133
+  - first:
+      213: 4497647505377257108
+    second: TempleGuardian_clean_134
+  - first:
+      213: -3149146982515781990
+    second: TempleGuardian_clean_135
+  - first:
+      213: -410152435996023162
+    second: TempleGuardian_clean_136
+  - first:
+      213: 8419713659994078141
+    second: TempleGuardian_clean_137
+  - first:
+      213: -2256631782760928369
+    second: TempleGuardian_clean_138
+  - first:
+      213: 2182947387895693934
+    second: TempleGuardian_clean_139
+  - first:
+      213: 6982814406566486829
+    second: TempleGuardian_clean_140
+  - first:
+      213: -7190173081433338965
+    second: TempleGuardian_clean_141
+  - first:
+      213: 7265469637042677686
+    second: TempleGuardian_clean_142
+  - first:
+      213: -6269779557171275926
+    second: TempleGuardian_clean_143
+  - first:
+      213: -6247806316189944387
+    second: TempleGuardian_clean_144
+  - first:
+      213: -8594526002604118054
+    second: TempleGuardian_clean_145
+  - first:
+      213: -2991216973554360390
+    second: TempleGuardian_clean_146
+  - first:
+      213: 7667838360802500074
+    second: TempleGuardian_clean_147
+  - first:
+      213: -977579769315301255
+    second: TempleGuardian_clean_148
+  - first:
+      213: -5750963587829668698
+    second: TempleGuardian_clean_149
+  - first:
+      213: 711776404198864707
+    second: TempleGuardian_clean_150
+  - first:
+      213: 3997485762184051876
+    second: TempleGuardian_clean_151
+  - first:
+      213: -6901224819452029665
+    second: TempleGuardian_clean_152
+  - first:
+      213: -5720960078305570991
+    second: TempleGuardian_clean_153
+  - first:
+      213: 5515853773030876838
+    second: TempleGuardian_clean_154
+  - first:
+      213: -3729832610640508044
+    second: TempleGuardian_clean_155
+  - first:
+      213: -7622962121674879940
+    second: TempleGuardian_clean_156
+  - first:
+      213: -943308926640709383
+    second: TempleGuardian_clean_157
+  - first:
+      213: 4384163414077700398
+    second: TempleGuardian_clean_158
+  - first:
+      213: 3310596672729085479
+    second: TempleGuardian_clean_159
+  - first:
+      213: 5197755927039839012
+    second: TempleGuardian_clean_160
+  - first:
+      213: 4572672413754940397
+    second: TempleGuardian_clean_161
+  - first:
+      213: 875445441690999003
+    second: TempleGuardian_clean_162
+  - first:
+      213: 8875233276333808680
+    second: TempleGuardian_clean_163
+  - first:
+      213: 6211629821421880724
+    second: TempleGuardian_clean_164
+  - first:
+      213: 2336762033035418062
+    second: TempleGuardian_clean_165
+  - first:
+      213: 5220970139347313190
+    second: TempleGuardian_clean_166
+  - first:
+      213: 3100592117760672798
+    second: TempleGuardian_clean_167
+  - first:
+      213: 4310816459528717777
+    second: TempleGuardian_clean_168
+  - first:
+      213: -2789735188238089797
+    second: TempleGuardian_clean_169
+  - first:
+      213: -3568128099162841869
+    second: TempleGuardian_clean_170
+  - first:
+      213: 6789771654782837142
+    second: TempleGuardian_clean_171
+  - first:
+      213: 4479989803704944995
+    second: TempleGuardian_clean_172
+  - first:
+      213: 8382086832003345125
+    second: TempleGuardian_clean_173
+  - first:
+      213: -802800870970978738
+    second: TempleGuardian_clean_174
+  - first:
+      213: -7731686179326200920
+    second: TempleGuardian_clean_175
+  - first:
+      213: -2952184983925392279
+    second: TempleGuardian_clean_176
+  - first:
+      213: 6973434106810379636
+    second: TempleGuardian_clean_177
+  - first:
+      213: 8119931063085759489
+    second: TempleGuardian_clean_178
+  - first:
+      213: -7788646267479560371
+    second: TempleGuardian_clean_179
+  - first:
+      213: -9057585062597985274
+    second: TempleGuardian_clean_180
+  - first:
+      213: -4319029461896915748
+    second: TempleGuardian_clean_181
+  - first:
+      213: -2288358547581776430
+    second: TempleGuardian_clean_182
+  - first:
+      213: 920790988407594882
+    second: TempleGuardian_clean_183
+  - first:
+      213: -8885501602198237376
+    second: TempleGuardian_clean_184
+  - first:
+      213: -8841023003374857298
+    second: TempleGuardian_clean_185
+  - first:
+      213: 8314881998409131266
+    second: TempleGuardian_clean_186
+  - first:
+      213: -4928030099030881660
+    second: TempleGuardian_clean_187
+  - first:
+      213: -8185969027098444168
+    second: TempleGuardian_clean_188
+  - first:
+      213: 1301494084828350348
+    second: TempleGuardian_clean_189
+  - first:
+      213: -8268568896444369878
+    second: TempleGuardian_clean_190
+  - first:
+      213: -3911409565432459707
+    second: TempleGuardian_clean_191
+  - first:
+      213: 4995134626797478976
+    second: TempleGuardian_clean_192
+  - first:
+      213: 6377824939855689928
+    second: TempleGuardian_clean_193
+  - first:
+      213: 6206139885211178750
+    second: TempleGuardian_clean_194
+  - first:
+      213: -2113206594469801651
+    second: TempleGuardian_clean_195
+  - first:
+      213: -7619439065603745792
+    second: TempleGuardian_clean_196
+  - first:
+      213: 8544082164109215310
+    second: TempleGuardian_clean_197
+  - first:
+      213: -7400773105770475141
+    second: TempleGuardian_clean_198
+  - first:
+      213: -4529404026633948092
+    second: TempleGuardian_clean_199
+  - first:
+      213: 3594682792229048184
+    second: TempleGuardian_clean_200
+  - first:
+      213: 650316236769518052
+    second: TempleGuardian_clean_201
+  - first:
+      213: 449230593388492817
+    second: TempleGuardian_clean_202
+  - first:
+      213: 5344168401313280627
+    second: TempleGuardian_clean_203
+  - first:
+      213: -6598498919530848116
+    second: TempleGuardian_clean_204
+  - first:
+      213: 175469348999081480
+    second: TempleGuardian_clean_205
+  - first:
+      213: 5112662133102497561
+    second: TempleGuardian_clean_206
+  - first:
+      213: -4605186453519593627
+    second: TempleGuardian_clean_207
+  - first:
+      213: -3151956323100651130
+    second: TempleGuardian_clean_208
+  - first:
+      213: 1225360264667641630
+    second: TempleGuardian_clean_209
+  - first:
+      213: -345029968550087601
+    second: TempleGuardian_clean_210
+  - first:
+      213: -8517326444109200319
+    second: TempleGuardian_clean_211
+  - first:
+      213: 2162902510629733099
+    second: TempleGuardian_clean_212
+  - first:
+      213: -6495400774972873121
+    second: TempleGuardian_clean_213
+  - first:
+      213: 6336401400754600363
+    second: TempleGuardian_clean_214
+  - first:
+      213: -4073128600259640247
+    second: TempleGuardian_clean_215
+  - first:
+      213: -6030251220704670812
+    second: TempleGuardian_clean_216
+  - first:
+      213: 269753593196381882
+    second: TempleGuardian_clean_217
+  - first:
+      213: -6448095438010318768
+    second: TempleGuardian_clean_218
+  - first:
+      213: -4489061227833395253
+    second: TempleGuardian_clean_219
+  - first:
+      213: 8259306991863153295
+    second: TempleGuardian_clean_220
+  - first:
+      213: -650608413230334189
+    second: TempleGuardian_clean_221
+  - first:
+      213: -2184822640913052103
+    second: TempleGuardian_clean_222
+  - first:
+      213: -968991297868914218
+    second: TempleGuardian_clean_223
+  - first:
+      213: 1514559847947126567
+    second: TempleGuardian_clean_224
+  - first:
+      213: 5099656621199372380
+    second: TempleGuardian_clean_225
+  - first:
+      213: -1579663172915393881
+    second: TempleGuardian_clean_226
+  - first:
+      213: -1369171326403857447
+    second: TempleGuardian_clean_227
+  - first:
+      213: -4002603763829000036
+    second: TempleGuardian_clean_228
+  - first:
+      213: -4940379815984074602
+    second: TempleGuardian_clean_229
+  - first:
+      213: -7651787965052202461
+    second: TempleGuardian_clean_230
+  - first:
+      213: -2879357028725569120
+    second: TempleGuardian_clean_231
+  - first:
+      213: -6138829627687260196
+    second: TempleGuardian_clean_232
+  - first:
+      213: 5761384360727616927
+    second: TempleGuardian_clean_233
+  - first:
+      213: -4160060118683946191
+    second: TempleGuardian_clean_234
+  - first:
+      213: 2677262201351919992
+    second: TempleGuardian_clean_235
+  - first:
+      213: 5440152676886011625
+    second: TempleGuardian_clean_236
+  - first:
+      213: -7270121358409197968
+    second: TempleGuardian_clean_237
+  - first:
+      213: -187557757330738032
+    second: TempleGuardian_clean_238
+  - first:
+      213: -6185839443156059729
+    second: TempleGuardian_clean_239
+  - first:
+      213: -5108281897579690148
+    second: TempleGuardian_clean_240
+  - first:
+      213: -6843812443199305491
+    second: TempleGuardian_clean_241
+  - first:
+      213: 2963347067584114462
+    second: TempleGuardian_clean_242
+  - first:
+      213: 1263843923468678532
+    second: TempleGuardian_clean_243
+  - first:
+      213: -6902110325711253229
+    second: TempleGuardian_clean_244
+  - first:
+      213: -217613584079896646
+    second: TempleGuardian_clean_245
+  - first:
+      213: -7264629681455256050
+    second: TempleGuardian_clean_246
+  - first:
+      213: 4391204777949376055
+    second: TempleGuardian_clean_247
+  - first:
+      213: 4268209875369142271
+    second: TempleGuardian_clean_248
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tg_idle_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 786
+        width: 92
+        height: 124
+      alignment: 9
+      pivot: {x: 0.5016677, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ba44afd427048e48a6527d1b8d94e16
+      internalID: 733171370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_idle_1
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 786
+        width: 94
+        height: 125
+      alignment: 9
+      pivot: {x: 0.4925368, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec892d18b62305c41af22d7ea70c1a86
+      internalID: -118300158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_idle_2
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 786
+        width: 92
+        height: 127
+      alignment: 9
+      pivot: {x: 0.48000866, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb93fc14b5ec8647a9d76e33d33d153
+      internalID: -29048107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_idle_3
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 786
+        width: 92
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5014678, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d12c5214a969d354ebbfd3bce6f0b9a5
+      internalID: 703614219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_idle_4
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 786
+        width: 89
+        height: 130
+      alignment: 9
+      pivot: {x: 0.49617562, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83c99a61b9b9d9343b5645eca0b686e6
+      internalID: 700095566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_0
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 786
+        width: 66
+        height: 118
+      alignment: 9
+      pivot: {x: 0.49933764, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcab8732e4b8384409833d5869545235
+      internalID: 590280687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_1
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 786
+        width: 78
+        height: 119
+      alignment: 9
+      pivot: {x: 0.48769194, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a2a50e22c2db1c4489b734cfded3dcd
+      internalID: 1287043641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_2
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 790
+        width: 83
+        height: 114
+      alignment: 9
+      pivot: {x: 0.47646585, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdeec2cd0b830ba429d2ef975a2940f4
+      internalID: -1561291069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_3
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 789
+        width: 80
+        height: 113
+      alignment: 9
+      pivot: {x: 0.4910545, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf8be52d4d1cb50488bc3f3b23ab8e96
+      internalID: 304176578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_4
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 789
+        width: 85
+        height: 116
+      alignment: 9
+      pivot: {x: 0.4656391, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ef351c7d4ea38544a018504ec8ba943
+      internalID: 1053795015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_walk_5
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 789
+        width: 86
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5047766, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9194693d50fed34593323fb69f2fb40
+      internalID: -299002476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_run_0
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 787
+        width: 95
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5727344, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443cf153b4fe57a4dab9957fe9e2542d
+      internalID: -1200234728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_run_1
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 783
+        width: 106
+        height: 119
+      alignment: 9
+      pivot: {x: 0.46622825, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7901d6b9a8670a478d20ac45561a2f9
+      internalID: -1069254716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_run_2
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 787
+        width: 95
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5240588, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23ed7f5f36a6fdf43872ffdeb2c07ed0
+      internalID: -288330507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_run_3
+      rect:
+        serializedVersion: 2
+        x: 1329
+        y: 788
+        width: 103
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5473481, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b840a3651eb63dd4c9d3cc2ee9cf9c82
+      internalID: 873670172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_run_4
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 787
+        width: 83
+        height: 114
+      alignment: 9
+      pivot: {x: 0.4735851, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cce407724d7d52499c883852371e5f3
+      internalID: -511107158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fist_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 590
+        width: 90
+        height: 129
+      alignment: 9
+      pivot: {x: 0.46980438, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f91caca6a9e59b744af6f8bc2c8e38e7
+      internalID: -506611105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fist_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 590
+        width: 98
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5227836, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe2c0399e1996a4b8e3411fd5b07c63
+      internalID: 2063841771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fist_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 589
+        width: 88
+        height: 125
+      alignment: 9
+      pivot: {x: 0.45877525, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012507efb05213547b9a09e9aedafc36
+      internalID: -1526623006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fist_3
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 588
+        width: 103
+        height: 120
+      alignment: 9
+      pivot: {x: 0.48228878, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca627140cb42368499c4f46d682e36a4
+      internalID: -1082576957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fist_4
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 588
+        width: 110
+        height: 105
+      alignment: 9
+      pivot: {x: 0.43565738, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7b07177d79ba44f8734a9a809b29f2
+      internalID: 716138212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_0
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 588
+        width: 83
+        height: 136
+      alignment: 9
+      pivot: {x: 0.53099066, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 680a5cf51a9c04846a1319b75c578a75
+      internalID: 1756268676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_1
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 588
+        width: 89
+        height: 132
+      alignment: 9
+      pivot: {x: 0.48979145, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df120af7871641648910761acae710bc
+      internalID: -618600419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_2
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 588
+        width: 84
+        height: 121
+      alignment: 9
+      pivot: {x: 0.48961356, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03596a4aee80ab4408be217391f0b010
+      internalID: -1222122025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_3
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 587
+        width: 92
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5405735, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b5997463611e3419bc0159f021330f
+      internalID: 350491265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_4
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 585
+        width: 118
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5320185, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b5c029746c2784bb85c2b5365c5684
+      internalID: -463201613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_slam_5
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 585
+        width: 122
+        height: 97
+      alignment: 9
+      pivot: {x: 0.5053189, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 298c10d8785b13d46b3802764ebf5cab
+      internalID: -1931446953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_guard_0
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 588
+        width: 79
+        height: 125
+      alignment: 9
+      pivot: {x: 0.51674044, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ffd6eb7aa05dd14f8b01fc8c9d32be9
+      internalID: 1899150144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_guard_1
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 589
+        width: 79
+        height: 122
+      alignment: 9
+      pivot: {x: 0.5446309, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d4c8f241a4af3e469cff1d9c4c236cb
+      internalID: -845153349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_guard_2
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 589
+        width: 80
+        height: 130
+      alignment: 9
+      pivot: {x: 0.46809074, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b7d20280f939b94d84d24766de7fdb9
+      internalID: -1254285976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_guard_3
+      rect:
+        serializedVersion: 2
+        x: 1363
+        y: 589
+        width: 76
+        height: 134
+      alignment: 9
+      pivot: {x: 0.487686, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f4287f3cbaef7e43a3e870ee62d3529
+      internalID: -1471841754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_guard_4
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 589
+        width: 79
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49698275, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b53741e54df394ca10010ba3321c23
+      internalID: -1754472847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 405
+        width: 106
+        height: 123
+      alignment: 9
+      pivot: {x: 0.55573124, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c40452ccd295cfb489eef49ed9eaaada
+      internalID: 905208572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 406
+        width: 86
+        height: 120
+      alignment: 9
+      pivot: {x: 0.4599504, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0585bcb0656e0644c826f154b1e0751f
+      internalID: 1094691073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 405
+        width: 95
+        height: 117
+      alignment: 9
+      pivot: {x: 0.4452892, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932c13253015941438c1ae30c8816eea
+      internalID: -187799099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 404
+        width: 86
+        height: 119
+      alignment: 9
+      pivot: {x: 0.52580816, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9b19bebe52fd543abf656ddbe3088e
+      internalID: 687993163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_0
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 403
+        width: 113
+        height: 123
+      alignment: 9
+      pivot: {x: 0.54466933, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b07513d8e51b74a8a38efa2524a8c9
+      internalID: 671855226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_1
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 405
+        width: 90
+        height: 115
+      alignment: 9
+      pivot: {x: 0.49754703, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a15784098c6fde48adcde107cad9762
+      internalID: -1768792204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_2
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 401
+        width: 122
+        height: 99
+      alignment: 9
+      pivot: {x: 0.48918998, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 337b11ebb57228c4181355062d8b34bb
+      internalID: -1972175893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_3
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 400
+        width: 126
+        height: 76
+      alignment: 9
+      pivot: {x: 0.49581337, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9550ccbb08af96840a7bbfed4a934788
+      internalID: -933818039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_4
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 398
+        width: 164
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5325207, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8743280cc8da9364c881176b9be1d3a2
+      internalID: 1712684753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_5
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 399
+        width: 123
+        height: 65
+      alignment: 9
+      pivot: {x: 0.49955997, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 635135ff92b8534499493ec20511115e
+      internalID: -1678555046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_death_6
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 401
+        width: 145
+        height: 55
+      alignment: 9
+      pivot: {x: 0.48948336, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db5e3c4134d18c43a2fd4db2d45ce11
+      internalID: -1574303653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_fist
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 184
+        width: 147
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4af3cb95fc99e1a41a208c4c8818967f
+      internalID: 1402649198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_fist2
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 191
+        width: 82
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ff274821935b947a4fd8c0ac3adfa6
+      internalID: -1033472871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_fist3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 192
+        width: 86
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72d0a967a6571bd47bd82c47f715141f
+      internalID: -1699777379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_spike
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 186
+        width: 116
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64555749de233804f86c34e4160fa2e9
+      internalID: -240341495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_spike2
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 193
+        width: 86
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55df13bede309324ea8f7412f412cfcd
+      internalID: 1964507765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_ring
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 182
+        width: 165
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d376224242865d748ad605bfa3657e11
+      internalID: 146277191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_shock
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 199
+        width: 353
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196d95edc280aa8408cff15a31024135
+      internalID: 1383055754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_oval
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 175
+        width: 101
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52e2c463f993dcb45978fce8080d0d69
+      internalID: 1872306903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_circle
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 186
+        width: 107
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ea8049e94740804b9823cf0af846cc5
+      internalID: 1488400115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_rune
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 54
+        width: 41
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c99010efd993b914e814fc2ba800abb7
+      internalID: -621118435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_crystal
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 25
+        width: 37
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56c97864091c50a41bcc548fd757e5b9
+      internalID: 1786520737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_rubA
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 25
+        width: 121
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e04cf0b08d427c4caa855136bf7cfa1
+      internalID: -836455441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_rubB
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 22
+        width: 96
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d99b5555eed8ad84b85626e80a1d785d
+      internalID: -2134184064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tg_fx_puff
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 47
+        width: 75
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0286b27e9d5a4a04288f64602e3ac603
+      internalID: -1227887463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dc8f2834f8a7c844f9145cf42f134408
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tg_death_0: 671855226
+      tg_death_1: -1768792204
+      tg_death_2: -1972175893
+      tg_death_3: -933818039
+      tg_death_4: 1712684753
+      tg_death_5: -1678555046
+      tg_death_6: -1574303653
+      tg_fist_0: -506611105
+      tg_fist_1: 2063841771
+      tg_fist_2: -1526623006
+      tg_fist_3: -1082576957
+      tg_fist_4: 716138212
+      tg_fx_circle: 1488400115
+      tg_fx_crystal: 1786520737
+      tg_fx_fist: 1402649198
+      tg_fx_fist2: -1033472871
+      tg_fx_fist3: -1699777379
+      tg_fx_oval: 1872306903
+      tg_fx_puff: -1227887463
+      tg_fx_ring: 146277191
+      tg_fx_rubA: -836455441
+      tg_fx_rubB: -2134184064
+      tg_fx_rune: -621118435
+      tg_fx_shock: 1383055754
+      tg_fx_spike: -240341495
+      tg_fx_spike2: 1964507765
+      tg_guard_0: 1899150144
+      tg_guard_1: -845153349
+      tg_guard_2: -1254285976
+      tg_guard_3: -1471841754
+      tg_guard_4: -1754472847
+      tg_hurt_0: 905208572
+      tg_hurt_1: 1094691073
+      tg_hurt_2: -187799099
+      tg_hurt_3: 687993163
+      tg_idle_0: 733171370
+      tg_idle_1: -118300158
+      tg_idle_2: -29048107
+      tg_idle_3: 703614219
+      tg_idle_4: 700095566
+      tg_run_0: -1200234728
+      tg_run_1: -1069254716
+      tg_run_2: -288330507
+      tg_run_3: 873670172
+      tg_run_4: -511107158
+      tg_slam_0: 1756268676
+      tg_slam_1: -618600419
+      tg_slam_2: -1222122025
+      tg_slam_3: 350491265
+      tg_slam_4: -463201613
+      tg_slam_5: -1931446953
+      tg_walk_0: 590280687
+      tg_walk_1: 1287043641
+      tg_walk_2: -1561291069
+      tg_walk_3: 304176578
+      tg_walk_4: 1053795015
+      tg_walk_5: -299002476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

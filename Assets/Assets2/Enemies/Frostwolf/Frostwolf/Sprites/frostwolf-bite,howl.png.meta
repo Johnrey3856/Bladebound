@@ -1,0 +1,837 @@
+fileFormatVersion: 2
+guid: 7002312b9edffb346a840885506ef34f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8508243669955731387
+    second: frostwolf-bite,howl_0
+  - first:
+      213: 3102149393794848931
+    second: frostwolf-bite,howl_1
+  - first:
+      213: -6741793247715824514
+    second: frostwolf-bite,howl_2
+  - first:
+      213: 6837888756635443460
+    second: frostwolf-bite,howl_3
+  - first:
+      213: -4338418619769317818
+    second: frostwolf-bite,howl_4
+  - first:
+      213: 2407329030486600479
+    second: frostwolf-bite,howl_5
+  - first:
+      213: 6276841836271036863
+    second: frostwolf-bite,howl_6
+  - first:
+      213: 1962945084593604539
+    second: frostwolf-bite,howl_7
+  - first:
+      213: 8784994393615673298
+    second: frostwolf-bite,howl_8
+  - first:
+      213: -2202092277328284296
+    second: frostwolf-bite,howl_9
+  - first:
+      213: 5545556775217017217
+    second: frostwolf-bite,howl_10
+  - first:
+      213: 7957436428955736337
+    second: frostwolf-bite,howl_11
+  - first:
+      213: 5417950962753334287
+    second: frostwolf-bite,howl_12
+  - first:
+      213: 3490101741360728721
+    second: frostwolf-bite,howl_13
+  - first:
+      213: 7700588560288452930
+    second: frostwolf-bite,howl_14
+  - first:
+      213: 8211379115264099762
+    second: frostwolf-bite,howl_15
+  - first:
+      213: -5976724496625638400
+    second: frostwolf-bite,howl_16
+  - first:
+      213: -5088332105495359683
+    second: frostwolf-bite,howl_17
+  - first:
+      213: 9012104155949337952
+    second: frostwolf-bite,howl_18
+  - first:
+      213: 1826968342229413943
+    second: frostwolf-bite,howl_19
+  - first:
+      213: 6185271141811537773
+    second: frostwolf-bite,howl_20
+  - first:
+      213: -1345772679115755932
+    second: frostwolf-bite,howl_21
+  - first:
+      213: 7769130080446958496
+    second: frostwolf-bite,howl_22
+  - first:
+      213: 5946128006539206778
+    second: frostwolf-bite,howl_23
+  - first:
+      213: -8285455146807070679
+    second: frostwolf-bite,howl_24
+  - first:
+      213: -3132151072043702991
+    second: frostwolf-bite,howl_25
+  - first:
+      213: 42619866357155639
+    second: frostwolf-bite,howl_26
+  - first:
+      213: 4926971006243164848
+    second: frostwolf-bite,howl_27
+  - first:
+      213: -8081442269743618488
+    second: frostwolf-bite,howl_28
+  - first:
+      213: 8137125398360536891
+    second: frostwolf-bite,howl_29
+  - first:
+      213: -4695430383204162735
+    second: frostwolf-bite,howl_30
+  - first:
+      213: -6138488850147250779
+    second: frostwolf-bite,howl_31
+  - first:
+      213: -5139271305730966198
+    second: frostwolf-bite,howl_32
+  - first:
+      213: -8994002091549900682
+    second: frostwolf-bite,howl_33
+  - first:
+      213: -4800330655029324287
+    second: frostwolf-bite,howl_34
+  - first:
+      213: -8365737898089564772
+    second: frostwolf-bite,howl_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1090
+        width: 187
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540a2d5f575ace980800000000000000
+      internalID: -8508243669955731387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_1
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1090
+        width: 186
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8d551107c0d0b20800000000000000
+      internalID: 3102149393794848931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1090
+        width: 183
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c65c0c2c65072a0800000000000000
+      internalID: -6741793247715824514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_3
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 1090
+        width: 182
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401a4e0789f05ee50800000000000000
+      internalID: 6837888756635443460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_4
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1090
+        width: 183
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64695b15047dac3c0800000000000000
+      internalID: -4338418619769317818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_5
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 834
+        width: 187
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ba3a7affc886120800000000000000
+      internalID: 2407329030486600479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 834
+        width: 190
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9ee3ad462db1750800000000000000
+      internalID: 6276841836271036863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_7
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 835
+        width: 190
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb70dc08728cd3b10800000000000000
+      internalID: 1962945084593604539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_8
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 838
+        width: 185
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7a2492bd19ae970800000000000000
+      internalID: 8784994393615673298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_9
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 838
+        width: 191
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875773fadb89071e0800000000000000
+      internalID: -2202092277328284296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 582
+        width: 191
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18132946186c5fc40800000000000000
+      internalID: 5545556775217017217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_11
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 582
+        width: 193
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119d8a6954e7e6e60800000000000000
+      internalID: 7957436428955736337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_12
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 578
+        width: 201
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce561f1bd603b40800000000000000
+      internalID: 5417950962753334287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_13
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 577
+        width: 204
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a47cbda055f6030800000000000000
+      internalID: 3490101741360728721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_14
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 578
+        width: 202
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2411e610f7cfdda60800000000000000
+      internalID: 7700588560288452930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-bite,howl_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 322
+        width: 199
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06d8e2e4bfc611d70800000000000000
+      internalID: 9012104155949337952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_1
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 323
+        width: 187
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d67c62f155f76d550800000000000000
+      internalID: 6185271141811537773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_2
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 325
+        width: 176
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e21e8e0ead25de0800000000000000
+      internalID: -1345772679115755932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_3
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 322
+        width: 172
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abc7d245ae71db60800000000000000
+      internalID: 7769130080446958496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_4
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 323
+        width: 185
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920f1243176240d80800000000000000
+      internalID: -8285455146807070679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_8
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 66
+        width: 189
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135e9ffd13d5884d0800000000000000
+      internalID: -3132151072043702991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_9
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 68
+        width: 237
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737c79aea8a679000800000000000000
+      internalID: 42619866357155639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 66
+        width: 182
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37b61eff60ece070800000000000000
+      internalID: 8137125398360536891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_6
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 66
+        width: 175
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1532a85a1fa76deb0800000000000000
+      internalID: -4695430383204162735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolfhowl_7
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 66
+        width: 172
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ade645f9e4bfcaa0800000000000000
+      internalID: -6138488850147250779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 647809e852996b6498126b186747d091
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      frostwolf-bite,howl_0: -8508243669955731387
+      frostwolf-bite,howl_1: 3102149393794848931
+      frostwolf-bite,howl_10: 5545556775217017217
+      frostwolf-bite,howl_11: 7957436428955736337
+      frostwolf-bite,howl_12: 5417950962753334287
+      frostwolf-bite,howl_13: 3490101741360728721
+      frostwolf-bite,howl_14: 7700588560288452930
+      frostwolf-bite,howl_15: 8211379115264099762
+      frostwolf-bite,howl_16: -5976724496625638400
+      frostwolf-bite,howl_17: -5088332105495359683
+      frostwolf-bite,howl_18: 9012104155949337952
+      frostwolf-bite,howl_19: 1826968342229413943
+      frostwolf-bite,howl_2: -6741793247715824514
+      frostwolf-bite,howl_23: 5946128006539206778
+      frostwolf-bite,howl_27: 4926971006243164848
+      frostwolf-bite,howl_28: -8081442269743618488
+      frostwolf-bite,howl_3: 6837888756635443460
+      frostwolf-bite,howl_32: -5139271305730966198
+      frostwolf-bite,howl_33: -8994002091549900682
+      frostwolf-bite,howl_34: -4800330655029324287
+      frostwolf-bite,howl_35: -8365737898089564772
+      frostwolf-bite,howl_4: -4338418619769317818
+      frostwolf-bite,howl_5: 2407329030486600479
+      frostwolf-bite,howl_6: 6276841836271036863
+      frostwolf-bite,howl_7: 1962945084593604539
+      frostwolf-bite,howl_8: 8784994393615673298
+      frostwolf-bite,howl_9: -2202092277328284296
+      frostwolfhowl_1: 6185271141811537773
+      frostwolfhowl_2: -1345772679115755932
+      frostwolfhowl_3: 7769130080446958496
+      frostwolfhowl_4: -8285455146807070679
+      frostwolfhowl_5: 8137125398360536891
+      frostwolfhowl_6: -4695430383204162735
+      frostwolfhowl_7: -6138488850147250779
+      frostwolfhowl_8: -3132151072043702991
+      frostwolfhowl_9: 42619866357155639
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1284 @@
+fileFormatVersion: 2
+guid: 6392ee5e5342d2d4395cc58b0f7bc467
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7722079938217746485
+    second: Tornado_Berserker_uniform_0
+  - first:
+      213: -7619543566468640187
+    second: Tornado_Berserker_uniform_1
+  - first:
+      213: -3894693055595711105
+    second: Tornado_Berserker_uniform_2
+  - first:
+      213: -8450102237682542737
+    second: Tornado_Berserker_uniform_3
+  - first:
+      213: 3923625506137497035
+    second: Tornado_Berserker_uniform_4
+  - first:
+      213: 5101224012344743751
+    second: Tornado_Berserker_uniform_5
+  - first:
+      213: 6466611619702956282
+    second: Tornado_Berserker_uniform_6
+  - first:
+      213: -3277430933977585856
+    second: Tornado_Berserker_uniform_7
+  - first:
+      213: -379451378803975131
+    second: Tornado_Berserker_uniform_8
+  - first:
+      213: 520574040725368757
+    second: Tornado_Berserker_uniform_9
+  - first:
+      213: 5150014059500169396
+    second: Tornado_Berserker_uniform_10
+  - first:
+      213: 1610090867058630292
+    second: Tornado_Berserker_uniform_11
+  - first:
+      213: -1806899173463896723
+    second: Tornado_Berserker_uniform_12
+  - first:
+      213: -2608326397136997329
+    second: Tornado_Berserker_uniform_13
+  - first:
+      213: -9143685143597235497
+    second: Tornado_Berserker_uniform_14
+  - first:
+      213: -7057191500564511057
+    second: Tornado_Berserker_uniform_15
+  - first:
+      213: 8349509573793719224
+    second: Tornado_Berserker_uniform_16
+  - first:
+      213: 234865794377313717
+    second: Tornado_Berserker_uniform_17
+  - first:
+      213: 3481624088652627153
+    second: Tornado_Berserker_uniform_18
+  - first:
+      213: -7929244331626627627
+    second: Tornado_Berserker_uniform_19
+  - first:
+      213: -1258169742762010183
+    second: Tornado_Berserker_uniform_20
+  - first:
+      213: 184238907841794988
+    second: Tornado_Berserker_uniform_21
+  - first:
+      213: -6944823614039298719
+    second: Tornado_Berserker_uniform_22
+  - first:
+      213: 949555135845955424
+    second: Tornado_Berserker_uniform_23
+  - first:
+      213: 8053534603832959836
+    second: Tornado_Berserker_uniform_24
+  - first:
+      213: -8021347250394889966
+    second: Tornado_Berserker_uniform_25
+  - first:
+      213: -8953572670439176167
+    second: Tornado_Berserker_uniform_26
+  - first:
+      213: 4887538759995909446
+    second: Tornado_Berserker_uniform_27
+  - first:
+      213: -736711892307296645
+    second: Tornado_Berserker_uniform_28
+  - first:
+      213: 7304762238904286976
+    second: Tornado_Berserker_uniform_29
+  - first:
+      213: 7830973100116413817
+    second: Tornado_Berserker_uniform_30
+  - first:
+      213: -2775146948747186162
+    second: Tornado_Berserker_uniform_31
+  - first:
+      213: -5814177133625534774
+    second: Tornado_Berserker_uniform_32
+  - first:
+      213: 9154342002897872134
+    second: Tornado_Berserker_uniform_33
+  - first:
+      213: 5497869505055318340
+    second: Tornado_Berserker_uniform_34
+  - first:
+      213: 8223524424518624239
+    second: Tornado_Berserker_uniform_35
+  - first:
+      213: 8536786335098797069
+    second: Tornado_Berserker_uniform_36
+  - first:
+      213: 4670105894462641939
+    second: Tornado_Berserker_uniform_37
+  - first:
+      213: 7600860756132097948
+    second: Tornado_Berserker_uniform_38
+  - first:
+      213: 4952568226038946311
+    second: Tornado_Berserker_uniform_39
+  - first:
+      213: 6979019250471718440
+    second: Tornado_Berserker_uniform_40
+  - first:
+      213: -1879566106429742629
+    second: Tornado_Berserker_uniform_41
+  - first:
+      213: 8544270774606792358
+    second: Tornado_Berserker_uniform_42
+  - first:
+      213: 7698911446045583739
+    second: Tornado_Berserker_uniform_43
+  - first:
+      213: 4124423141117963828
+    second: Tornado_Berserker_uniform_44
+  - first:
+      213: 4313295857156540370
+    second: Tornado_Berserker_uniform_45
+  - first:
+      213: -2000746126703596965
+    second: Tornado_Berserker_uniform_46
+  - first:
+      213: 6803524792767203980
+    second: Tornado_Berserker_uniform_47
+  - first:
+      213: 9167090948872361294
+    second: Tornado_Berserker_uniform_48
+  - first:
+      213: 8582147963587398343
+    second: Tornado_Berserker_uniform_49
+  - first:
+      213: -616092728092778055
+    second: Tornado_Berserker_uniform_50
+  - first:
+      213: -6805704512874491220
+    second: Tornado_Berserker_uniform_51
+  - first:
+      213: 4273592937789272031
+    second: Tornado_Berserker_uniform_52
+  - first:
+      213: 6566757942770494409
+    second: Tornado_Berserker_uniform_53
+  - first:
+      213: 4046186656265460661
+    second: Tornado_Berserker_uniform_54
+  - first:
+      213: 2206218510476583465
+    second: Tornado_Berserker_uniform_55
+  - first:
+      213: -6720451480761183282
+    second: Tornado_Berserker_uniform_56
+  - first:
+      213: -5455880554447087860
+    second: Tornado_Berserker_uniform_57
+  - first:
+      213: -4318597666916061746
+    second: Tornado_Berserker_uniform_58
+  - first:
+      213: -763542026418098849
+    second: Tornado_Berserker_uniform_59
+  - first:
+      213: 413502261931408115
+    second: Tornado_Berserker_uniform_60
+  - first:
+      213: -5568745110827543037
+    second: Tornado_Berserker_uniform_61
+  - first:
+      213: 3104896205612258567
+    second: Tornado_Berserker_uniform_62
+  - first:
+      213: 6312621719553572963
+    second: Tornado_Berserker_uniform_63
+  - first:
+      213: 3243733547059111881
+    second: Tornado_Berserker_uniform_64
+  - first:
+      213: -4336338981737674145
+    second: Tornado_Berserker_uniform_65
+  - first:
+      213: -7651365425335067426
+    second: Tornado_Berserker_uniform_66
+  - first:
+      213: -4369633331364016396
+    second: Tornado_Berserker_uniform_67
+  - first:
+      213: 6857021339584612229
+    second: Tornado_Berserker_uniform_68
+  - first:
+      213: -9059881807133863658
+    second: Tornado_Berserker_uniform_69
+  - first:
+      213: 439332427449639002
+    second: Tornado_Berserker_uniform_70
+  - first:
+      213: 7155265312528696061
+    second: Tornado_Berserker_uniform_71
+  - first:
+      213: -3499959599334401229
+    second: Tornado_Berserker_uniform_72
+  - first:
+      213: -8720586824787232784
+    second: Tornado_Berserker_uniform_73
+  - first:
+      213: -6760148614421520850
+    second: Tornado_Berserker_uniform_74
+  - first:
+      213: -7077408516895843537
+    second: Tornado_Berserker_uniform_75
+  - first:
+      213: 2836292586731958050
+    second: Tornado_Berserker_uniform_76
+  - first:
+      213: -197015639255951976
+    second: Tornado_Berserker_uniform_77
+  - first:
+      213: 5301548307935655648
+    second: Tornado_Berserker_uniform_78
+  - first:
+      213: -4967166641767760345
+    second: Tornado_Berserker_uniform_79
+  - first:
+      213: 6661739369526728359
+    second: Tornado_Berserker_uniform_80
+  - first:
+      213: -2987929191269608928
+    second: Tornado_Berserker_uniform_81
+  - first:
+      213: -1014206634094629064
+    second: Tornado_Berserker_uniform_82
+  - first:
+      213: -393719248493236718
+    second: Tornado_Berserker_uniform_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40.509914
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bt_windup_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fde3804f97fec4499f7fd32f375ef1e
+      internalID: 1341203396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_windup_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1100
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8700efee044c9540b840e50c372f7f3
+      internalID: -1020939272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_windup_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1100
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87bd7ec0314cc774db3cc7d46654add1
+      internalID: 1131538472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_windup_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1100
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3d280c9b3fd7f24c96e09d54be86f6d
+      internalID: 1862264285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_windup_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1100
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1bc005ac9964b43bbab0956a333d01
+      internalID: -1453471866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4882a5ab27364141af87e79f58dda64
+      internalID: 725211060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23334353479168744ace1e28ce53f303
+      internalID: 1797004204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35333fcf3a6bbad4196c798e87d0eb16
+      internalID: 932065842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 844c195fd2e56c74da3f3b6c61617eaa
+      internalID: -84647940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a095aa399e4be04b948249c2d512906
+      internalID: 1217797798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba2a4b500ed1be84c9fa6ea6ba18a0cb
+      internalID: 1652531722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_slash_6
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 880
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c545c33cd6eb34144a3aed8f23e3e549
+      internalID: 351021389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f67a9cbc69bc644aa69bb22b6a275d
+      internalID: -1113935614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e07d05a83ee7b4a4c8117d16838152f9
+      internalID: -1253971452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcab997e7062fc34a8abd3c8b0a52c63
+      internalID: 847162036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 571cc6e075d36154b978110f6ac66a5c
+      internalID: -956651360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3f108b448c1232409e47ea4b007080c
+      internalID: -1677544042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47eb2337c7c90f44a8150952412fa5ca
+      internalID: -36071943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_hit_6
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 660
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c298c02898215224f9a0f653fbeaea4d
+      internalID: 1348600012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92032c2f4d5fc9744ad13111553ed838
+      internalID: 1136411525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71f7b551b1a70d24bbf1b78d59044286
+      internalID: -1892337490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a9c0e04a3078942b15a6d201227f57
+      internalID: 353626484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aad9ea1cc5115442b73f40ee518fd5a
+      internalID: 703884276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e050f082b97de44ab330dd070539ed
+      internalID: -1363102104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_5
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec687d46e1390ac4f87641e585324a89
+      internalID: -837558245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_dissipate_6
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 440
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04d0e356448d054cbbc56ef9a8361cf
+      internalID: -154333492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_recover_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1651cab43963a40a83cd3c5004f981
+      internalID: -149779516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_recover_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfe667af7e88f084a92cc38b9a1ae765
+      internalID: 397415736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_recover_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cd761803942b294aacbaffee6be2076
+      internalID: -2041767592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_recover_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfe3467ce9521ec4bb614a506a8f2d2e
+      internalID: -1120751294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_recover_4
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 220
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.33333334, y: 0.43559104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4b0a26307059740967e82c9be6aa17
+      internalID: 1328904580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_wind_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acaa5ad11220028409ed90f9e64882a4
+      internalID: -708222952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_wind_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16449e559a0545043ae7cec440bde29f
+      internalID: -635073512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_wind_2
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2571fbcc10a40a4fbeca4159afeda0c
+      internalID: -1645247964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bt_wind_3
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 360
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17010179c2152d84a8920cfbeb513418
+      internalID: -1810733593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: acae4ee580d853745a026cd9428b7de8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tornado_Berserker_uniform_0: 7722079938217746485
+      Tornado_Berserker_uniform_1: -7619543566468640187
+      Tornado_Berserker_uniform_10: 5150014059500169396
+      Tornado_Berserker_uniform_11: 1610090867058630292
+      Tornado_Berserker_uniform_12: -1806899173463896723
+      Tornado_Berserker_uniform_13: -2608326397136997329
+      Tornado_Berserker_uniform_14: -9143685143597235497
+      Tornado_Berserker_uniform_15: -7057191500564511057
+      Tornado_Berserker_uniform_16: 8349509573793719224
+      Tornado_Berserker_uniform_17: 234865794377313717
+      Tornado_Berserker_uniform_18: 3481624088652627153
+      Tornado_Berserker_uniform_19: -7929244331626627627
+      Tornado_Berserker_uniform_2: -3894693055595711105
+      Tornado_Berserker_uniform_20: -1258169742762010183
+      Tornado_Berserker_uniform_21: 184238907841794988
+      Tornado_Berserker_uniform_22: -6944823614039298719
+      Tornado_Berserker_uniform_23: 949555135845955424
+      Tornado_Berserker_uniform_24: 8053534603832959836
+      Tornado_Berserker_uniform_25: -8021347250394889966
+      Tornado_Berserker_uniform_26: -8953572670439176167
+      Tornado_Berserker_uniform_27: 4887538759995909446
+      Tornado_Berserker_uniform_28: -736711892307296645
+      Tornado_Berserker_uniform_29: 7304762238904286976
+      Tornado_Berserker_uniform_3: -8450102237682542737
+      Tornado_Berserker_uniform_30: 7830973100116413817
+      Tornado_Berserker_uniform_31: -2775146948747186162
+      Tornado_Berserker_uniform_32: -5814177133625534774
+      Tornado_Berserker_uniform_33: 9154342002897872134
+      Tornado_Berserker_uniform_34: 5497869505055318340
+      Tornado_Berserker_uniform_35: 8223524424518624239
+      Tornado_Berserker_uniform_36: 8536786335098797069
+      Tornado_Berserker_uniform_37: 4670105894462641939
+      Tornado_Berserker_uniform_38: 7600860756132097948
+      Tornado_Berserker_uniform_39: 4952568226038946311
+      Tornado_Berserker_uniform_4: 3923625506137497035
+      Tornado_Berserker_uniform_40: 6979019250471718440
+      Tornado_Berserker_uniform_41: -1879566106429742629
+      Tornado_Berserker_uniform_42: 8544270774606792358
+      Tornado_Berserker_uniform_43: 7698911446045583739
+      Tornado_Berserker_uniform_44: 4124423141117963828
+      Tornado_Berserker_uniform_45: 4313295857156540370
+      Tornado_Berserker_uniform_46: -2000746126703596965
+      Tornado_Berserker_uniform_47: 6803524792767203980
+      Tornado_Berserker_uniform_48: 9167090948872361294
+      Tornado_Berserker_uniform_49: 8582147963587398343
+      Tornado_Berserker_uniform_5: 5101224012344743751
+      Tornado_Berserker_uniform_50: -616092728092778055
+      Tornado_Berserker_uniform_51: -6805704512874491220
+      Tornado_Berserker_uniform_52: 4273592937789272031
+      Tornado_Berserker_uniform_53: 6566757942770494409
+      Tornado_Berserker_uniform_54: 4046186656265460661
+      Tornado_Berserker_uniform_55: 2206218510476583465
+      Tornado_Berserker_uniform_56: -6720451480761183282
+      Tornado_Berserker_uniform_57: -5455880554447087860
+      Tornado_Berserker_uniform_58: -4318597666916061746
+      Tornado_Berserker_uniform_59: -763542026418098849
+      Tornado_Berserker_uniform_6: 6466611619702956282
+      Tornado_Berserker_uniform_60: 413502261931408115
+      Tornado_Berserker_uniform_61: -5568745110827543037
+      Tornado_Berserker_uniform_62: 3104896205612258567
+      Tornado_Berserker_uniform_63: 6312621719553572963
+      Tornado_Berserker_uniform_64: 3243733547059111881
+      Tornado_Berserker_uniform_65: -4336338981737674145
+      Tornado_Berserker_uniform_66: -7651365425335067426
+      Tornado_Berserker_uniform_67: -4369633331364016396
+      Tornado_Berserker_uniform_68: 6857021339584612229
+      Tornado_Berserker_uniform_69: -9059881807133863658
+      Tornado_Berserker_uniform_7: -3277430933977585856
+      Tornado_Berserker_uniform_70: 439332427449639002
+      Tornado_Berserker_uniform_71: 7155265312528696061
+      Tornado_Berserker_uniform_72: -3499959599334401229
+      Tornado_Berserker_uniform_73: -8720586824787232784
+      Tornado_Berserker_uniform_74: -6760148614421520850
+      Tornado_Berserker_uniform_75: -7077408516895843537
+      Tornado_Berserker_uniform_76: 2836292586731958050
+      Tornado_Berserker_uniform_77: -197015639255951976
+      Tornado_Berserker_uniform_78: 5301548307935655648
+      Tornado_Berserker_uniform_79: -4967166641767760345
+      Tornado_Berserker_uniform_8: -379451378803975131
+      Tornado_Berserker_uniform_80: 6661739369526728359
+      Tornado_Berserker_uniform_81: -2987929191269608928
+      Tornado_Berserker_uniform_82: -1014206634094629064
+      Tornado_Berserker_uniform_83: -393719248493236718
+      Tornado_Berserker_uniform_9: 520574040725368757
+      bt_dissipate_0: 1136411525
+      bt_dissipate_1: -1892337490
+      bt_dissipate_2: 353626484
+      bt_dissipate_3: 703884276
+      bt_dissipate_4: -1363102104
+      bt_dissipate_5: -837558245
+      bt_dissipate_6: -154333492
+      bt_hit_0: -1113935614
+      bt_hit_1: -1253971452
+      bt_hit_2: 847162036
+      bt_hit_3: -956651360
+      bt_hit_4: -1677544042
+      bt_hit_5: -36071943
+      bt_hit_6: 1348600012
+      bt_recover_0: -149779516
+      bt_recover_1: 397415736
+      bt_recover_2: -2041767592
+      bt_recover_3: -1120751294
+      bt_recover_4: 1328904580
+      bt_slash_0: 725211060
+      bt_slash_1: 1797004204
+      bt_slash_2: 932065842
+      bt_slash_3: -84647940
+      bt_slash_4: 1217797798
+      bt_slash_5: 1652531722
+      bt_slash_6: 351021389
+      bt_wind_0: -708222952
+      bt_wind_1: -635073512
+      bt_wind_2: -1645247964
+      bt_wind_3: -1810733593
+      bt_windup_0: 1341203396
+      bt_windup_1: -1020939272
+      bt_windup_2: 1131538472
+      bt_windup_3: 1862264285
+      bt_windup_4: -1453471866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2687 @@
+fileFormatVersion: 2
+guid: 248d47142e5dda74aa3b944cba7a8306
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4195958726953026230
+    second: CoffinMimic_clean_0
+  - first:
+      213: -8814534537816207972
+    second: CoffinMimic_clean_1
+  - first:
+      213: 8065026086825391490
+    second: CoffinMimic_clean_2
+  - first:
+      213: -5640980950094297601
+    second: CoffinMimic_clean_3
+  - first:
+      213: -7727463387936796044
+    second: CoffinMimic_clean_4
+  - first:
+      213: 7312406932971378694
+    second: CoffinMimic_clean_5
+  - first:
+      213: 3055660216213862438
+    second: CoffinMimic_clean_6
+  - first:
+      213: -6405490263988052920
+    second: CoffinMimic_clean_7
+  - first:
+      213: 2292578145810411433
+    second: CoffinMimic_clean_8
+  - first:
+      213: -5629526435901360851
+    second: CoffinMimic_clean_9
+  - first:
+      213: -3660791986870038588
+    second: CoffinMimic_clean_10
+  - first:
+      213: -6848305954903158371
+    second: CoffinMimic_clean_11
+  - first:
+      213: -8948776186700999556
+    second: CoffinMimic_clean_12
+  - first:
+      213: 4012089844607060700
+    second: CoffinMimic_clean_13
+  - first:
+      213: -1467758132553175951
+    second: CoffinMimic_clean_14
+  - first:
+      213: 6709695792192577296
+    second: CoffinMimic_clean_15
+  - first:
+      213: 3339139046352151961
+    second: CoffinMimic_clean_16
+  - first:
+      213: 8106740406552184586
+    second: CoffinMimic_clean_17
+  - first:
+      213: -3100599466437759935
+    second: CoffinMimic_clean_18
+  - first:
+      213: -866277069204607660
+    second: CoffinMimic_clean_19
+  - first:
+      213: 5127139870231492613
+    second: CoffinMimic_clean_20
+  - first:
+      213: 3592078891602331020
+    second: CoffinMimic_clean_21
+  - first:
+      213: 5829825612816759567
+    second: CoffinMimic_clean_22
+  - first:
+      213: -2140347923689059878
+    second: CoffinMimic_clean_23
+  - first:
+      213: -7791915507748469030
+    second: CoffinMimic_clean_24
+  - first:
+      213: -7783401529639114850
+    second: CoffinMimic_clean_25
+  - first:
+      213: 4484848614873915483
+    second: CoffinMimic_clean_26
+  - first:
+      213: 5290090257522017465
+    second: CoffinMimic_clean_27
+  - first:
+      213: -509697576213026935
+    second: CoffinMimic_clean_28
+  - first:
+      213: -6391548199226483252
+    second: CoffinMimic_clean_29
+  - first:
+      213: 1088387909743936298
+    second: CoffinMimic_clean_30
+  - first:
+      213: 6012349079287198156
+    second: CoffinMimic_clean_31
+  - first:
+      213: 2693714889179143803
+    second: CoffinMimic_clean_32
+  - first:
+      213: -5142297350117289653
+    second: CoffinMimic_clean_33
+  - first:
+      213: 6143984553387264512
+    second: CoffinMimic_clean_34
+  - first:
+      213: -3670625696200621904
+    second: CoffinMimic_clean_35
+  - first:
+      213: -8040669942182549411
+    second: CoffinMimic_clean_36
+  - first:
+      213: 2814424541404814690
+    second: CoffinMimic_clean_37
+  - first:
+      213: 4572597468121842038
+    second: CoffinMimic_clean_38
+  - first:
+      213: 648288201514937912
+    second: CoffinMimic_clean_39
+  - first:
+      213: 643760547751629253
+    second: CoffinMimic_clean_40
+  - first:
+      213: 1900404216090237961
+    second: CoffinMimic_clean_41
+  - first:
+      213: -4090405662700268847
+    second: CoffinMimic_clean_42
+  - first:
+      213: -8474363862483194956
+    second: CoffinMimic_clean_43
+  - first:
+      213: 5427553951514369346
+    second: CoffinMimic_clean_44
+  - first:
+      213: 5986740791940453409
+    second: CoffinMimic_clean_45
+  - first:
+      213: 7985703356197182581
+    second: CoffinMimic_clean_46
+  - first:
+      213: 5117028471483751886
+    second: CoffinMimic_clean_47
+  - first:
+      213: 5428034812247898299
+    second: CoffinMimic_clean_48
+  - first:
+      213: 3040082238832197049
+    second: CoffinMimic_clean_49
+  - first:
+      213: -6499309737864066484
+    second: CoffinMimic_clean_50
+  - first:
+      213: 3860093568064104823
+    second: CoffinMimic_clean_51
+  - first:
+      213: -8229789580577286181
+    second: CoffinMimic_clean_52
+  - first:
+      213: 3851833324497943878
+    second: CoffinMimic_clean_53
+  - first:
+      213: -6638027909494514047
+    second: CoffinMimic_clean_54
+  - first:
+      213: -2304008911141461512
+    second: CoffinMimic_clean_55
+  - first:
+      213: 8935290482162298492
+    second: CoffinMimic_clean_56
+  - first:
+      213: -385232089307194385
+    second: CoffinMimic_clean_57
+  - first:
+      213: -4425779580540082570
+    second: CoffinMimic_clean_58
+  - first:
+      213: -760562496687602221
+    second: CoffinMimic_clean_59
+  - first:
+      213: -5375300436076260369
+    second: CoffinMimic_clean_60
+  - first:
+      213: 6012316825298072781
+    second: CoffinMimic_clean_61
+  - first:
+      213: 1654441643523678797
+    second: CoffinMimic_clean_62
+  - first:
+      213: -8989312893063027599
+    second: CoffinMimic_clean_63
+  - first:
+      213: 2461134460705651689
+    second: CoffinMimic_clean_64
+  - first:
+      213: 6315664116873262709
+    second: CoffinMimic_clean_65
+  - first:
+      213: -7366624961738628268
+    second: CoffinMimic_clean_66
+  - first:
+      213: -7390232631816072680
+    second: CoffinMimic_clean_67
+  - first:
+      213: -3927275878709468136
+    second: CoffinMimic_clean_68
+  - first:
+      213: 1409423596948599794
+    second: CoffinMimic_clean_69
+  - first:
+      213: -6900574972869032464
+    second: CoffinMimic_clean_70
+  - first:
+      213: 4038906321081913100
+    second: CoffinMimic_clean_71
+  - first:
+      213: 8422628027154332183
+    second: CoffinMimic_clean_72
+  - first:
+      213: 2861488738625345872
+    second: CoffinMimic_clean_73
+  - first:
+      213: 5436483875343002620
+    second: CoffinMimic_clean_74
+  - first:
+      213: -2092597217856998156
+    second: CoffinMimic_clean_75
+  - first:
+      213: -4220390655040796286
+    second: CoffinMimic_clean_76
+  - first:
+      213: 6369687957538054225
+    second: CoffinMimic_clean_77
+  - first:
+      213: -7107474297499624780
+    second: CoffinMimic_clean_78
+  - first:
+      213: 2570726279004657450
+    second: CoffinMimic_clean_79
+  - first:
+      213: -4181590499860365988
+    second: CoffinMimic_clean_80
+  - first:
+      213: -6575417431814279949
+    second: CoffinMimic_clean_81
+  - first:
+      213: -3960371682324725595
+    second: CoffinMimic_clean_82
+  - first:
+      213: -7454915347664009715
+    second: CoffinMimic_clean_83
+  - first:
+      213: 2277838438610500608
+    second: CoffinMimic_clean_84
+  - first:
+      213: -2731333981017872837
+    second: CoffinMimic_clean_85
+  - first:
+      213: 3389531017154746548
+    second: CoffinMimic_clean_86
+  - first:
+      213: -1586599960008841565
+    second: CoffinMimic_clean_87
+  - first:
+      213: 5785203886550694405
+    second: CoffinMimic_clean_88
+  - first:
+      213: -8260812280088671931
+    second: CoffinMimic_clean_89
+  - first:
+      213: 6901740570304483945
+    second: CoffinMimic_clean_90
+  - first:
+      213: 8287107817007637990
+    second: CoffinMimic_clean_91
+  - first:
+      213: 4404032772753742740
+    second: CoffinMimic_clean_92
+  - first:
+      213: 6787875852247396990
+    second: CoffinMimic_clean_93
+  - first:
+      213: 5087754620701241992
+    second: CoffinMimic_clean_94
+  - first:
+      213: 7686098205564697884
+    second: CoffinMimic_clean_95
+  - first:
+      213: 1620295870900851961
+    second: CoffinMimic_clean_96
+  - first:
+      213: 2481948747450032572
+    second: CoffinMimic_clean_97
+  - first:
+      213: -7300835944931917983
+    second: CoffinMimic_clean_98
+  - first:
+      213: 3544837465444645504
+    second: CoffinMimic_clean_99
+  - first:
+      213: 933217810217747614
+    second: CoffinMimic_clean_100
+  - first:
+      213: 2945784949914619151
+    second: CoffinMimic_clean_101
+  - first:
+      213: 3661046479318082332
+    second: CoffinMimic_clean_102
+  - first:
+      213: 6129499333467481073
+    second: CoffinMimic_clean_103
+  - first:
+      213: -3024256559136895611
+    second: CoffinMimic_clean_104
+  - first:
+      213: -1635660475808056468
+    second: CoffinMimic_clean_105
+  - first:
+      213: 1193457593340400531
+    second: CoffinMimic_clean_106
+  - first:
+      213: 410825019731277164
+    second: CoffinMimic_clean_107
+  - first:
+      213: -6206444489376191246
+    second: CoffinMimic_clean_108
+  - first:
+      213: 4492679955834691505
+    second: CoffinMimic_clean_109
+  - first:
+      213: -8541557911578035756
+    second: CoffinMimic_clean_110
+  - first:
+      213: -3228741582615892151
+    second: CoffinMimic_clean_111
+  - first:
+      213: -8597132616850929778
+    second: CoffinMimic_clean_112
+  - first:
+      213: 5601778731766259649
+    second: CoffinMimic_clean_113
+  - first:
+      213: -3114124492106071096
+    second: CoffinMimic_clean_114
+  - first:
+      213: -8216028802200046331
+    second: CoffinMimic_clean_115
+  - first:
+      213: 9019528173546578334
+    second: CoffinMimic_clean_116
+  - first:
+      213: -8561421423344547351
+    second: CoffinMimic_clean_117
+  - first:
+      213: -6387870945825961385
+    second: CoffinMimic_clean_118
+  - first:
+      213: 1205102599166850176
+    second: CoffinMimic_clean_119
+  - first:
+      213: 8993550587908770126
+    second: CoffinMimic_clean_120
+  - first:
+      213: 1233302505159437000
+    second: CoffinMimic_clean_121
+  - first:
+      213: -5235955357067806427
+    second: CoffinMimic_clean_122
+  - first:
+      213: -1180046115165632095
+    second: CoffinMimic_clean_123
+  - first:
+      213: -5232902027694608630
+    second: CoffinMimic_clean_124
+  - first:
+      213: 7147122435377395497
+    second: CoffinMimic_clean_125
+  - first:
+      213: -2178153177340996122
+    second: CoffinMimic_clean_126
+  - first:
+      213: -818492578501368107
+    second: CoffinMimic_clean_127
+  - first:
+      213: -1205546724662610576
+    second: CoffinMimic_clean_128
+  - first:
+      213: -5422554924912339950
+    second: CoffinMimic_clean_129
+  - first:
+      213: 3182137521892424877
+    second: CoffinMimic_clean_130
+  - first:
+      213: 7782928562282377447
+    second: CoffinMimic_clean_131
+  - first:
+      213: 3493148846256345158
+    second: CoffinMimic_clean_132
+  - first:
+      213: -3396629221897196934
+    second: CoffinMimic_clean_133
+  - first:
+      213: -125854384515078183
+    second: CoffinMimic_clean_134
+  - first:
+      213: -5158125288552921311
+    second: CoffinMimic_clean_135
+  - first:
+      213: -2665355408103580319
+    second: CoffinMimic_clean_136
+  - first:
+      213: 5110139970025763773
+    second: CoffinMimic_clean_137
+  - first:
+      213: -8172848856048284153
+    second: CoffinMimic_clean_138
+  - first:
+      213: 7835621507275250387
+    second: CoffinMimic_clean_139
+  - first:
+      213: -6365285918274600165
+    second: CoffinMimic_clean_140
+  - first:
+      213: 5045688525778765877
+    second: CoffinMimic_clean_141
+  - first:
+      213: -6875694848510098700
+    second: CoffinMimic_clean_142
+  - first:
+      213: 2552522935262579784
+    second: CoffinMimic_clean_143
+  - first:
+      213: -5211246380336235725
+    second: CoffinMimic_clean_144
+  - first:
+      213: 3624946497491634457
+    second: CoffinMimic_clean_145
+  - first:
+      213: 3006141843473920784
+    second: CoffinMimic_clean_146
+  - first:
+      213: 7983474462554358394
+    second: CoffinMimic_clean_147
+  - first:
+      213: 643135351325724693
+    second: CoffinMimic_clean_148
+  - first:
+      213: 3151262389405417834
+    second: CoffinMimic_clean_149
+  - first:
+      213: -662026898106594662
+    second: CoffinMimic_clean_150
+  - first:
+      213: 1887125661867894118
+    second: CoffinMimic_clean_151
+  - first:
+      213: 6894473784464549064
+    second: CoffinMimic_clean_152
+  - first:
+      213: -8743809443711861685
+    second: CoffinMimic_clean_153
+  - first:
+      213: 6567523542154165661
+    second: CoffinMimic_clean_154
+  - first:
+      213: -3641047706869264130
+    second: CoffinMimic_clean_155
+  - first:
+      213: -5615893754146744231
+    second: CoffinMimic_clean_156
+  - first:
+      213: -5499694799422152858
+    second: CoffinMimic_clean_157
+  - first:
+      213: -5167943075293397963
+    second: CoffinMimic_clean_158
+  - first:
+      213: -7495878626193434455
+    second: CoffinMimic_clean_159
+  - first:
+      213: -5074004785090055681
+    second: CoffinMimic_clean_160
+  - first:
+      213: -3233003502734681767
+    second: CoffinMimic_clean_161
+  - first:
+      213: 7045253831200835437
+    second: CoffinMimic_clean_162
+  - first:
+      213: -3544137861755029258
+    second: CoffinMimic_clean_163
+  - first:
+      213: 4489750817022351255
+    second: CoffinMimic_clean_164
+  - first:
+      213: 1967305996651884633
+    second: CoffinMimic_clean_165
+  - first:
+      213: -7228056176231000298
+    second: CoffinMimic_clean_166
+  - first:
+      213: -5714533903827838476
+    second: CoffinMimic_clean_167
+  - first:
+      213: 6512674398806941211
+    second: CoffinMimic_clean_168
+  - first:
+      213: -2374043110808917581
+    second: CoffinMimic_clean_169
+  - first:
+      213: 2230146684981972940
+    second: CoffinMimic_clean_170
+  - first:
+      213: 1620517427770877571
+    second: CoffinMimic_clean_171
+  - first:
+      213: -2184052968744780092
+    second: CoffinMimic_clean_172
+  - first:
+      213: 4663154892430223352
+    second: CoffinMimic_clean_173
+  - first:
+      213: -216858227829711928
+    second: CoffinMimic_clean_174
+  - first:
+      213: 8170358383204869548
+    second: CoffinMimic_clean_175
+  - first:
+      213: 2623094051436523294
+    second: CoffinMimic_clean_176
+  - first:
+      213: 8571389801264182224
+    second: CoffinMimic_clean_177
+  - first:
+      213: 656277187055695181
+    second: CoffinMimic_clean_178
+  - first:
+      213: 3604099985460500917
+    second: CoffinMimic_clean_179
+  - first:
+      213: 8945742244393625195
+    second: CoffinMimic_clean_180
+  - first:
+      213: 5624957224859905892
+    second: CoffinMimic_clean_181
+  - first:
+      213: 6169416410886870143
+    second: CoffinMimic_clean_182
+  - first:
+      213: -1594406557653640297
+    second: CoffinMimic_clean_183
+  - first:
+      213: 6863851908263464594
+    second: CoffinMimic_clean_184
+  - first:
+      213: -8406332815175749166
+    second: CoffinMimic_clean_185
+  - first:
+      213: -6062963982111912564
+    second: CoffinMimic_clean_186
+  - first:
+      213: -3398156305675739275
+    second: CoffinMimic_clean_187
+  - first:
+      213: -8299445823625894572
+    second: CoffinMimic_clean_188
+  - first:
+      213: 3185558317151398880
+    second: CoffinMimic_clean_189
+  - first:
+      213: 4919765331072873496
+    second: CoffinMimic_clean_190
+  - first:
+      213: 4205470052618216684
+    second: CoffinMimic_clean_191
+  - first:
+      213: 1667385177046003268
+    second: CoffinMimic_clean_192
+  - first:
+      213: 2374806512953380760
+    second: CoffinMimic_clean_193
+  - first:
+      213: 3234243440610378193
+    second: CoffinMimic_clean_194
+  - first:
+      213: 5720285392604108445
+    second: CoffinMimic_clean_195
+  - first:
+      213: -309434749224105732
+    second: CoffinMimic_clean_196
+  - first:
+      213: -2802830602884185356
+    second: CoffinMimic_clean_197
+  - first:
+      213: 1510225478793025444
+    second: CoffinMimic_clean_198
+  - first:
+      213: 8898178109446413655
+    second: CoffinMimic_clean_199
+  - first:
+      213: -8540362806600313520
+    second: CoffinMimic_clean_200
+  - first:
+      213: -4869005610335096666
+    second: CoffinMimic_clean_201
+  - first:
+      213: -4211026709756500417
+    second: CoffinMimic_clean_202
+  - first:
+      213: 4948279689712965457
+    second: CoffinMimic_clean_203
+  - first:
+      213: 1022550529634279402
+    second: CoffinMimic_clean_204
+  - first:
+      213: -3076323495038081484
+    second: CoffinMimic_clean_205
+  - first:
+      213: 623354503440569379
+    second: CoffinMimic_clean_206
+  - first:
+      213: -5954669807591019172
+    second: CoffinMimic_clean_207
+  - first:
+      213: -5966632522374979030
+    second: CoffinMimic_clean_208
+  - first:
+      213: 1285847061217015683
+    second: CoffinMimic_clean_209
+  - first:
+      213: -8761494032419899597
+    second: CoffinMimic_clean_210
+  - first:
+      213: 38525235846613690
+    second: CoffinMimic_clean_211
+  - first:
+      213: -7876817637854770723
+    second: CoffinMimic_clean_212
+  - first:
+      213: 2115936023747773218
+    second: CoffinMimic_clean_213
+  - first:
+      213: -7513098793718320748
+    second: CoffinMimic_clean_214
+  - first:
+      213: -6300935864051373825
+    second: CoffinMimic_clean_215
+  - first:
+      213: -4649856035258693211
+    second: CoffinMimic_clean_216
+  - first:
+      213: -1899815166376260745
+    second: CoffinMimic_clean_217
+  - first:
+      213: 5231951266285615554
+    second: CoffinMimic_clean_218
+  - first:
+      213: -1751050989166098625
+    second: CoffinMimic_clean_219
+  - first:
+      213: -4931868288215049094
+    second: CoffinMimic_clean_220
+  - first:
+      213: -8462669229835995805
+    second: CoffinMimic_clean_221
+  - first:
+      213: 1875825913972670308
+    second: CoffinMimic_clean_222
+  - first:
+      213: 6689517691492413203
+    second: CoffinMimic_clean_223
+  - first:
+      213: 904310472490126318
+    second: CoffinMimic_clean_224
+  - first:
+      213: 2198067506929832438
+    second: CoffinMimic_clean_225
+  - first:
+      213: -4142375411339108004
+    second: CoffinMimic_clean_226
+  - first:
+      213: -4188513105832487301
+    second: CoffinMimic_clean_227
+  - first:
+      213: -6462133227005531380
+    second: CoffinMimic_clean_228
+  - first:
+      213: 4929394102123949064
+    second: CoffinMimic_clean_229
+  - first:
+      213: 1539231187780717727
+    second: CoffinMimic_clean_230
+  - first:
+      213: 3334292686689381901
+    second: CoffinMimic_clean_231
+  - first:
+      213: -5735500910820236999
+    second: CoffinMimic_clean_232
+  - first:
+      213: 5723769899682245335
+    second: CoffinMimic_clean_233
+  - first:
+      213: -1943538062950789917
+    second: CoffinMimic_clean_234
+  - first:
+      213: 2426138661785397967
+    second: CoffinMimic_clean_235
+  - first:
+      213: 3456294665650625191
+    second: CoffinMimic_clean_236
+  - first:
+      213: 7797172780609758902
+    second: CoffinMimic_clean_237
+  - first:
+      213: 1035423116580348604
+    second: CoffinMimic_clean_238
+  - first:
+      213: -7293299583634865565
+    second: CoffinMimic_clean_239
+  - first:
+      213: -3383215739914175885
+    second: CoffinMimic_clean_240
+  - first:
+      213: -5540909249849582542
+    second: CoffinMimic_clean_241
+  - first:
+      213: -934731736553935001
+    second: CoffinMimic_clean_242
+  - first:
+      213: 3198797327569319262
+    second: CoffinMimic_clean_243
+  - first:
+      213: -5765520469549002284
+    second: CoffinMimic_clean_244
+  - first:
+      213: 397521741122932966
+    second: CoffinMimic_clean_245
+  - first:
+      213: 2817155753475237101
+    second: CoffinMimic_clean_246
+  - first:
+      213: 91090157310850826
+    second: CoffinMimic_clean_247
+  - first:
+      213: 3531639278911781808
+    second: CoffinMimic_clean_248
+  - first:
+      213: 685894458202435427
+    second: CoffinMimic_clean_249
+  - first:
+      213: 2791357793242348727
+    second: CoffinMimic_clean_250
+  - first:
+      213: 5963395755416382140
+    second: CoffinMimic_clean_251
+  - first:
+      213: 6115841173499256126
+    second: CoffinMimic_clean_252
+  - first:
+      213: 1056475490917187034
+    second: CoffinMimic_clean_253
+  - first:
+      213: -7123279819668677700
+    second: CoffinMimic_clean_254
+  - first:
+      213: -5147275379277475642
+    second: CoffinMimic_clean_255
+  - first:
+      213: 6013021215814914263
+    second: CoffinMimic_clean_256
+  - first:
+      213: 339764180727624551
+    second: CoffinMimic_clean_257
+  - first:
+      213: 4585097960383977296
+    second: CoffinMimic_clean_258
+  - first:
+      213: -7334434059600164986
+    second: CoffinMimic_clean_259
+  - first:
+      213: -4771404626799631364
+    second: CoffinMimic_clean_260
+  - first:
+      213: -8294345468103259036
+    second: CoffinMimic_clean_261
+  - first:
+      213: -2290501327550468881
+    second: CoffinMimic_clean_262
+  - first:
+      213: -3111670251477983818
+    second: CoffinMimic_clean_263
+  - first:
+      213: -5506735058844953359
+    second: CoffinMimic_clean_264
+  - first:
+      213: 800341812645718767
+    second: CoffinMimic_clean_265
+  - first:
+      213: -1611400000184749995
+    second: CoffinMimic_clean_266
+  - first:
+      213: -3071226674490708419
+    second: CoffinMimic_clean_267
+  - first:
+      213: 8576554813411023022
+    second: CoffinMimic_clean_268
+  - first:
+      213: 8719848127334931344
+    second: CoffinMimic_clean_269
+  - first:
+      213: -5683205240122911596
+    second: CoffinMimic_clean_270
+  - first:
+      213: -4935640946317977873
+    second: CoffinMimic_clean_271
+  - first:
+      213: 6858598094899296578
+    second: CoffinMimic_clean_272
+  - first:
+      213: -4945198479010824851
+    second: CoffinMimic_clean_273
+  - first:
+      213: 7960382010842693359
+    second: CoffinMimic_clean_274
+  - first:
+      213: -7164348528468529455
+    second: CoffinMimic_clean_275
+  - first:
+      213: 2519328635085449366
+    second: CoffinMimic_clean_276
+  - first:
+      213: 1675912707048694450
+    second: CoffinMimic_clean_277
+  - first:
+      213: -4306596198390181791
+    second: CoffinMimic_clean_278
+  - first:
+      213: -2336140549255417463
+    second: CoffinMimic_clean_279
+  - first:
+      213: -4020525917527648195
+    second: CoffinMimic_clean_280
+  - first:
+      213: 3263788828483711924
+    second: CoffinMimic_clean_281
+  - first:
+      213: -8580031805113905611
+    second: CoffinMimic_clean_282
+  - first:
+      213: -9001070990020786124
+    second: CoffinMimic_clean_283
+  - first:
+      213: -8197122690003567369
+    second: CoffinMimic_clean_284
+  - first:
+      213: 2681678700653260426
+    second: CoffinMimic_clean_285
+  - first:
+      213: 5833222083477067960
+    second: CoffinMimic_clean_286
+  - first:
+      213: -514030044981346875
+    second: CoffinMimic_clean_287
+  - first:
+      213: -3372863172536838497
+    second: CoffinMimic_clean_288
+  - first:
+      213: -2252682589589045353
+    second: CoffinMimic_clean_289
+  - first:
+      213: -8265427984315315834
+    second: CoffinMimic_clean_290
+  - first:
+      213: -4198187111280637263
+    second: CoffinMimic_clean_291
+  - first:
+      213: 5815510686898214948
+    second: CoffinMimic_clean_292
+  - first:
+      213: -6923752263907377397
+    second: CoffinMimic_clean_293
+  - first:
+      213: -1131072450143945625
+    second: CoffinMimic_clean_294
+  - first:
+      213: 2140393696524773892
+    second: CoffinMimic_clean_295
+  - first:
+      213: 1011761972373050541
+    second: CoffinMimic_clean_296
+  - first:
+      213: -443444893651682457
+    second: CoffinMimic_clean_297
+  - first:
+      213: 7654607643088094998
+    second: CoffinMimic_clean_298
+  - first:
+      213: 2995405661144146352
+    second: CoffinMimic_clean_299
+  - first:
+      213: 1864697046910673200
+    second: CoffinMimic_clean_300
+  - first:
+      213: -1766969546590130599
+    second: CoffinMimic_clean_301
+  - first:
+      213: 2600428891003417001
+    second: CoffinMimic_clean_302
+  - first:
+      213: -3740812694300340065
+    second: CoffinMimic_clean_303
+  - first:
+      213: -5863217076320419076
+    second: CoffinMimic_clean_304
+  - first:
+      213: 7282153419262475582
+    second: CoffinMimic_clean_305
+  - first:
+      213: -4305123431222391604
+    second: CoffinMimic_clean_306
+  - first:
+      213: 185360365284660481
+    second: CoffinMimic_clean_307
+  - first:
+      213: 2273133362150712230
+    second: CoffinMimic_clean_308
+  - first:
+      213: 2182551285449817928
+    second: CoffinMimic_clean_309
+  - first:
+      213: -8762728514575362715
+    second: CoffinMimic_clean_310
+  - first:
+      213: -543820021428895644
+    second: CoffinMimic_clean_311
+  - first:
+      213: -3308761364903739709
+    second: CoffinMimic_clean_312
+  - first:
+      213: -173380288685249319
+    second: CoffinMimic_clean_313
+  - first:
+      213: 6405908199277034237
+    second: CoffinMimic_clean_314
+  - first:
+      213: -7522593168815009002
+    second: CoffinMimic_clean_315
+  - first:
+      213: -2994705333426868376
+    second: CoffinMimic_clean_316
+  - first:
+      213: -6976261103288387513
+    second: CoffinMimic_clean_317
+  - first:
+      213: -6533756099016501992
+    second: CoffinMimic_clean_318
+  - first:
+      213: -2448442996429667835
+    second: CoffinMimic_clean_319
+  - first:
+      213: -214413377734359924
+    second: CoffinMimic_clean_320
+  - first:
+      213: 3350993016942120290
+    second: CoffinMimic_clean_321
+  - first:
+      213: -8567372295536242542
+    second: CoffinMimic_clean_322
+  - first:
+      213: 8199552949647893804
+    second: CoffinMimic_clean_323
+  - first:
+      213: 2082323110509909483
+    second: CoffinMimic_clean_324
+  - first:
+      213: -4058670147513264008
+    second: CoffinMimic_clean_325
+  - first:
+      213: 6814790990895194737
+    second: CoffinMimic_clean_326
+  - first:
+      213: 6477889101032273867
+    second: CoffinMimic_clean_327
+  - first:
+      213: -4307195342612610853
+    second: CoffinMimic_clean_328
+  - first:
+      213: 2042763909314439251
+    second: CoffinMimic_clean_329
+  - first:
+      213: 387868961785514833
+    second: CoffinMimic_clean_330
+  - first:
+      213: 2021296705140298422
+    second: CoffinMimic_clean_331
+  - first:
+      213: 4954383285257001745
+    second: CoffinMimic_clean_332
+  - first:
+      213: -4366756179342005391
+    second: CoffinMimic_clean_333
+  - first:
+      213: 7287926350518072828
+    second: CoffinMimic_clean_334
+  - first:
+      213: -2247182205877790520
+    second: CoffinMimic_clean_335
+  - first:
+      213: -1831638274131567756
+    second: CoffinMimic_clean_336
+  - first:
+      213: -2390724437457782194
+    second: CoffinMimic_clean_337
+  - first:
+      213: -3736688494308942065
+    second: CoffinMimic_clean_338
+  - first:
+      213: 2790774667007949661
+    second: CoffinMimic_clean_339
+  - first:
+      213: -163440814735033509
+    second: CoffinMimic_clean_340
+  - first:
+      213: -4358476354050969355
+    second: CoffinMimic_clean_341
+  - first:
+      213: 498136160790085925
+    second: CoffinMimic_clean_342
+  - first:
+      213: 1887212478267414477
+    second: CoffinMimic_clean_343
+  - first:
+      213: -9058707215105296743
+    second: CoffinMimic_clean_344
+  - first:
+      213: -4538970593836985517
+    second: CoffinMimic_clean_345
+  - first:
+      213: 5958817275598923359
+    second: CoffinMimic_clean_346
+  - first:
+      213: -3264154710084138755
+    second: CoffinMimic_clean_347
+  - first:
+      213: 3641380496433843734
+    second: CoffinMimic_clean_348
+  - first:
+      213: -391222784692690153
+    second: CoffinMimic_clean_349
+  - first:
+      213: 8340404350303710773
+    second: CoffinMimic_clean_350
+  - first:
+      213: 2595074300273940742
+    second: CoffinMimic_clean_351
+  - first:
+      213: -2569728504632823072
+    second: CoffinMimic_clean_352
+  - first:
+      213: -8369018265149931526
+    second: CoffinMimic_clean_353
+  - first:
+      213: -4178677769509875568
+    second: CoffinMimic_clean_354
+  - first:
+      213: -917960007221138456
+    second: CoffinMimic_clean_355
+  - first:
+      213: -707646132198518272
+    second: CoffinMimic_clean_356
+  - first:
+      213: -1326331999635207857
+    second: CoffinMimic_clean_357
+  - first:
+      213: -1808128445634064378
+    second: CoffinMimic_clean_358
+  - first:
+      213: 4131785895216717488
+    second: CoffinMimic_clean_359
+  - first:
+      213: -719799089461927340
+    second: CoffinMimic_clean_360
+  - first:
+      213: -1504861321011102177
+    second: CoffinMimic_clean_361
+  - first:
+      213: 3804665723975271064
+    second: CoffinMimic_clean_362
+  - first:
+      213: 87943182741014335
+    second: CoffinMimic_clean_363
+  - first:
+      213: 8324266583487234351
+    second: CoffinMimic_clean_364
+  - first:
+      213: -6092072275978391979
+    second: CoffinMimic_clean_365
+  - first:
+      213: -8187001534555800719
+    second: CoffinMimic_clean_366
+  - first:
+      213: 2375132768283537630
+    second: CoffinMimic_clean_367
+  - first:
+      213: 1467971775983560675
+    second: CoffinMimic_clean_368
+  - first:
+      213: -1432934796724395414
+    second: CoffinMimic_clean_369
+  - first:
+      213: 6452641193546152527
+    second: CoffinMimic_clean_370
+  - first:
+      213: -2054090415645250084
+    second: CoffinMimic_clean_371
+  - first:
+      213: 780371041843064813
+    second: CoffinMimic_clean_372
+  - first:
+      213: -8812520941559360744
+    second: CoffinMimic_clean_373
+  - first:
+      213: -5055948323091576580
+    second: CoffinMimic_clean_374
+  - first:
+      213: 5955963735090580871
+    second: CoffinMimic_clean_375
+  - first:
+      213: -4720326075406046804
+    second: CoffinMimic_clean_376
+  - first:
+      213: 3757163660196870091
+    second: CoffinMimic_clean_377
+  - first:
+      213: -3186547073851587491
+    second: CoffinMimic_clean_378
+  - first:
+      213: -8322254736323995938
+    second: CoffinMimic_clean_379
+  - first:
+      213: -8231067626327281680
+    second: CoffinMimic_clean_380
+  - first:
+      213: 7778530476755915935
+    second: CoffinMimic_clean_381
+  - first:
+      213: -8195196035435429349
+    second: CoffinMimic_clean_382
+  - first:
+      213: 777062486187658131
+    second: CoffinMimic_clean_383
+  - first:
+      213: 4689711412297002906
+    second: CoffinMimic_clean_384
+  - first:
+      213: 2875688644685100322
+    second: CoffinMimic_clean_385
+  - first:
+      213: 2215903670867145894
+    second: CoffinMimic_clean_386
+  - first:
+      213: 5706123181048106543
+    second: CoffinMimic_clean_387
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cm_idle_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 852
+        width: 97
+        height: 93
+      alignment: 9
+      pivot: {x: 0.4892928, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aa3d6f3359cd0848b3a4f8e9760a83f
+      internalID: 1586184346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_1
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 852
+        width: 97
+        height: 102
+      alignment: 9
+      pivot: {x: 0.48933437, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f2ea80a0315cc4484ceac7f283e035
+      internalID: 716128928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_2
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 852
+        width: 98
+        height: 84
+      alignment: 9
+      pivot: {x: 0.49954525, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea08cae69208aff4b899f233c645bd14
+      internalID: -692963721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 852
+        width: 102
+        height: 98
+      alignment: 9
+      pivot: {x: 0.523104, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a6e8d7bc0b591245a57120735a44aa0
+      internalID: 1935601237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_4
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 852
+        width: 95
+        height: 94
+      alignment: 9
+      pivot: {x: 0.4875696, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad585fd50051c124daf80d04cf6255e7
+      internalID: 724017933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_5
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 853
+        width: 105
+        height: 110
+      alignment: 9
+      pivot: {x: 0.53709155, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4050ce23d7d89774fbbbb523746e00b7
+      internalID: -809027772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_idle_6
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 852
+        width: 99
+        height: 101
+      alignment: 9
+      pivot: {x: 0.48291984, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28cf1309600498d46b2a90b46b9d01fb
+      internalID: 1461825521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_0
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 866
+        width: 81
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5108105, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed84195c795a8f47b50028f486c5c2b
+      internalID: -1558736122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_1
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 855
+        width: 86
+        height: 112
+      alignment: 9
+      pivot: {x: 0.50111353, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50568a6a6a1d0564da6589bdb24fd46f
+      internalID: -1291232025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_2
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 852
+        width: 95
+        height: 136
+      alignment: 9
+      pivot: {x: 0.50391555, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc0e7e8553f9b4d42bf87a8fdeb36fe6
+      internalID: 1247517419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_3
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 852
+        width: 94
+        height: 130
+      alignment: 9
+      pivot: {x: 0.506645, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0dfc34ac00fcb488054d11f0d59277
+      internalID: -773976373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_4
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 852
+        width: 107
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49848422, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9246181ac24e04187b834e780f677d
+      internalID: -147372622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_5
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 851
+        width: 113
+        height: 110
+      alignment: 9
+      pivot: {x: 0.52137333, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 796de46b4184f784b8c41f4f44ea842c
+      internalID: -1274095268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_wake_6
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 852
+        width: 98
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5014843, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf8d60f2f2eded74cb33bfbcee8996fa
+      internalID: -238173581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 683
+        width: 100
+        height: 67
+      alignment: 9
+      pivot: {x: 0.49413186, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 314f5b0cffdec20429b57d55e072b202
+      internalID: 745698892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 695
+        width: 85
+        height: 89
+      alignment: 9
+      pivot: {x: 0.53096676, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50ea2f624c4f1dd49a0405c4c21815ca
+      internalID: -1671257187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_2
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 714
+        width: 88
+        height: 88
+      alignment: 9
+      pivot: {x: 0.4676109, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f75b0ef2815b3fb4e89efb15f0d80c9f
+      internalID: 101180727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_3
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 669
+        width: 137
+        height: 111
+      alignment: 9
+      pivot: {x: 0.45724517, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996228fd01af47c4ea7a481a896ebca2
+      internalID: 352762218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_4
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 668
+        width: 142
+        height: 100
+      alignment: 9
+      pivot: {x: 0.45925927, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73fc4d385583f4d409675d909d0503bf
+      internalID: -141321599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hop_5
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 669
+        width: 124
+        height: 88
+      alignment: 9
+      pivot: {x: 0.48402056, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30e2270e122d2c4dafa8dd66d3ae5c7
+      internalID: -1426607578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_0
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 667
+        width: 91
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5065703, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11391eadf9260734ba8bc9d807dec45a
+      internalID: -915973752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_1
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 702
+        width: 76
+        height: 95
+      alignment: 9
+      pivot: {x: 0.52344996, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d3f6d829fa98e347996f32b009a8ea6
+      internalID: -1419389939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_2
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 711
+        width: 82
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5314322, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8efa60059793349844a692d11decc2
+      internalID: 1936229720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_3
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 657
+        width: 244
+        height: 128
+      alignment: 9
+      pivot: {x: 0.39139345, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf46b315108b4c418cc2f0933e6558a
+      internalID: 1667168991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_4
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 675
+        width: 100
+        height: 70
+      alignment: 9
+      pivot: {x: 0.50060064, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 128a1522d29d42847ada1adf94332ad2
+      internalID: 469474174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_slam_5
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 675
+        width: 95
+        height: 61
+      alignment: 9
+      pivot: {x: 0.4932832, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca791558d725b448b864e4a918b53d6
+      internalID: 1388550912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 511
+        width: 92
+        height: 63
+      alignment: 9
+      pivot: {x: 0.50537676, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af844bfc0ffb95348b12da78faef9291
+      internalID: 2140758042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 511
+        width: 96
+        height: 75
+      alignment: 9
+      pivot: {x: 0.49957046, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f2b4b57d6bdc94ba5896a331c32999
+      internalID: -1052354738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 514
+        width: 96
+        height: 63
+      alignment: 9
+      pivot: {x: 0.4974331, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12d36f151ee5704aa4cfe798bacc323
+      internalID: 327769895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_3
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 508
+        width: 101
+        height: 71
+      alignment: 9
+      pivot: {x: 0.5172369, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d5d5b31aaf363443902b214f49b6130
+      internalID: -893004499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_4
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 499
+        width: 136
+        height: 77
+      alignment: 9
+      pivot: {x: 0.54126424, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0175615875929ce4e90f4d4d6347a497
+      internalID: 800872308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_5
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 498
+        width: 113
+        height: 80
+      alignment: 9
+      pivot: {x: 0.45304, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeb6b20c03fbf0547ad500185a51cea6
+      internalID: -439104780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_lunge_6
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 510
+        width: 90
+        height: 63
+      alignment: 9
+      pivot: {x: 0.49905026, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 698de1d3a329a524c97b4829374ff62a
+      internalID: -1993591245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_0
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 497
+        width: 96
+        height: 98
+      alignment: 9
+      pivot: {x: 0.50172925, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5686af169d452ac4c83a3806fc28a8fa
+      internalID: -966531702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_1
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 498
+        width: 92
+        height: 101
+      alignment: 9
+      pivot: {x: 0.50060475, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a620326e3d9eb1b46a77f955f2a89d11
+      internalID: -384323062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_2
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 500
+        width: 92
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5079036, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efeb70f2eea6b1549989a663b593444d
+      internalID: -9919120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_3
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 475
+        width: 116
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5205417, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eb3a8edce36deb45a20744576ea9aa7
+      internalID: -17851717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_4
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 499
+        width: 98
+        height: 81
+      alignment: 9
+      pivot: {x: 0.41563082, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5719f4845b4bfaa44981afad3f1c4643
+      internalID: -825419058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_5
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 498
+        width: 94
+        height: 75
+      alignment: 9
+      pivot: {x: 0.4820189, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b259e46cc0272634f9f42ce37f865d43
+      internalID: -986859337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_burst_6
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 509
+        width: 85
+        height: 62
+      alignment: 9
+      pivot: {x: 0.50497466, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4af71de9fb7df6489501bb60346ced9
+      internalID: -1377401642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 323
+        width: 90
+        height: 104
+      alignment: 9
+      pivot: {x: 0.50105053, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1189b00b923be68498170ba0a8f926ea
+      internalID: -358724288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 321
+        width: 94
+        height: 104
+      alignment: 9
+      pivot: {x: 0.48224995, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0de72ebfa9bc55b4fafe9696eff7ea72
+      internalID: -1229647029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 329
+        width: 88
+        height: 92
+      alignment: 9
+      pivot: {x: 0.50338507, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4d252903687e5d4b822a7184168d1aa
+      internalID: -1978414953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_3
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 326
+        width: 91
+        height: 99
+      alignment: 9
+      pivot: {x: 0.50390744, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4c05db4c26e66a4d85bca69fbd6870c
+      internalID: 1463682916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_4
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 329
+        width: 84
+        height: 87
+      alignment: 9
+      pivot: {x: 0.50416434, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2002426a097a31449f1339caf31ff47
+      internalID: 2092629686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_hurt_5
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 328
+        width: 91
+        height: 70
+      alignment: 9
+      pivot: {x: 0.49318367, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a63c64241a4a34e489de2c5fbd51c0b0
+      internalID: -505403341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_0
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 303
+        width: 126
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5406055, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4309956e61773d8408c71dd851418acb
+      internalID: 1856101597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_1
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 301
+        width: 142
+        height: 176
+      alignment: 9
+      pivot: {x: 0.54788667, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e9caf986484acb45bbee2b5455fbce4
+      internalID: 1180978601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_2
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 299
+        width: 148
+        height: 147
+      alignment: 9
+      pivot: {x: 0.5287406, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea66c9bedede6ea459063efc9f2bb98d
+      internalID: 892244608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_3
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 300
+        width: 137
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5037858, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca12116ac364d084ab4e94b0d9c10eeb
+      internalID: -1563152935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_4
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 302
+        width: 139
+        height: 81
+      alignment: 9
+      pivot: {x: 0.49614802, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 526bb48cd621e364cac5aa9e186c1f92
+      internalID: 1076863799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_death_5
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 302
+        width: 125
+        height: 34
+      alignment: 9
+      pivot: {x: 0.47834897, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44dccb73c4bbeee46b7f8bc9a2f9d3fb
+      internalID: 1651567252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_reveal
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 176
+        width: 101
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3f2e85a801699c4993e65e5c54e3a66
+      internalID: -1516010648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_spirit
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 62
+        width: 72
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8fa28771fb5f2646b96e06170d3a838
+      internalID: -1523806040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_slam
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 175
+        width: 131
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994e52a078d198248b54ab0e390513ad
+      internalID: 1655612339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_lungetrail
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 177
+        width: 94
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65e3dcb4ae822ee4d8ae8c32c9bfa0d0
+      internalID: 1267675745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_dust
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 59
+        width: 70
+        height: 42
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 664e483883b4b1d4fafed1c20ea3b93c
+      internalID: -1260741900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_ghost
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 60
+        width: 102
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96d3cc82a982964fb2a0c7061bb5996
+      internalID: -1676367647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_orb
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 76
+        width: 91
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e157c7c6ef2e1d249b55ad8341f9472d
+      internalID: -259822689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cm_fx_bone
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 179
+        width: 40
+        height: 12
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5d88f5d68d941a44a90991c4558b73c
+      internalID: -45054899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 60801f078fb5dea41b02384a0a14f3e8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cm_burst_0: -966531702
+      cm_burst_1: -384323062
+      cm_burst_2: -9919120
+      cm_burst_3: -17851717
+      cm_burst_4: -825419058
+      cm_burst_5: -986859337
+      cm_burst_6: -1377401642
+      cm_death_0: 1856101597
+      cm_death_1: 1180978601
+      cm_death_2: 892244608
+      cm_death_3: -1563152935
+      cm_death_4: 1076863799
+      cm_death_5: 1651567252
+      cm_fx_bone: -45054899
+      cm_fx_dust: -1260741900
+      cm_fx_ghost: -1676367647
+      cm_fx_lungetrail: 1267675745
+      cm_fx_orb: -259822689
+      cm_fx_reveal: -1516010648
+      cm_fx_slam: 1655612339
+      cm_fx_spirit: -1523806040
+      cm_hop_0: 745698892
+      cm_hop_1: -1671257187
+      cm_hop_2: 101180727
+      cm_hop_3: 352762218
+      cm_hop_4: -141321599
+      cm_hop_5: -1426607578
+      cm_hurt_0: -358724288
+      cm_hurt_1: -1229647029
+      cm_hurt_2: -1978414953
+      cm_hurt_3: 1463682916
+      cm_hurt_4: 2092629686
+      cm_hurt_5: -505403341
+      cm_idle_0: 1586184346
+      cm_idle_1: 716128928
+      cm_idle_2: -692963721
+      cm_idle_3: 1935601237
+      cm_idle_4: 724017933
+      cm_idle_5: -809027772
+      cm_idle_6: 1461825521
+      cm_lunge_0: 2140758042
+      cm_lunge_1: -1052354738
+      cm_lunge_2: 327769895
+      cm_lunge_3: -893004499
+      cm_lunge_4: 800872308
+      cm_lunge_5: -439104780
+      cm_lunge_6: -1993591245
+      cm_slam_0: -915973752
+      cm_slam_1: -1419389939
+      cm_slam_2: 1936229720
+      cm_slam_3: 1667168991
+      cm_slam_4: 469474174
+      cm_slam_5: 1388550912
+      cm_wake_0: -1558736122
+      cm_wake_1: -1291232025
+      cm_wake_2: 1247517419
+      cm_wake_3: -773976373
+      cm_wake_4: -147372622
+      cm_wake_5: -1274095268
+      cm_wake_6: -238173581
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

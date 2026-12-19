@@ -1,0 +1,805 @@
+fileFormatVersion: 2
+guid: b177b9c08c002d74489d920a61fee6e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -145047363552931166
+    second: molten king-meteor_strikeer-v1_0
+  - first:
+      213: 2107984254951374377
+    second: molten king-meteor_strikeer-v1_1
+  - first:
+      213: -6757332524532451131
+    second: molten king-meteor_strikeer-v1_2
+  - first:
+      213: 3105316464617478081
+    second: molten king-meteor_strikeer-v1_3
+  - first:
+      213: 4053541901578069927
+    second: molten king-meteor_strikeer-v1_4
+  - first:
+      213: -7926413584229377411
+    second: molten king-meteor_strikeer-v1_5
+  - first:
+      213: -4095177543550889728
+    second: molten king-meteor_strikeer-v1_6
+  - first:
+      213: -4182845142702234737
+    second: molten king-meteor_strikeer-v1_7
+  - first:
+      213: 4799918727730919864
+    second: molten king-meteor_strikeer-v1_8
+  - first:
+      213: 6553691382614189513
+    second: molten king-meteor_strikeer-v1_9
+  - first:
+      213: 4910505063026342982
+    second: molten king-meteor_strikeer-v1_10
+  - first:
+      213: 5452952448335848335
+    second: molten king-meteor_strikeer-v1_11
+  - first:
+      213: 3790589880796531788
+    second: molten king-meteor_strikeer-v1_12
+  - first:
+      213: 9169687122806587240
+    second: molten king-meteor_strikeer-v1_13
+  - first:
+      213: -5282567350619917039
+    second: molten king-meteor_strikeer-v1_14
+  - first:
+      213: -2033822712214499498
+    second: molten king-meteor_strikeer-v1_15
+  - first:
+      213: -8151174827851841916
+    second: molten king-meteor_strikeer-v1_16
+  - first:
+      213: 2590954758738771720
+    second: molten king-meteor_strikeer-v1_17
+  - first:
+      213: 4195452108518894525
+    second: molten king-meteor_strikeer-v1_18
+  - first:
+      213: -692065376108423290
+    second: molten king-meteor_strikeer-v1_19
+  - first:
+      213: -3782887428574958698
+    second: molten king-meteor_strikeer-v1_20
+  - first:
+      213: -2836702746683304438
+    second: molten king-meteor_strikeer-v1_21
+  - first:
+      213: 1731824122271318915
+    second: molten king-meteor_strikeer-v1_22
+  - first:
+      213: -4587885000711066487
+    second: molten king-meteor_strikeer-v1_23
+  - first:
+      213: 8537300474059257845
+    second: molten king-meteor_strikeer-v1_24
+  - first:
+      213: 2275315265740658540
+    second: molten king-meteor_strikeer-v1_25
+  - first:
+      213: 7640182651210825569
+    second: molten king-meteor_strikeer-v1_26
+  - first:
+      213: 1596432590489681764
+    second: molten king-meteor_strikeer-v1_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1038
+        width: 149
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a212dbf030bcfdf0800000000000000
+      internalID: -145047363552931166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1037
+        width: 155
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e3e74e280114d10800000000000000
+      internalID: 2107984254951374377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 1037
+        width: 109
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8bc0eeed12932a0800000000000000
+      internalID: -6757332524532451131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_3
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1037
+        width: 95
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c752b43fdc481b20800000000000000
+      internalID: 3105316464617478081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 1038
+        width: 113
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a7e8b502e2114830800000000000000
+      internalID: 4053541901578069927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 782
+        width: 128
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a5d2157d8bff190800000000000000
+      internalID: -7926413584229377411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_6
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 782
+        width: 131
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0011e78a8b10b27c0800000000000000
+      internalID: -4095177543550889728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_7
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 782
+        width: 121
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83e3ce118c83f5c0800000000000000
+      internalID: -4182845142702234737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_9
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 782
+        width: 178
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5e14ce69363fa50800000000000000
+      internalID: 6553691382614189513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_10
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 782
+        width: 169
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c317d765e952440800000000000000
+      internalID: 4910505063026342982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_11
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 527
+        width: 177
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83a72c5c57ccab40800000000000000
+      internalID: 5452952448335848335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_12
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 525
+        width: 159
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c4116c961ea9430800000000000000
+      internalID: 3790589880796531788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_13
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 526
+        width: 130
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f3c58ead5414f70800000000000000
+      internalID: 9169687122806587240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_14
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 525
+        width: 135
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115393c9bfc80b6b0800000000000000
+      internalID: -5282567350619917039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_15
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 526
+        width: 120
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f4556d40966c3e0800000000000000
+      internalID: -2033822712214499498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_18
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 270
+        width: 128
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbae68d67d393a30800000000000000
+      internalID: 4195452108518894525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_19
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 270
+        width: 148
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687d5b7053a4566f0800000000000000
+      internalID: -692065376108423290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_20
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 269
+        width: 147
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69baf722deb708bc0800000000000000
+      internalID: -3782887428574958698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_21
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 269
+        width: 137
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a061192a1e102a8d0800000000000000
+      internalID: -2836702746683304438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_22
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 269
+        width: 132
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3834f651ddca80810800000000000000
+      internalID: 1731824122271318915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_23
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 14
+        width: 132
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c264646ee8450c0800000000000000
+      internalID: -4587885000711066487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_24
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 14
+        width: 133
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f773117c859a7670800000000000000
+      internalID: 8537300474059257845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_25
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 13
+        width: 133
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67de76dd2b839f10800000000000000
+      internalID: 2275315265740658540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_26
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 13
+        width: 131
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ff58054a1670a60800000000000000
+      internalID: 7640182651210825569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: molten king-meteor_strikeer-v1_27
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 13
+        width: 128
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46f7ef79bfaa72610800000000000000
+      internalID: 1596432590489681764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 598f12e2c5fc4014ab19239f579252bf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      molten king-meteor_strikeer-v1_0: -145047363552931166
+      molten king-meteor_strikeer-v1_1: 2107984254951374377
+      molten king-meteor_strikeer-v1_10: 4910505063026342982
+      molten king-meteor_strikeer-v1_11: 5452952448335848335
+      molten king-meteor_strikeer-v1_12: 3790589880796531788
+      molten king-meteor_strikeer-v1_13: 9169687122806587240
+      molten king-meteor_strikeer-v1_14: -5282567350619917039
+      molten king-meteor_strikeer-v1_15: -2033822712214499498
+      molten king-meteor_strikeer-v1_16: -8151174827851841916
+      molten king-meteor_strikeer-v1_17: 2590954758738771720
+      molten king-meteor_strikeer-v1_18: 4195452108518894525
+      molten king-meteor_strikeer-v1_19: -692065376108423290
+      molten king-meteor_strikeer-v1_2: -6757332524532451131
+      molten king-meteor_strikeer-v1_20: -3782887428574958698
+      molten king-meteor_strikeer-v1_21: -2836702746683304438
+      molten king-meteor_strikeer-v1_22: 1731824122271318915
+      molten king-meteor_strikeer-v1_23: -4587885000711066487
+      molten king-meteor_strikeer-v1_24: 8537300474059257845
+      molten king-meteor_strikeer-v1_25: 2275315265740658540
+      molten king-meteor_strikeer-v1_26: 7640182651210825569
+      molten king-meteor_strikeer-v1_27: 1596432590489681764
+      molten king-meteor_strikeer-v1_3: 3105316464617478081
+      molten king-meteor_strikeer-v1_4: 4053541901578069927
+      molten king-meteor_strikeer-v1_5: -7926413584229377411
+      molten king-meteor_strikeer-v1_6: -4095177543550889728
+      molten king-meteor_strikeer-v1_7: -4182845142702234737
+      molten king-meteor_strikeer-v1_8: 4799918727730919864
+      molten king-meteor_strikeer-v1_9: 6553691382614189513
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

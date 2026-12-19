@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: a52212cffb512584c98c7e38ec275272
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8200305443555674724
+    second: Frostwolf-hurt_and_death-v1_0
+  - first:
+      213: 6939473644037410524
+    second: Frostwolf-hurt_and_death-v1_1
+  - first:
+      213: 4896723854611086047
+    second: Frostwolf-hurt_and_death-v1_2
+  - first:
+      213: 3361518723278557496
+    second: Frostwolf-hurt_and_death-v1_3
+  - first:
+      213: -9012004216883720725
+    second: Frostwolf-hurt_and_death-v1_4
+  - first:
+      213: -6815329702991804992
+    second: Frostwolf-hurt_and_death-v1_5
+  - first:
+      213: -107887432078230285
+    second: Frostwolf-hurt_and_death-v1_6
+  - first:
+      213: 943169817388388930
+    second: Frostwolf-hurt_and_death-v1_7
+  - first:
+      213: -862147608879434245
+    second: Frostwolf-hurt_and_death-v1_8
+  - first:
+      213: 2260177045080026488
+    second: Frostwolf-hurt_and_death-v1_9
+  - first:
+      213: -538704068582570735
+    second: Frostwolf-hurt_and_death-v1_10
+  - first:
+      213: 5114337317073993915
+    second: Frostwolf-hurt_and_death-v1_11
+  - first:
+      213: -8649588209341203329
+    second: Frostwolf-hurt_and_death-v1_12
+  - first:
+      213: -6601436697037994520
+    second: Frostwolf-hurt_and_death-v1_13
+  - first:
+      213: -6763019887902497448
+    second: Frostwolf-hurt_and_death-v1_14
+  - first:
+      213: -8152249986115863863
+    second: Frostwolf-hurt_and_death-v1_15
+  - first:
+      213: -4844254196821120224
+    second: Frostwolf-hurt_and_death-v1_16
+  - first:
+      213: 5152732973534072220
+    second: Frostwolf-hurt_and_death-v1_17
+  - first:
+      213: -5765959314955037518
+    second: Frostwolf-hurt_and_death-v1_18
+  - first:
+      213: 557934379152527942
+    second: Frostwolf-hurt_and_death-v1_19
+  - first:
+      213: 1113380447235265628
+    second: Frostwolf-hurt_and_death-v1_20
+  - first:
+      213: 1281938343500570841
+    second: Frostwolf-hurt_and_death-v1_21
+  - first:
+      213: 5857481375550906003
+    second: Frostwolf-hurt_and_death-v1_22
+  - first:
+      213: -3583090141349336991
+    second: Frostwolf-hurt_and_death-v1_23
+  - first:
+      213: 1900228316055198343
+    second: Frostwolf-hurt_and_death-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 1091
+        width: 197
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a86d49a565dc170800000000000000
+      internalID: 8200305443555674724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 1091
+        width: 197
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde09092386fd4060800000000000000
+      internalID: 6939473644037410524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1091
+        width: 197
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda764dd668a4f340800000000000000
+      internalID: 4896723854611086047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_3
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 1092
+        width: 196
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831d7def77386ae20800000000000000
+      internalID: 3361518723278557496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 1093
+        width: 196
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedc25299edeee280800000000000000
+      internalID: -9012004216883720725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_5
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 837
+        width: 198
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5410a8eb51b61a0800000000000000
+      internalID: -6815329702991804992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_6
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 834
+        width: 184
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc7f3fb3f4b08ef0800000000000000
+      internalID: -107887432078230285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_7
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 835
+        width: 169
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2421e48a3ffc61d00800000000000000
+      internalID: 943169817388388930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_8
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 834
+        width: 167
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5f9cc41590904f0800000000000000
+      internalID: -862147608879434245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 834
+        width: 175
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dac7d2c03cd5f10800000000000000
+      internalID: 2260177045080026488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 180
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1150419f0832688f0800000000000000
+      internalID: -538704068582570735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 578
+        width: 186
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb048b561b6c9f640800000000000000
+      internalID: 5114337317073993915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_12
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 582
+        width: 182
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c7fc0e95d76f780800000000000000
+      internalID: -8649588209341203329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath1
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 581
+        width: 187
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e582d9cc4cf264a0800000000000000
+      internalID: -6601436697037994520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-hurt_and_death-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 580
+        width: 189
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8556ba47e3de422a0800000000000000
+      internalID: -6763019887902497448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 325
+        width: 186
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca716184d36dde80800000000000000
+      internalID: -8152249986115863863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath3
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 319
+        width: 217
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b28c45970c5ccb0800000000000000
+      internalID: -4844254196821120224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath4
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 321
+        width: 213
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dc0fdc65f228740800000000000000
+      internalID: 5152732973534072220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath5
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 321
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b410ca6d823bffa0800000000000000
+      internalID: -5765959314955037518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath6
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 320
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6425d5d9c5e2eb700800000000000000
+      internalID: 557934379152527942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 64
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54d2592e95837f00800000000000000
+      internalID: 1113380447235265628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath8
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 65
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0ed44a12c5ac110800000000000000
+      internalID: 1281938343500570841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath9
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 65
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e9d2cd644f94150800000000000000
+      internalID: 5857481375550906003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath10
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 65
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1682bae108e464ec0800000000000000
+      internalID: -3583090141349336991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolfdeath11
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 65
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78adb9ae597fe5a10800000000000000
+      internalID: 1900228316055198343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1498e0e3498f39b448a7004ea7cf21fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frostwolf-hurt_and_death-v1_0: 8200305443555674724
+      Frostwolf-hurt_and_death-v1_1: 6939473644037410524
+      Frostwolf-hurt_and_death-v1_10: -538704068582570735
+      Frostwolf-hurt_and_death-v1_11: 5114337317073993915
+      Frostwolf-hurt_and_death-v1_12: -8649588209341203329
+      Frostwolf-hurt_and_death-v1_14: -6763019887902497448
+      Frostwolf-hurt_and_death-v1_2: 4896723854611086047
+      Frostwolf-hurt_and_death-v1_3: 3361518723278557496
+      Frostwolf-hurt_and_death-v1_4: -9012004216883720725
+      Frostwolf-hurt_and_death-v1_5: -6815329702991804992
+      Frostwolf-hurt_and_death-v1_6: -107887432078230285
+      Frostwolf-hurt_and_death-v1_7: 943169817388388930
+      Frostwolf-hurt_and_death-v1_8: -862147608879434245
+      Frostwolf-hurt_and_death-v1_9: 2260177045080026488
+      Frostwolfdeath1: -6601436697037994520
+      Frostwolfdeath10: -3583090141349336991
+      Frostwolfdeath11: 1900228316055198343
+      Frostwolfdeath2: -8152249986115863863
+      Frostwolfdeath3: -4844254196821120224
+      Frostwolfdeath4: 5152732973534072220
+      Frostwolfdeath5: -5765959314955037518
+      Frostwolfdeath6: 557934379152527942
+      Frostwolfdeath7: 1113380447235265628
+      Frostwolfdeath8: 1281938343500570841
+      Frostwolfdeath9: 5857481375550906003
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

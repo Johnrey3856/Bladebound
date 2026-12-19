@@ -1,0 +1,1075 @@
+fileFormatVersion: 2
+guid: 957278d581074514c8e7c9b15fd81a41
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5858705594654764338
+    second: ignivar-hurt_and_death_0
+  - first:
+      213: -5430045078547045094
+    second: ignivar-hurt_and_death_1
+  - first:
+      213: 7659701905763157582
+    second: ignivar-hurt_and_death_2
+  - first:
+      213: 8392878076700073915
+    second: ignivar-hurt_and_death_3
+  - first:
+      213: -4574165275926751640
+    second: ignivar-hurt_and_death_4
+  - first:
+      213: 8658335493159697432
+    second: ignivar-hurt_and_death_5
+  - first:
+      213: 8077587613668626477
+    second: ignivar-hurt_and_death_6
+  - first:
+      213: -6849933522754842899
+    second: ignivar-hurt_and_death_7
+  - first:
+      213: -9735535712878691
+    second: ignivar-hurt_and_death_8
+  - first:
+      213: 5329201783005084811
+    second: ignivar-hurt_and_death_9
+  - first:
+      213: -4615205341508061836
+    second: ignivar-hurt_and_death_10
+  - first:
+      213: -8814966420478179662
+    second: ignivar-hurt_and_death_11
+  - first:
+      213: -6782789553853261339
+    second: ignivar-hurt_and_death_12
+  - first:
+      213: 4781176658062398778
+    second: ignivar-hurt_and_death_13
+  - first:
+      213: -807986540982149146
+    second: ignivar-hurt_and_death_14
+  - first:
+      213: -7731645044939399789
+    second: ignivar-hurt_and_death_15
+  - first:
+      213: 680363370845690188
+    second: ignivar-hurt_and_death_16
+  - first:
+      213: 5778724531510633991
+    second: ignivar-hurt_and_death_17
+  - first:
+      213: 1287636092660396735
+    second: ignivar-hurt_and_death_18
+  - first:
+      213: -5291364450386061399
+    second: ignivar-hurt_and_death_19
+  - first:
+      213: 4141196274689143722
+    second: ignivar-hurt_and_death_20
+  - first:
+      213: -6452170593064132617
+    second: ignivar-hurt_and_death_21
+  - first:
+      213: 6342612134392274708
+    second: ignivar-hurt_and_death_22
+  - first:
+      213: 1163303850386944037
+    second: ignivar-hurt_and_death_23
+  - first:
+      213: -6743181811738996426
+    second: ignivar-hurt_and_death_24
+  - first:
+      213: -1762549406970825361
+    second: ignivar-hurt_and_death_25
+  - first:
+      213: 4472096438670263559
+    second: ignivar-hurt_and_death_26
+  - first:
+      213: -6527144220164872444
+    second: ignivar-hurt_and_death_27
+  - first:
+      213: -8569671857306296820
+    second: ignivar-hurt_and_death_28
+  - first:
+      213: 8438584170439222496
+    second: ignivar-hurt_and_death_29
+  - first:
+      213: -6214002307151597668
+    second: ignivar-hurt_and_death_30
+  - first:
+      213: -840542210190062606
+    second: ignivar-hurt_and_death_31
+  - first:
+      213: -1952719959530651930
+    second: ignivar-hurt_and_death_32
+  - first:
+      213: -5628147284227088218
+    second: ignivar-hurt_and_death_33
+  - first:
+      213: 7518503907675821309
+    second: ignivar-hurt_and_death_34
+  - first:
+      213: -790122484841415464
+    second: ignivar-hurt_and_death_35
+  - first:
+      213: 3246888636424591285
+    second: ignivar-hurt_and_death_36
+  - first:
+      213: -502318819535433167
+    second: ignivar-hurt_and_death_37
+  - first:
+      213: 7144898671776463497
+    second: ignivar-hurt_and_death_38
+  - first:
+      213: -3502145437542003196
+    second: ignivar-hurt_and_death_39
+  - first:
+      213: 7741859605018302120
+    second: ignivar-hurt_and_death_40
+  - first:
+      213: -543722617197739451
+    second: ignivar-hurt_and_death_41
+  - first:
+      213: -4450858341836952891
+    second: ignivar-hurt_and_death_42
+  - first:
+      213: -3137139457922194918
+    second: ignivar-hurt_and_death_43
+  - first:
+      213: -7981315188753873935
+    second: ignivar-hurt_and_death_44
+  - first:
+      213: -2000345814647516034
+    second: ignivar-hurt_and_death_45
+  - first:
+      213: -2552393677881877442
+    second: ignivar-hurt_and_death_46
+  - first:
+      213: -6631573020250973700
+    second: ignivar-hurt_and_death_47
+  - first:
+      213: -3106347327293329935
+    second: ignivar-hurt_and_death_48
+  - first:
+      213: 153950587020616023
+    second: ignivar-hurt_and_death_49
+  - first:
+      213: 7041198966095545434
+    second: ignivar-hurt_and_death_50
+  - first:
+      213: -912291367716155892
+    second: ignivar-hurt_and_death_51
+  - first:
+      213: 6999243201175338123
+    second: ignivar-hurt_and_death_52
+  - first:
+      213: -1665682081648872093
+    second: ignivar-hurt_and_death_53
+  - first:
+      213: -9075767179698286235
+    second: ignivar-hurt_and_death_54
+  - first:
+      213: 847232549437906739
+    second: ignivar-hurt_and_death_55
+  - first:
+      213: -8066649653831495096
+    second: ignivar-hurt_and_death_56
+  - first:
+      213: -1632878106932958849
+    second: ignivar-hurt_and_death_57
+  - first:
+      213: -4097328842895241628
+    second: ignivar-hurt_and_death_58
+  - first:
+      213: 1677910551426980537
+    second: ignivar-hurt_and_death_59
+  - first:
+      213: 1183714631035210682
+    second: ignivar-hurt_and_death_60
+  - first:
+      213: 5122113365548909242
+    second: ignivar-hurt_and_death_61
+  - first:
+      213: -5775579350653778664
+    second: ignivar-hurt_and_death_62
+  - first:
+      213: 1637906210381998557
+    second: ignivar-hurt_and_death_63
+  - first:
+      213: -205771557395240343
+    second: ignivar-hurt_and_death_64
+  - first:
+      213: 278503670387408714
+    second: ignivar-hurt_and_death_65
+  - first:
+      213: 4751830084990983758
+    second: ignivar-hurt_and_death_66
+  - first:
+      213: -7270505977717047988
+    second: ignivar-hurt_and_death_67
+  - first:
+      213: 5417411879201083901
+    second: ignivar-hurt_and_death_68
+  - first:
+      213: 6411001624263030862
+    second: ignivar-hurt_and_death_69
+  - first:
+      213: -1027199593610369859
+    second: ignivar-hurt_and_death_70
+  - first:
+      213: -4145710527129634568
+    second: ignivar-hurt_and_death_71
+  - first:
+      213: -2472623725694673326
+    second: ignivar-hurt_and_death_72
+  - first:
+      213: 5332778518241888745
+    second: ignivar-hurt_and_death_73
+  - first:
+      213: 136707344152669874
+    second: ignivar-hurt_and_death_74
+  - first:
+      213: -8357996562825810799
+    second: ignivar-hurt_and_death_75
+  - first:
+      213: -6983974826241663148
+    second: ignivar-hurt_and_death_76
+  - first:
+      213: 1297608295789023691
+    second: ignivar-hurt_and_death_77
+  - first:
+      213: 3029292492431002678
+    second: ignivar-hurt_and_death_78
+  - first:
+      213: -7423328620999394175
+    second: ignivar-hurt_and_death_79
+  - first:
+      213: -2585343489565938997
+    second: ignivar-hurt_and_death_80
+  - first:
+      213: 8528407322669213967
+    second: ignivar-hurt_and_death_81
+  - first:
+      213: 3465988200522032060
+    second: ignivar-hurt_and_death_82
+  - first:
+      213: -13046531173003619
+    second: ignivar-hurt_and_death_83
+  - first:
+      213: -1824308171577603880
+    second: ignivar-hurt_and_death_84
+  - first:
+      213: 937561894633762960
+    second: ignivar-hurt_and_death_85
+  - first:
+      213: -3169527493816488548
+    second: ignivar-hurt_and_death_86
+  - first:
+      213: 2105788645963324194
+    second: ignivar-hurt_and_death_87
+  - first:
+      213: -5285007949693676551
+    second: ignivar-hurt_and_death_88
+  - first:
+      213: 2294857886904611778
+    second: ignivar-hurt_and_death_89
+  - first:
+      213: -939178477119705528
+    second: ignivar-hurt_and_death_90
+  - first:
+      213: -5164667830591660366
+    second: ignivar-hurt_and_death_91
+  - first:
+      213: 8207423149165618368
+    second: ignivar-hurt_and_death_92
+  - first:
+      213: 4044150383475235847
+    second: ignivar-hurt_and_death_93
+  - first:
+      213: -5526593369883390925
+    second: ignivar-hurt_and_death_94
+  - first:
+      213: -3798617276984127082
+    second: ignivar-hurt_and_death_95
+  - first:
+      213: -5627274017150639605
+    second: ignivar-hurt_and_death_96
+  - first:
+      213: 8679041842260871766
+    second: ignivar-hurt_and_death_97
+  - first:
+      213: -6319578104158694691
+    second: ignivar-hurt_and_death_98
+  - first:
+      213: -7045838758121084400
+    second: ignivar-hurt_and_death_99
+  - first:
+      213: -9217395184634734591
+    second: ignivar-hurt_and_death_100
+  - first:
+      213: 2320762293753100273
+    second: ignivar-hurt_and_death_101
+  - first:
+      213: -7722742329664323721
+    second: ignivar-hurt_and_death_102
+  - first:
+      213: -6420547509781524577
+    second: ignivar-hurt_and_death_103
+  - first:
+      213: -1900027044528299689
+    second: ignivar-hurt_and_death_104
+  - first:
+      213: 8966639255393336770
+    second: ignivar-hurt_and_death_105
+  - first:
+      213: 2173335275164364890
+    second: ignivar-hurt_and_death_106
+  - first:
+      213: -6568569526915945596
+    second: ignivar-hurt_and_death_107
+  - first:
+      213: 6646294476909864233
+    second: ignivar-hurt_and_death_108
+  - first:
+      213: -4547405343711478436
+    second: ignivar-hurt_and_death_109
+  - first:
+      213: -2495622057778039974
+    second: ignivar-hurt_and_death_110
+  - first:
+      213: 1809526118470522783
+    second: ignivar-hurt_and_death_111
+  - first:
+      213: -8294463705250117278
+    second: ignivar-hurt_and_death_112
+  - first:
+      213: -7509866978852052044
+    second: ignivar-hurt_and_death_113
+  - first:
+      213: -1273614281694287829
+    second: ignivar-hurt_and_death_114
+  - first:
+      213: 9049948180818227832
+    second: ignivar-hurt_and_death_115
+  - first:
+      213: -5727784382409456857
+    second: ignivar-hurt_and_death_116
+  - first:
+      213: -553411686213479237
+    second: ignivar-hurt_and_death_117
+  - first:
+      213: 8698272109467342897
+    second: ignivar-hurt_and_death_118
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ign_hurtdeath_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc09f4f482815c4c9a1a6b9acbc286f
+      internalID: 1237060005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b36683889c130c46a327d71034fc7d5
+      internalID: -1921962978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b3a4db7e4607fb41875beaab6773fc7
+      internalID: 1656075000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26e3388457dd9e49ac473ce80069aaa
+      internalID: -1155661597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11e5856c96ec5bb4dbd39038b08b37a8
+      internalID: 628178382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e862a470b212e724faaffeeabdf5a2eb
+      internalID: -741823099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47100c018c6b404eb907bddc4616882
+      internalID: -552211176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8032c8e9c29b9eb44a8fc934b33fc4fc
+      internalID: -573035861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3c6260c5829d74981924b892bdc9d0
+      internalID: 1489462234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afa6cd6c9ce78484099cbb86ed157c62
+      internalID: -365601475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590d19eecd4eb3742b42a25a9567d356
+      internalID: 1813130054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6513d7615d6e74f42b50bef1ed07a1c6
+      internalID: 885851207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8673f479a9b4af949a40db8a982b141e
+      internalID: -1420703186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf2545c942fc4b49a9fd059ea56ace4
+      internalID: -671348320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00cc9ef3739f454479cf8b5d6be75f85
+      internalID: -1955927654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88a6cc6385bb464589e9aa4b3e5988b
+      internalID: 1710572030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0620034ea882c4848be6a1e4d3cadb2b
+      internalID: 1372328495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f6bb5dcc7f2dec4b9f15bfe4234ac31
+      internalID: 1945582626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86dcc708473a281499e442e7d4939274
+      internalID: -782087588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c55d2aa768ac514fb33e5cbfb5bedfa
+      internalID: 1631636270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f774b84338244349bf5b9cb0d3a4dd2
+      internalID: -1770877653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916810e4fd51dd44ab320f79fc1b1ce3
+      internalID: -135883769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b33a3a76f729a774386f39f796eb3c7f
+      internalID: -1381456050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23ade055516e5442b2c18cbdc2aa1e4
+      internalID: -353514741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_hurtdeath_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.44921875, y: 0.08203125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90e2beb73a198a4e9180d90c931eb51
+      internalID: -2138648876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 613286f7e36ec3f408f16c1e81814de3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ign_hurtdeath_00: 1237060005
+      ign_hurtdeath_01: -1921962978
+      ign_hurtdeath_02: 1656075000
+      ign_hurtdeath_03: -1155661597
+      ign_hurtdeath_04: 628178382
+      ign_hurtdeath_05: -741823099
+      ign_hurtdeath_06: -552211176
+      ign_hurtdeath_07: -573035861
+      ign_hurtdeath_08: 1489462234
+      ign_hurtdeath_09: -365601475
+      ign_hurtdeath_10: 1813130054
+      ign_hurtdeath_11: 885851207
+      ign_hurtdeath_12: -1420703186
+      ign_hurtdeath_13: -671348320
+      ign_hurtdeath_14: -1955927654
+      ign_hurtdeath_15: 1710572030
+      ign_hurtdeath_16: 1372328495
+      ign_hurtdeath_17: 1945582626
+      ign_hurtdeath_18: -782087588
+      ign_hurtdeath_19: 1631636270
+      ign_hurtdeath_20: -1770877653
+      ign_hurtdeath_21: -135883769
+      ign_hurtdeath_22: -1381456050
+      ign_hurtdeath_23: -353514741
+      ign_hurtdeath_24: -2138648876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

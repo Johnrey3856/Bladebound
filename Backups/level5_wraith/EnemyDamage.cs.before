@@ -1,0 +1,144 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+// =============================================================
+// ENEMY DAMAGE  (shared by the sword slash and the special attack)
+//
+// Knows how to hurt every enemy type in the game. If you add a new
+// kind of enemy, add it HERE once and every player attack can hit it.
+// =============================================================
+
+public static class EnemyDamage
+{
+    // Enemies often carry extra trigger colliders (detection circles, attack
+    // hitboxes). Those must not count as the enemy's body, otherwise an attack
+    // could hit a boss from across the room. If the enemy has a solid
+    // collider, its triggers are ignored.
+    public static bool IsIgnoredTrigger(Collider2D col)
+    {
+        if (!col.isTrigger)
+            return false;
+
+        Rigidbody2D body = col.attachedRigidbody;
+
+        if (body == null)
+            return false;
+
+        Collider2D[] attached = new Collider2D[body.attachedColliderCount];
+        body.GetAttachedColliders(attached);
+
+        for (int i = 0; i < attached.Length; i++)
+        {
+            if (attached[i] != null && !attached[i].isTrigger)
+                return true;
+        }
+
+        return false;
+    }
+
+    // Damages the enemy that owns this collider.
+    // Returns true if it IS a known enemy (even if it was already hit before,
+    // so "alreadyHit" makes sure each enemy is damaged only once per attack).
+    public static bool TryDamage(
+        Collider2D col,
+        int damage,
+        Vector2 hitDirection,
+        HashSet<Component> alreadyHit,
+        string source)
+    {
+        SlimeHealth slime = col.GetComponentInParent<SlimeHealth>();
+        if (slime != null)
+        {
+            if (alreadyHit.Add(slime))
+            {
+                slime.TakeDamage(damage);
+                Log(source, "SLIME", damage);
+            }
+            return true;
+        }
+
+        SkeletonHealth skeleton = col.GetComponentInParent<SkeletonHealth>();
+        if (skeleton != null)
+        {
+            if (alreadyHit.Add(skeleton))
+            {
+                skeleton.TakeDamage(damage);
+                Log(source, "SKELETON", damage);
+            }
+            return true;
+        }
+
+        GhostHealth ghost = col.GetComponentInParent<GhostHealth>();
+        if (ghost != null)
+        {
+            if (alreadyHit.Add(ghost))
+            {
+                ghost.TakeDamage(damage);
+                Log(source, "GHOST", damage);
+            }
+            return true;
+        }
+
+        SpiderHealth spider = col.GetComponentInParent<SpiderHealth>();
+        if (spider != null)
+        {
+            if (alreadyHit.Add(spider))
+            {
+                spider.TakeDamage(damage, hitDirection);
+                Log(source, "SPIDER", damage);
+            }
+            return true;
+        }
+
+        GoblinHealth goblin = col.GetComponentInParent<GoblinHealth>();
+        if (goblin != null)
+        {
+            if (alreadyHit.Add(goblin))
+            {
+                goblin.TakeDamage(damage, hitDirection);
+                Log(source, "GOBLIN", damage);
+            }
+            return true;
+        }
+
+        FrostWolfAI wolf = col.GetComponentInParent<FrostWolfAI>();
+        if (wolf != null)
+        {
+            if (alreadyHit.Add(wolf))
+            {
+                wolf.TakeDamage(damage);
+                Log(source, "FROST WOLF", damage);
+            }
+            return true;
+        }
+
+        FrostWitchAI witch = col.GetComponentInParent<FrostWitchAI>();
+        if (witch != null)
+        {
+            if (alreadyHit.Add(witch))
+            {
+                witch.TakeDamage(damage);
+                Log(source, "FROST WITCH", damage);
+            }
+            return true;
+        }
+
+        FrostFangAI fang = col.GetComponentInParent<FrostFangAI>();
+        if (fang != null)
+        {
+            if (alreadyHit.Add(fang))
+            {
+                fang.TakeDamage((float)damage);
+                Log(source, "FROST FANG", damage);
+            }
+            return true;
+        }
+
+        return false;
+    }
+
+    private static void Log(string source, string enemy, int damage)
+    {
+        Debug.Log(source + " HIT " + enemy + " FOR " + damage + " DAMAGE!");
+    }
+}

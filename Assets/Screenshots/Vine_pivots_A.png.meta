@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: f785737d01f4d394189678e848185598
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3767734484845467804
+    second: Vine_pivots_A_0
+  - first:
+      213: 4303007119895629103
+    second: Vine_pivots_A_1
+  - first:
+      213: -160345360636347702
+    second: Vine_pivots_A_2
+  - first:
+      213: 5528712024820794196
+    second: Vine_pivots_A_3
+  - first:
+      213: 7930916241673237096
+    second: Vine_pivots_A_4
+  - first:
+      213: -8951075839199303830
+    second: Vine_pivots_A_5
+  - first:
+      213: 3522779104488337708
+    second: Vine_pivots_A_6
+  - first:
+      213: 2612959593782003199
+    second: Vine_pivots_A_7
+  - first:
+      213: 8646876320868994292
+    second: Vine_pivots_A_8
+  - first:
+      213: 6097574079652861658
+    second: Vine_pivots_A_9
+  - first:
+      213: -3213354561083247931
+    second: Vine_pivots_A_10
+  - first:
+      213: -8199552287357603530
+    second: Vine_pivots_A_11
+  - first:
+      213: 8947332781599430267
+    second: Vine_pivots_A_12
+  - first:
+      213: -7494696791386552723
+    second: Vine_pivots_A_13
+  - first:
+      213: -7377362342438537520
+    second: Vine_pivots_A_14
+  - first:
+      213: -4869488725319066842
+    second: Vine_pivots_A_15
+  - first:
+      213: -418959429940719163
+    second: Vine_pivots_A_16
+  - first:
+      213: -8684234132070711357
+    second: Vine_pivots_A_17
+  - first:
+      213: -8259187779573172380
+    second: Vine_pivots_A_18
+  - first:
+      213: 929262879306624815
+    second: Vine_pivots_A_19
+  - first:
+      213: -5598675642803165869
+    second: Vine_pivots_A_20
+  - first:
+      213: -7560515241611693625
+    second: Vine_pivots_A_21
+  - first:
+      213: 8617190042723382080
+    second: Vine_pivots_A_22
+  - first:
+      213: 870347201852727400
+    second: Vine_pivots_A_23
+  - first:
+      213: 2566639488713916110
+    second: Vine_pivots_A_24
+  - first:
+      213: -6411693644880547355
+    second: Vine_pivots_A_25
+  - first:
+      213: 8578669089782908984
+    second: Vine_pivots_A_26
+  - first:
+      213: 6717408147745265431
+    second: Vine_pivots_A_27
+  - first:
+      213: -1576682287835521549
+    second: Vine_pivots_A_28
+  - first:
+      213: 2858274516631992561
+    second: Vine_pivots_A_29
+  - first:
+      213: 6953324959225225497
+    second: Vine_pivots_A_30
+  - first:
+      213: 9189760197503129754
+    second: Vine_pivots_A_31
+  - first:
+      213: -4482113219578746940
+    second: Vine_pivots_A_32
+  - first:
+      213: 3525487375316545141
+    second: Vine_pivots_A_33
+  - first:
+      213: 8327969046953785041
+    second: Vine_pivots_A_34
+  - first:
+      213: 6318411047690184473
+    second: Vine_pivots_A_35
+  - first:
+      213: -1177637390553338839
+    second: Vine_pivots_A_36
+  - first:
+      213: 3343869651171973083
+    second: Vine_pivots_A_37
+  - first:
+      213: -8379397775766389313
+    second: Vine_pivots_A_38
+  - first:
+      213: -1851397426186685881
+    second: Vine_pivots_A_39
+  - first:
+      213: 4292731477231052540
+    second: Vine_pivots_A_40
+  - first:
+      213: 3323401042160017548
+    second: Vine_pivots_A_41
+  - first:
+      213: -8448840585168872771
+    second: Vine_pivots_A_42
+  - first:
+      213: 1935089796460358822
+    second: Vine_pivots_A_43
+  - first:
+      213: 120152187715749156
+    second: Vine_pivots_A_44
+  - first:
+      213: 467956920989727724
+    second: Vine_pivots_A_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vine_pivots_A_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 369
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467ebc6c27156bbc0800000000000000
+      internalID: -3767734484845467804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 369
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d0b5f5d2a57bb30800000000000000
+      internalID: 4303007119895629103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 369
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca73e97eb656cdf0800000000000000
+      internalID: -160345360636347702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_3
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 369
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453cfd05b4ee9bc40800000000000000
+      internalID: 5528712024820794196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_4
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 330
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8623f405d46401e60800000000000000
+      internalID: 7930916241673237096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_5
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 330
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67a1f6f2f367c380800000000000000
+      internalID: -8951075839199303830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_6
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 330
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2132395eec63e030800000000000000
+      internalID: 3522779104488337708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_7
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 330
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff543df08e8134420800000000000000
+      internalID: 2612959593782003199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_8
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 330
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fc02226330eff770800000000000000
+      internalID: 8646876320868994292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_9
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 330
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad69651b15fee9450800000000000000
+      internalID: 6097574079652861658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 287
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c270414d0fd763d0800000000000000
+      internalID: -3213354561083247931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_11
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 287
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631fec243a6553e80800000000000000
+      internalID: -8199552287357603530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_12
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 287
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76117682cf4b2c70800000000000000
+      internalID: 8947332781599430267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 287
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6605221afc7df790800000000000000
+      internalID: -7494696791386552723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_14
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 248
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d67b9759085e9990800000000000000
+      internalID: -7377362342438537520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_15
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 248
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b5691ddc91c6cb0800000000000000
+      internalID: -4869488725319066842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_16
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 248
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c155134e9e8f2af0800000000000000
+      internalID: -418959429940719163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_17
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 248
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf3a9361176b7780800000000000000
+      internalID: -8684234132070711357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_18
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 248
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4673b493978716d80800000000000000
+      internalID: -8259187779573172380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_19
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 205
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f27005aa765ec00800000000000000
+      internalID: 929262879306624815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_20
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 205
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355e51a7a228d42b0800000000000000
+      internalID: -5598675642803165869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_21
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 205
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c1fec0f177a31790800000000000000
+      internalID: -7560515241611693625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_22
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 165
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0437f8220b8669770800000000000000
+      internalID: 8617190042723382080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_23
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 165
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860efa53b28141c00800000000000000
+      internalID: 870347201852727400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_24
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 165
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ece784f24098e9320800000000000000
+      internalID: 2566639488713916110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_25
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 165
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1f340c9961507a0800000000000000
+      internalID: -6411693644880547355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838422ed51e8d0770800000000000000
+      internalID: 8578669089782908984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_27
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 123
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717dba9be17093d50800000000000000
+      internalID: 6717408147745265431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_28
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 123
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdd9e510df7e1ae0800000000000000
+      internalID: -1576682287835521549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_29
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 123
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8b6627781aaa720800000000000000
+      internalID: 2858274516631992561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_30
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 123
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9112a7ac53c2f7060800000000000000
+      internalID: 6953324959225225497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_31
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 83
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98923fc536988f70800000000000000
+      internalID: 9189760197503129754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_32
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 83
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c72de726c55cc1c0800000000000000
+      internalID: -4482113219578746940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_33
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 83
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57eedd9c61c0de030800000000000000
+      internalID: 3525487375316545141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_34
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 83
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6f02889b3e29370800000000000000
+      internalID: 8327969046953785041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_35
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 83
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9172a7a1f518fa750800000000000000
+      internalID: 6318411047690184473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_36
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 41
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ca9dd580138afe0800000000000000
+      internalID: -1177637390553338839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_37
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 41
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7905d2bbfc76e20800000000000000
+      internalID: 3343869651171973083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_38
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 40
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdfebf6e1666bb80800000000000000
+      internalID: -8379397775766389313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_39
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 35
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742f11a99d38e46e0800000000000000
+      internalID: -1851397426186685881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_40
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6ae70e888d29b30800000000000000
+      internalID: 4292731477231052540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_41
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c806c14c3a71f1e20800000000000000
+      internalID: 3323401042160017548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_42
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 0
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dba1b1d6040bfba80800000000000000
+      internalID: -8448840585168872771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_43
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 0
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aca086dae1dada10800000000000000
+      internalID: 1935089796460358822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_44
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 0
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42588c337cddaa100800000000000000
+      internalID: 120152187715749156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_pivots_A_45
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 0
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb37cd17548e7600800000000000000
+      internalID: 467956920989727724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vine_pivots_A_0: -3767734484845467804
+      Vine_pivots_A_1: 4303007119895629103
+      Vine_pivots_A_10: -3213354561083247931
+      Vine_pivots_A_11: -8199552287357603530
+      Vine_pivots_A_12: 8947332781599430267
+      Vine_pivots_A_13: -7494696791386552723
+      Vine_pivots_A_14: -7377362342438537520
+      Vine_pivots_A_15: -4869488725319066842
+      Vine_pivots_A_16: -418959429940719163
+      Vine_pivots_A_17: -8684234132070711357
+      Vine_pivots_A_18: -8259187779573172380
+      Vine_pivots_A_19: 929262879306624815
+      Vine_pivots_A_2: -160345360636347702
+      Vine_pivots_A_20: -5598675642803165869
+      Vine_pivots_A_21: -7560515241611693625
+      Vine_pivots_A_22: 8617190042723382080
+      Vine_pivots_A_23: 870347201852727400
+      Vine_pivots_A_24: 2566639488713916110
+      Vine_pivots_A_25: -6411693644880547355
+      Vine_pivots_A_26: 8578669089782908984
+      Vine_pivots_A_27: 6717408147745265431
+      Vine_pivots_A_28: -1576682287835521549
+      Vine_pivots_A_29: 2858274516631992561
+      Vine_pivots_A_3: 5528712024820794196
+      Vine_pivots_A_30: 6953324959225225497
+      Vine_pivots_A_31: 9189760197503129754
+      Vine_pivots_A_32: -4482113219578746940
+      Vine_pivots_A_33: 3525487375316545141
+      Vine_pivots_A_34: 8327969046953785041
+      Vine_pivots_A_35: 6318411047690184473
+      Vine_pivots_A_36: -1177637390553338839
+      Vine_pivots_A_37: 3343869651171973083
+      Vine_pivots_A_38: -8379397775766389313
+      Vine_pivots_A_39: -1851397426186685881
+      Vine_pivots_A_4: 7930916241673237096
+      Vine_pivots_A_40: 4292731477231052540
+      Vine_pivots_A_41: 3323401042160017548
+      Vine_pivots_A_42: -8448840585168872771
+      Vine_pivots_A_43: 1935089796460358822
+      Vine_pivots_A_44: 120152187715749156
+      Vine_pivots_A_45: 467956920989727724
+      Vine_pivots_A_5: -8951075839199303830
+      Vine_pivots_A_6: 3522779104488337708
+      Vine_pivots_A_7: 2612959593782003199
+      Vine_pivots_A_8: 8646876320868994292
+      Vine_pivots_A_9: 6097574079652861658
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

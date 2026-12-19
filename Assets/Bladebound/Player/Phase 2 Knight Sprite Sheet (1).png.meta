@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 3a39dc4998eea3345b0cad93a43416a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2205830935160424520
+    second: Phase 2 Knight Sprite Sheet (1)_0
+  - first:
+      213: -664626745902697734
+    second: Phase 2 Knight Sprite Sheet (1)_1
+  - first:
+      213: -1767714965159518286
+    second: Phase 2 Knight Sprite Sheet (1)_2
+  - first:
+      213: -5474373531265168298
+    second: Phase 2 Knight Sprite Sheet (1)_3
+  - first:
+      213: 3266567537164812539
+    second: Phase 2 Knight Sprite Sheet (1)_4
+  - first:
+      213: 2177788178974675493
+    second: Phase 2 Knight Sprite Sheet (1)_5
+  - first:
+      213: -2589130018795642648
+    second: Phase 2 Knight Sprite Sheet (1)_6
+  - first:
+      213: 8801357965262720485
+    second: Phase 2 Knight Sprite Sheet (1)_7
+  - first:
+      213: -1178992780322112601
+    second: Phase 2 Knight Sprite Sheet (1)_8
+  - first:
+      213: -8704685173740808512
+    second: Phase 2 Knight Sprite Sheet (1)_9
+  - first:
+      213: -5657918972554095849
+    second: Phase 2 Knight Sprite Sheet (1)_10
+  - first:
+      213: 6335025224293554640
+    second: Phase 2 Knight Sprite Sheet (1)_11
+  - first:
+      213: -432438847475794220
+    second: Phase 2 Knight Sprite Sheet (1)_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1521
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7f13393705361e0800000000000000
+      internalID: -2205830935160424520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_1
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 837
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2fe36fe75c6c6f0800000000000000
+      internalID: -664626745902697734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 809
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf568dda90d777e0800000000000000
+      internalID: -1767714965159518286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_3
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 819
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65c832d174e1704b0800000000000000
+      internalID: -5474373531265168298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_4
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 819
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf008873edd255d20800000000000000
+      internalID: 3266567537164812539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_5
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 809
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52294d37fce093e10800000000000000
+      internalID: 2177788178974675493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_6
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 784
+        width: 53
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0a26837ff811cd0800000000000000
+      internalID: -2589130018795642648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_7
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 771
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed0a841074b42a70800000000000000
+      internalID: 8801357965262720485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 711
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab7628105063afe0800000000000000
+      internalID: -1178992780322112601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_9
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 367
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6d19134feb23780800000000000000
+      internalID: -8704685173740808512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_10
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 261
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71358f0eba80b71b0800000000000000
+      internalID: -5657918972554095849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_11
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 216
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9182980e78ae750800000000000000
+      internalID: 6335025224293554640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Phase 2 Knight Sprite Sheet (1)_12
+      rect:
+        serializedVersion: 2
+        x: 1486
+        y: 213
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de302dc82baff9f0800000000000000
+      internalID: -432438847475794220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Phase 2 Knight Sprite Sheet (1)_0: -2205830935160424520
+      Phase 2 Knight Sprite Sheet (1)_1: -664626745902697734
+      Phase 2 Knight Sprite Sheet (1)_10: -5657918972554095849
+      Phase 2 Knight Sprite Sheet (1)_11: 6335025224293554640
+      Phase 2 Knight Sprite Sheet (1)_12: -432438847475794220
+      Phase 2 Knight Sprite Sheet (1)_2: -1767714965159518286
+      Phase 2 Knight Sprite Sheet (1)_3: -5474373531265168298
+      Phase 2 Knight Sprite Sheet (1)_4: 3266567537164812539
+      Phase 2 Knight Sprite Sheet (1)_5: 2177788178974675493
+      Phase 2 Knight Sprite Sheet (1)_6: -2589130018795642648
+      Phase 2 Knight Sprite Sheet (1)_7: 8801357965262720485
+      Phase 2 Knight Sprite Sheet (1)_8: -1178992780322112601
+      Phase 2 Knight Sprite Sheet (1)_9: -8704685173740808512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

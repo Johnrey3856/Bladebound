@@ -1,0 +1,655 @@
+fileFormatVersion: 2
+guid: 4f6ee43caa6838f44ab5148fe0f049f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3410680179761147707
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_0
+  - first:
+      213: -1392418282732921925
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_1
+  - first:
+      213: 8225063607489886032
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_2
+  - first:
+      213: -8657841283572614159
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_3
+  - first:
+      213: -8531032985432081807
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_4
+  - first:
+      213: -1160877602987739024
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_5
+  - first:
+      213: 5331566512190835988
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_6
+  - first:
+      213: -5458103414830870235
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_7
+  - first:
+      213: 4953910591035250681
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_8
+  - first:
+      213: 2577842623118598872
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_9
+  - first:
+      213: -6284065839140167797
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_10
+  - first:
+      213: -627466231058204741
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_11
+  - first:
+      213: 4820393079980640455
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_12
+  - first:
+      213: -3128062961654338145
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_13
+  - first:
+      213: 2488146085579297372
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_14
+  - first:
+      213: 3021376684320316418
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_15
+  - first:
+      213: -100986422247795958
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_16
+  - first:
+      213: 8512813882502437958
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_17
+  - first:
+      213: -4652376224716285936
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_18
+  - first:
+      213: -8058195213919822666
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_19
+  - first:
+      213: -2530905772592365871
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_20
+  - first:
+      213: -7348700890914862971
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_21
+  - first:
+      213: 7130446805907356736
+    second: frostwolf-idle,walk,run,hurt,death-trimmed_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: frostwolf-idle1
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 835
+        width: 211
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01fd27274daa0d0800000000000000
+      internalID: -3410680179761147707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-idle2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 835
+        width: 211
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbd1fef2f22dace0800000000000000
+      internalID: -1392418282732921925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-idle3
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 835
+        width: 226
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0577d63d5cb452270800000000000000
+      internalID: 8225063607489886032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-idle4
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 835
+        width: 235
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a3e28f2beab9980800000000000000
+      internalID: -8531032985432081807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-idle5
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 835
+        width: 235
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41dc087be778df940800000000000000
+      internalID: 5331566512190835988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-idle6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 579
+        width: 244
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f793b38f63dfb440800000000000000
+      internalID: 4953910591035250681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk1
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 580
+        width: 204
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f12e8e9638ac8a0800000000000000
+      internalID: -6284065839140167797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 579
+        width: 199
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7f83d89caca47f0800000000000000
+      internalID: -627466231058204741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk3
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 582
+        width: 199
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c84ff977f975e240800000000000000
+      internalID: 4820393079980640455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk4
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 583
+        width: 213
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d698f3f43e694d0800000000000000
+      internalID: -3128062961654338145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk5
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 325
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c529b3c9eaba78220800000000000000
+      internalID: 2488146085579297372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-walk6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 323
+        width: 213
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c5f8126161ee920800000000000000
+      internalID: 3021376684320316418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-run1
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 327
+        width: 213
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0358ce4269399ef0800000000000000
+      internalID: -100986422247795958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-run2
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 325
+        width: 212
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c52919f17932670800000000000000
+      internalID: 8512813882502437958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-run3
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 326
+        width: 226
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018105419707f6fb0800000000000000
+      internalID: -4652376224716285936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-run4
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 67
+        width: 237
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc5e87a52a8b2090800000000000000
+      internalID: -8058195213919822666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-Hurt1
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 68
+        width: 193
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1de75a0fb9a60ecd0800000000000000
+      internalID: -2530905772592365871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-Hurt2
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 66
+        width: 184
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5884c6c897b240a90800000000000000
+      internalID: -7348700890914862971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frostwolf-Hurt3
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 66
+        width: 195
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04c3deb579f64f260800000000000000
+      internalID: 7130446805907356736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: be3b988712340f44bb9b8dbbc6d1099d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      1: -2530905772592365871
+      2: -1392418282732921925
+      frostwolf-Hurt1: -2530905772592365871
+      frostwolf-Hurt2: -7348700890914862971
+      frostwolf-Hurt3: 7130446805907356736
+      frostwolf-idle,walk,run,hurt,death-trimmed_3: -8657841283572614159
+      frostwolf-idle,walk,run,hurt,death-trimmed_5: -1160877602987739024
+      frostwolf-idle,walk,run,hurt,death-trimmed_7: -5458103414830870235
+      frostwolf-idle,walk,run,hurt,death-trimmed_9: 2577842623118598872
+      frostwolf-idle1: -3410680179761147707
+      frostwolf-idle2: -1392418282732921925
+      frostwolf-idle3: 8225063607489886032
+      frostwolf-idle4: -8531032985432081807
+      frostwolf-idle5: 5331566512190835988
+      frostwolf-idle6: 4953910591035250681
+      frostwolf-run1: -100986422247795958
+      frostwolf-run2: 8512813882502437958
+      frostwolf-run3: -4652376224716285936
+      frostwolf-run4: -8058195213919822666
+      frostwolf-walk1: -6284065839140167797
+      frostwolf-walk2: -627466231058204741
+      frostwolf-walk3: 4820393079980640455
+      frostwolf-walk4: -3128062961654338145
+      frostwolf-walk5: 2488146085579297372
+      frostwolf-walk6: 3021376684320316418
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

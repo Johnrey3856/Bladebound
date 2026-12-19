@@ -1,0 +1,3133 @@
+fileFormatVersion: 2
+guid: 86ed39582f680ce4eb1e9886bb5a57e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6708303335699366785
+    second: SpiderWeb_mouth_0
+  - first:
+      213: -2855994741873516847
+    second: SpiderWeb_mouth_1
+  - first:
+      213: -6575831808122018611
+    second: SpiderWeb_mouth_2
+  - first:
+      213: -1420139807585616503
+    second: SpiderWeb_mouth_3
+  - first:
+      213: 5392779306413596416
+    second: SpiderWeb_mouth_4
+  - first:
+      213: -8369439088093954585
+    second: SpiderWeb_mouth_5
+  - first:
+      213: 1791589836903754881
+    second: SpiderWeb_mouth_6
+  - first:
+      213: 1865797569531025923
+    second: SpiderWeb_mouth_7
+  - first:
+      213: 5596636101857875650
+    second: SpiderWeb_mouth_8
+  - first:
+      213: 4717765765805380689
+    second: SpiderWeb_mouth_9
+  - first:
+      213: 4861949199468639919
+    second: SpiderWeb_mouth_10
+  - first:
+      213: -1076264380167110529
+    second: SpiderWeb_mouth_11
+  - first:
+      213: -7362028852558727612
+    second: SpiderWeb_mouth_12
+  - first:
+      213: -8917385205802947838
+    second: SpiderWeb_mouth_13
+  - first:
+      213: -8255826201429474682
+    second: SpiderWeb_mouth_14
+  - first:
+      213: 4570987924916531573
+    second: SpiderWeb_mouth_15
+  - first:
+      213: -459814374165990548
+    second: SpiderWeb_mouth_16
+  - first:
+      213: 1253848883439653306
+    second: SpiderWeb_mouth_17
+  - first:
+      213: 9193249862118659945
+    second: SpiderWeb_mouth_18
+  - first:
+      213: 8363473418922432389
+    second: SpiderWeb_mouth_19
+  - first:
+      213: 2580566846775507119
+    second: SpiderWeb_mouth_20
+  - first:
+      213: 6224374512120882318
+    second: SpiderWeb_mouth_21
+  - first:
+      213: -8742683954797624459
+    second: SpiderWeb_mouth_22
+  - first:
+      213: 2115154583532048022
+    second: SpiderWeb_mouth_23
+  - first:
+      213: -474743282606376803
+    second: SpiderWeb_mouth_24
+  - first:
+      213: -3916116078788276628
+    second: SpiderWeb_mouth_25
+  - first:
+      213: 6465363713131492405
+    second: SpiderWeb_mouth_26
+  - first:
+      213: -6959108963602086737
+    second: SpiderWeb_mouth_27
+  - first:
+      213: -7326592598077539388
+    second: SpiderWeb_mouth_28
+  - first:
+      213: 6763015417349600546
+    second: SpiderWeb_mouth_29
+  - first:
+      213: -6704154830028488318
+    second: SpiderWeb_mouth_30
+  - first:
+      213: 5384853726184721768
+    second: SpiderWeb_mouth_31
+  - first:
+      213: -934286444317896727
+    second: SpiderWeb_mouth_32
+  - first:
+      213: -8169608489561952226
+    second: SpiderWeb_mouth_33
+  - first:
+      213: 50047377147994887
+    second: SpiderWeb_mouth_34
+  - first:
+      213: -417713741793884266
+    second: SpiderWeb_mouth_35
+  - first:
+      213: -2472659025356665930
+    second: SpiderWeb_mouth_36
+  - first:
+      213: -850720322906774210
+    second: SpiderWeb_mouth_37
+  - first:
+      213: -1583783308387961978
+    second: SpiderWeb_mouth_38
+  - first:
+      213: 5032298917146859645
+    second: SpiderWeb_mouth_39
+  - first:
+      213: 8340716049388945516
+    second: SpiderWeb_mouth_40
+  - first:
+      213: 713035883191742621
+    second: SpiderWeb_mouth_41
+  - first:
+      213: 1597689864510796165
+    second: SpiderWeb_mouth_42
+  - first:
+      213: -5738434744671645454
+    second: SpiderWeb_mouth_43
+  - first:
+      213: -8519681102301499869
+    second: SpiderWeb_mouth_44
+  - first:
+      213: 6384025657856158499
+    second: SpiderWeb_mouth_45
+  - first:
+      213: -2271457430110907074
+    second: SpiderWeb_mouth_46
+  - first:
+      213: 3564115626412848044
+    second: SpiderWeb_mouth_47
+  - first:
+      213: 2725085800731010776
+    second: SpiderWeb_mouth_48
+  - first:
+      213: -8845216491935369055
+    second: SpiderWeb_mouth_49
+  - first:
+      213: 8864501901002499059
+    second: SpiderWeb_mouth_50
+  - first:
+      213: 710809727897689937
+    second: SpiderWeb_mouth_51
+  - first:
+      213: 827050933427322422
+    second: SpiderWeb_mouth_52
+  - first:
+      213: -1875209752500938230
+    second: SpiderWeb_mouth_53
+  - first:
+      213: -1656430700434727715
+    second: SpiderWeb_mouth_54
+  - first:
+      213: -608462302976354223
+    second: SpiderWeb_mouth_55
+  - first:
+      213: 3792248529374424139
+    second: SpiderWeb_mouth_56
+  - first:
+      213: 6898031912128341742
+    second: SpiderWeb_mouth_57
+  - first:
+      213: 5046443689903268307
+    second: SpiderWeb_mouth_58
+  - first:
+      213: -4731936423694069255
+    second: SpiderWeb_mouth_59
+  - first:
+      213: -8884360563651685457
+    second: SpiderWeb_mouth_60
+  - first:
+      213: 333294144452720132
+    second: SpiderWeb_mouth_61
+  - first:
+      213: -7970137491091825781
+    second: SpiderWeb_mouth_62
+  - first:
+      213: -728603264562923728
+    second: SpiderWeb_mouth_63
+  - first:
+      213: -3061506379128024626
+    second: SpiderWeb_mouth_64
+  - first:
+      213: -918897245376021840
+    second: SpiderWeb_mouth_65
+  - first:
+      213: -5631362520685483410
+    second: SpiderWeb_mouth_66
+  - first:
+      213: 1953957046834114912
+    second: SpiderWeb_mouth_67
+  - first:
+      213: -7874560318089083590
+    second: SpiderWeb_mouth_68
+  - first:
+      213: 5704527677410607641
+    second: SpiderWeb_mouth_69
+  - first:
+      213: 1094178301569426331
+    second: SpiderWeb_mouth_70
+  - first:
+      213: 9215694322882205726
+    second: SpiderWeb_mouth_71
+  - first:
+      213: -4756294820965009128
+    second: SpiderWeb_mouth_72
+  - first:
+      213: 4450967699687632845
+    second: SpiderWeb_mouth_73
+  - first:
+      213: 4505178986141690814
+    second: SpiderWeb_mouth_74
+  - first:
+      213: 2987841809625608038
+    second: SpiderWeb_mouth_75
+  - first:
+      213: 6942485813534999255
+    second: SpiderWeb_mouth_76
+  - first:
+      213: -2335660003871200219
+    second: SpiderWeb_mouth_77
+  - first:
+      213: -7583446121808046852
+    second: SpiderWeb_mouth_78
+  - first:
+      213: 3766846745490316058
+    second: SpiderWeb_mouth_79
+  - first:
+      213: -3559006407819390234
+    second: SpiderWeb_mouth_80
+  - first:
+      213: 7207010046489828904
+    second: SpiderWeb_mouth_81
+  - first:
+      213: -6380712404612110302
+    second: SpiderWeb_mouth_82
+  - first:
+      213: 6361012870773952056
+    second: SpiderWeb_mouth_83
+  - first:
+      213: -4189238938082019022
+    second: SpiderWeb_mouth_84
+  - first:
+      213: -4834834845901907723
+    second: SpiderWeb_mouth_85
+  - first:
+      213: 5994403490316062773
+    second: SpiderWeb_mouth_86
+  - first:
+      213: -303107234016756296
+    second: SpiderWeb_mouth_87
+  - first:
+      213: 6072352170311276127
+    second: SpiderWeb_mouth_88
+  - first:
+      213: -8143535995519888677
+    second: SpiderWeb_mouth_89
+  - first:
+      213: -525792589961422757
+    second: SpiderWeb_mouth_90
+  - first:
+      213: 7962916314387699590
+    second: SpiderWeb_mouth_91
+  - first:
+      213: -6347347567701501705
+    second: SpiderWeb_mouth_92
+  - first:
+      213: -2112777935143630307
+    second: SpiderWeb_mouth_93
+  - first:
+      213: -3936481278274070487
+    second: SpiderWeb_mouth_94
+  - first:
+      213: 8991279587244207577
+    second: SpiderWeb_mouth_95
+  - first:
+      213: 2884509357102261917
+    second: SpiderWeb_mouth_96
+  - first:
+      213: 1412757398498808073
+    second: SpiderWeb_mouth_97
+  - first:
+      213: -4615028851918042298
+    second: SpiderWeb_mouth_98
+  - first:
+      213: 1296641445878793857
+    second: SpiderWeb_mouth_99
+  - first:
+      213: -682132893765219171
+    second: SpiderWeb_mouth_100
+  - first:
+      213: -3634394473994726680
+    second: SpiderWeb_mouth_101
+  - first:
+      213: 2204037633059125079
+    second: SpiderWeb_mouth_102
+  - first:
+      213: 1064481547123551685
+    second: SpiderWeb_mouth_103
+  - first:
+      213: -908212314428426139
+    second: SpiderWeb_mouth_104
+  - first:
+      213: 5887492435803016341
+    second: SpiderWeb_mouth_105
+  - first:
+      213: -8359835376613828437
+    second: SpiderWeb_mouth_106
+  - first:
+      213: -3623521730615503951
+    second: SpiderWeb_mouth_107
+  - first:
+      213: 4259332453374092700
+    second: SpiderWeb_mouth_108
+  - first:
+      213: 3582313618155175460
+    second: SpiderWeb_mouth_109
+  - first:
+      213: -614258215894959969
+    second: SpiderWeb_mouth_110
+  - first:
+      213: -4990991640982190994
+    second: SpiderWeb_mouth_111
+  - first:
+      213: 1134817219296972519
+    second: SpiderWeb_mouth_112
+  - first:
+      213: 8845442283248536599
+    second: SpiderWeb_mouth_113
+  - first:
+      213: -2207856929448700251
+    second: SpiderWeb_mouth_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 451
+        width: 190
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183cde9775ea81d50800000000000000
+      internalID: 6708303335699366785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_1
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 451
+        width: 188
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dede3af9e77d58d0800000000000000
+      internalID: -2855994741873516847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_2
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 453
+        width: 190
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc42c2e8fc3fdb4a0800000000000000
+      internalID: -6575831808122018611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_3
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 405
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98db7758e56aa4ce0800000000000000
+      internalID: -1420139807585616503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_4
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 404
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f1cdef43007da40800000000000000
+      internalID: 5392779306413596416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 404
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edf3e81e77c9db80800000000000000
+      internalID: -8369439088093954585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_6
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 404
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c29d3e6710dd810800000000000000
+      internalID: 1791589836903754881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_7
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 405
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1faa0105a4e910800000000000000
+      internalID: 1865797569531025923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 405
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c69d54e1ee3bad40800000000000000
+      internalID: 5596636101857875650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_9
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 418
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154145cd7fed87140800000000000000
+      internalID: 4717765765805380689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_10
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6b256890d197340800000000000000
+      internalID: 4861949199468639919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_11
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70cbbf9f375011f0800000000000000
+      internalID: -1076264380167110529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_12
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 405
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4467f09a3c1d4d990800000000000000
+      internalID: -7362028852558727612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_13
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 405
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20baac2d6651f3480800000000000000
+      internalID: -8917385205802947838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_14
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 404
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6820f60afc96d6d80800000000000000
+      internalID: -8255826201429474682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_15
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 405
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571ff31bc496f6f30800000000000000
+      internalID: 4570987924916531573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_16
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 404
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c63b73d43496e99f0800000000000000
+      internalID: -459814374165990548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_17
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1d0739ae0966110800000000000000
+      internalID: 1253848883439653306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_18
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 404
+        width: 49
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967ddfaaa0cf49f70800000000000000
+      internalID: 9193249862118659945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_19
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 404
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5871b4f43c6011470800000000000000
+      internalID: 8363473418922432389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_20
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 404
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8343defd300d320800000000000000
+      internalID: 2580566846775507119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_21
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 405
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84e5fff3ab616650800000000000000
+      internalID: 6224374512120882318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_22
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 405
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573c7ca834fbba680800000000000000
+      internalID: -8742683954797624459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_23
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 418
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e877c13e98a5d10800000000000000
+      internalID: 2115154583532048022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_24
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d987eb0ff7f5969f0800000000000000
+      internalID: -474743282606376803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_25
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 404
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e01a0cc2927a9c0800000000000000
+      internalID: -3916116078788276628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_26
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 405
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53437e8ca0699b950800000000000000
+      internalID: 6465363713131492405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_27
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 405
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4c24fb4474c6f90800000000000000
+      internalID: -6959108963602086737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_28
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 404
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbf49999d6b25a90800000000000000
+      internalID: -7326592598077539388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_29
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 405
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225fc99a0be0bdd50800000000000000
+      internalID: 6763015417349600546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_30
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 404
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281cee4c3be06f2a0800000000000000
+      internalID: -6704154830028488318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_31
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 404
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dcdac0fe7daba40800000000000000
+      internalID: 5384853726184721768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_32
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 404
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef08ffcd6fb803f0800000000000000
+      internalID: -934286444317896727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_33
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 404
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10f4a9fc58bf9e80800000000000000
+      internalID: -8169608489561952226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_34
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 404
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703a8d803ddc1b000800000000000000
+      internalID: 50047377147994887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_35
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 405
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6978392a09bf33af0800000000000000
+      internalID: -417713741793884266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_36
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 405
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbc3f697b95fadd0800000000000000
+      internalID: -2472659025356665930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_37
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 418
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35afe5af52a134f0800000000000000
+      internalID: -850720322906774210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_38
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 404
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683b756e875450ae0800000000000000
+      internalID: -1583783308387961978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_39
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d781f10f33156d540800000000000000
+      internalID: 5032298917146859645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_40
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 405
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c604a305e0d20c370800000000000000
+      internalID: 8340716049388945516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_41
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 404
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9030c1ab5635e900800000000000000
+      internalID: 713035883191742621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_42
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 405
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581786387722c2610800000000000000
+      internalID: 1597689864510796165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_43
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 404
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f05615d00cfc50b0800000000000000
+      internalID: -5738434744671645454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_44
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 404
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ee5b93d2304c980800000000000000
+      internalID: -8519681102301499869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_45
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 404
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bee75038d989850800000000000000
+      internalID: 6384025657856158499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_46
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 405
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3551d380892a70e0800000000000000
+      internalID: -2271457430110907074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_47
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 411
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3b1ca5748467130800000000000000
+      internalID: 3564115626412848044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_48
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6680ff81371d520800000000000000
+      internalID: 2725085800731010776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_49
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 405
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8f3cce67a7f3580800000000000000
+      internalID: -8845216491935369055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_50
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 411
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f367084389050b70800000000000000
+      internalID: 8864501901002499059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_51
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 405
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fdb367ead4dd900800000000000000
+      internalID: 710809727897689937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_52
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 405
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e371a21764a7b00800000000000000
+      internalID: 827050933427322422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_53
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 411
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a55d65aaae9f5e0800000000000000
+      internalID: -1875209752500938230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_54
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 405
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc5989dd0d2309e0800000000000000
+      internalID: -1656430700434727715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_55
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 405
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158d0eb52ce4e87f0800000000000000
+      internalID: -608462302976354223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_56
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 207
+        width: 208
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4c2c5df1f5c0a430800000000000000
+      internalID: 3792248529374424139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_57
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 207
+        width: 206
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e7bb0a7bbabf50800000000000000
+      internalID: 6898031912128341742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_58
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 209
+        width: 207
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d122bb7cc1980640800000000000000
+      internalID: 5046443689903268307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_59
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 161
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f19bfdb4e8c45eb0800000000000000
+      internalID: -4731936423694069255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_60
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 161
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa35d03832964b480800000000000000
+      internalID: -8884360563651685457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_61
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 161
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40672dd224910a400800000000000000
+      internalID: 333294144452720132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_62
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 161
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bd270fd22646190800000000000000
+      internalID: -7970137491091825781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_63
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 161
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0377981f03b73e5f0800000000000000
+      internalID: -728603264562923728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_64
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 161
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec15b723b285385d0800000000000000
+      internalID: -3061506379128024626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_65
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 175
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baf648e2db6f33f0800000000000000
+      internalID: -918897245376021840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_66
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 161
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ae719af9169d1b0800000000000000
+      internalID: -5631362520685483410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_67
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 161
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0613be2e499dd1b10800000000000000
+      internalID: 1953957046834114912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_68
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 161
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35c9e5ac11f7b290800000000000000
+      internalID: -7874560318089083590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_69
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 161
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912817fd2bd8a2f40800000000000000
+      internalID: 5704527677410607641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_70
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 161
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b936cf93e5d4f2f00800000000000000
+      internalID: 1094178301569426331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_71
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 161
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e185af9e829b4ef70800000000000000
+      internalID: 9215694322882205726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_72
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 161
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819b95d6f0f3efdb0800000000000000
+      internalID: -4756294820965009128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_73
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 161
+        width: 49
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf6e966a8305cd30800000000000000
+      internalID: 4450967699687632845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_74
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 161
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebba78e1b6c958e30800000000000000
+      internalID: 4505178986141690814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_75
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 161
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f6bcbab42f67920800000000000000
+      internalID: 2987841809625608038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_76
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 161
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d241f5801aa85060800000000000000
+      internalID: 6942485813534999255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_77
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 161
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c6b21f991169fd0800000000000000
+      internalID: -2335660003871200219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_78
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 175
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf451585eef22c690800000000000000
+      internalID: -7583446121808046852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_79
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 161
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b594c4827864430800000000000000
+      internalID: 3766846745490316058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_80
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 161
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2169c478edb9ec0800000000000000
+      internalID: -3559006407819390234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_81
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 161
+        width: 13
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e92b1f371740460800000000000000
+      internalID: 7207010046489828904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_82
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 161
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228aa2ddfd72377a0800000000000000
+      internalID: -6380712404612110302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_83
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 161
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e4b2ef08bd64850800000000000000
+      internalID: 6361012870773952056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_84
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 161
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239f260a165dcd5c0800000000000000
+      internalID: -4189238938082019022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_85
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 161
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8165ed25737ecb0800000000000000
+      internalID: -4834834845901907723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_86
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 161
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53096a8f636603350800000000000000
+      internalID: 5994403490316062773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_87
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 161
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd749b93952bcbf0800000000000000
+      internalID: -303107234016756296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_88
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 161
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56d97e4024554450800000000000000
+      internalID: 6072352170311276127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_89
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 161
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd21e6b88295cfe80800000000000000
+      internalID: -8143535995519888677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_90
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 161
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5811d9dc6204b8f0800000000000000
+      internalID: -525792589961422757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_91
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 161
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687dd37d236f18e60800000000000000
+      internalID: 7962916314387699590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_92
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 175
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f856315401b9e7a0800000000000000
+      internalID: -6347347567701501705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_93
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 161
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a0b7679a7eda2e0800000000000000
+      internalID: -2112777935143630307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_94
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 161
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9289f7f322fce59c0800000000000000
+      internalID: -3936481278274070487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_95
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 161
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd69e1952177cc70800000000000000
+      internalID: 8991279587244207577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_96
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 161
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96ee5d3af5d70820800000000000000
+      internalID: 2884509357102261917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_97
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 161
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901935b6e5f1b9310800000000000000
+      internalID: 1412757398498808073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_98
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 161
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b0f3de5bf14ffb0800000000000000
+      internalID: -4615028851918042298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_99
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 161
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18687ae66889ef110800000000000000
+      internalID: 1296641445878793857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_100
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 161
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cc3894fb39886f0800000000000000
+      internalID: -682132893765219171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_101
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 161
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e2d6e35b79009dc0800000000000000
+      internalID: -3634394473994726680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_102
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 161
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757f41ebc80569e10800000000000000
+      internalID: 2204037633059125079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_103
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 168
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cde146c35cc5ce00800000000000000
+      internalID: 1064481547123551685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_104
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 168
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568bbd146b16563f0800000000000000
+      internalID: -908212314428426139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_105
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 168
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c86d55d2394b150800000000000000
+      internalID: 5887492435803016341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_106
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 161
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8503c6406ebfb80800000000000000
+      internalID: -8359835376613828437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_107
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b311ca2f2aa6bdc0800000000000000
+      internalID: -3623521730615503951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_108
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95e7a7ac403c1b30800000000000000
+      internalID: 4259332453374092700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_109
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42efe2c714fe6b130800000000000000
+      internalID: 3582313618155175460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_110
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 161
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9837393867b977f0800000000000000
+      internalID: -614258215894959969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_111
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 161
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e640052cb8f6cbab0800000000000000
+      internalID: -4990991640982190994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_112
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 0
+        width: 227
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee41399f3eafbf00800000000000000
+      internalID: 1134817219296972519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_113
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 0
+        width: 226
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ccf3634e251ca70800000000000000
+      internalID: 8845442283248536599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpiderWeb_mouth_114
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 0
+        width: 227
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6535502dd1c51e0800000000000000
+      internalID: -2207856929448700251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpiderWeb_mouth_0: 6708303335699366785
+      SpiderWeb_mouth_1: -2855994741873516847
+      SpiderWeb_mouth_10: 4861949199468639919
+      SpiderWeb_mouth_100: -682132893765219171
+      SpiderWeb_mouth_101: -3634394473994726680
+      SpiderWeb_mouth_102: 2204037633059125079
+      SpiderWeb_mouth_103: 1064481547123551685
+      SpiderWeb_mouth_104: -908212314428426139
+      SpiderWeb_mouth_105: 5887492435803016341
+      SpiderWeb_mouth_106: -8359835376613828437
+      SpiderWeb_mouth_107: -3623521730615503951
+      SpiderWeb_mouth_108: 4259332453374092700
+      SpiderWeb_mouth_109: 3582313618155175460
+      SpiderWeb_mouth_11: -1076264380167110529
+      SpiderWeb_mouth_110: -614258215894959969
+      SpiderWeb_mouth_111: -4990991640982190994
+      SpiderWeb_mouth_112: 1134817219296972519
+      SpiderWeb_mouth_113: 8845442283248536599
+      SpiderWeb_mouth_114: -2207856929448700251
+      SpiderWeb_mouth_12: -7362028852558727612
+      SpiderWeb_mouth_13: -8917385205802947838
+      SpiderWeb_mouth_14: -8255826201429474682
+      SpiderWeb_mouth_15: 4570987924916531573
+      SpiderWeb_mouth_16: -459814374165990548
+      SpiderWeb_mouth_17: 1253848883439653306
+      SpiderWeb_mouth_18: 9193249862118659945
+      SpiderWeb_mouth_19: 8363473418922432389
+      SpiderWeb_mouth_2: -6575831808122018611
+      SpiderWeb_mouth_20: 2580566846775507119
+      SpiderWeb_mouth_21: 6224374512120882318
+      SpiderWeb_mouth_22: -8742683954797624459
+      SpiderWeb_mouth_23: 2115154583532048022
+      SpiderWeb_mouth_24: -474743282606376803
+      SpiderWeb_mouth_25: -3916116078788276628
+      SpiderWeb_mouth_26: 6465363713131492405
+      SpiderWeb_mouth_27: -6959108963602086737
+      SpiderWeb_mouth_28: -7326592598077539388
+      SpiderWeb_mouth_29: 6763015417349600546
+      SpiderWeb_mouth_3: -1420139807585616503
+      SpiderWeb_mouth_30: -6704154830028488318
+      SpiderWeb_mouth_31: 5384853726184721768
+      SpiderWeb_mouth_32: -934286444317896727
+      SpiderWeb_mouth_33: -8169608489561952226
+      SpiderWeb_mouth_34: 50047377147994887
+      SpiderWeb_mouth_35: -417713741793884266
+      SpiderWeb_mouth_36: -2472659025356665930
+      SpiderWeb_mouth_37: -850720322906774210
+      SpiderWeb_mouth_38: -1583783308387961978
+      SpiderWeb_mouth_39: 5032298917146859645
+      SpiderWeb_mouth_4: 5392779306413596416
+      SpiderWeb_mouth_40: 8340716049388945516
+      SpiderWeb_mouth_41: 713035883191742621
+      SpiderWeb_mouth_42: 1597689864510796165
+      SpiderWeb_mouth_43: -5738434744671645454
+      SpiderWeb_mouth_44: -8519681102301499869
+      SpiderWeb_mouth_45: 6384025657856158499
+      SpiderWeb_mouth_46: -2271457430110907074
+      SpiderWeb_mouth_47: 3564115626412848044
+      SpiderWeb_mouth_48: 2725085800731010776
+      SpiderWeb_mouth_49: -8845216491935369055
+      SpiderWeb_mouth_5: -8369439088093954585
+      SpiderWeb_mouth_50: 8864501901002499059
+      SpiderWeb_mouth_51: 710809727897689937
+      SpiderWeb_mouth_52: 827050933427322422
+      SpiderWeb_mouth_53: -1875209752500938230
+      SpiderWeb_mouth_54: -1656430700434727715
+      SpiderWeb_mouth_55: -608462302976354223
+      SpiderWeb_mouth_56: 3792248529374424139
+      SpiderWeb_mouth_57: 6898031912128341742
+      SpiderWeb_mouth_58: 5046443689903268307
+      SpiderWeb_mouth_59: -4731936423694069255
+      SpiderWeb_mouth_6: 1791589836903754881
+      SpiderWeb_mouth_60: -8884360563651685457
+      SpiderWeb_mouth_61: 333294144452720132
+      SpiderWeb_mouth_62: -7970137491091825781
+      SpiderWeb_mouth_63: -728603264562923728
+      SpiderWeb_mouth_64: -3061506379128024626
+      SpiderWeb_mouth_65: -918897245376021840
+      SpiderWeb_mouth_66: -5631362520685483410
+      SpiderWeb_mouth_67: 1953957046834114912
+      SpiderWeb_mouth_68: -7874560318089083590
+      SpiderWeb_mouth_69: 5704527677410607641
+      SpiderWeb_mouth_7: 1865797569531025923
+      SpiderWeb_mouth_70: 1094178301569426331
+      SpiderWeb_mouth_71: 9215694322882205726
+      SpiderWeb_mouth_72: -4756294820965009128
+      SpiderWeb_mouth_73: 4450967699687632845
+      SpiderWeb_mouth_74: 4505178986141690814
+      SpiderWeb_mouth_75: 2987841809625608038
+      SpiderWeb_mouth_76: 6942485813534999255
+      SpiderWeb_mouth_77: -2335660003871200219
+      SpiderWeb_mouth_78: -7583446121808046852
+      SpiderWeb_mouth_79: 3766846745490316058
+      SpiderWeb_mouth_8: 5596636101857875650
+      SpiderWeb_mouth_80: -3559006407819390234
+      SpiderWeb_mouth_81: 7207010046489828904
+      SpiderWeb_mouth_82: -6380712404612110302
+      SpiderWeb_mouth_83: 6361012870773952056
+      SpiderWeb_mouth_84: -4189238938082019022
+      SpiderWeb_mouth_85: -4834834845901907723
+      SpiderWeb_mouth_86: 5994403490316062773
+      SpiderWeb_mouth_87: -303107234016756296
+      SpiderWeb_mouth_88: 6072352170311276127
+      SpiderWeb_mouth_89: -8143535995519888677
+      SpiderWeb_mouth_9: 4717765765805380689
+      SpiderWeb_mouth_90: -525792589961422757
+      SpiderWeb_mouth_91: 7962916314387699590
+      SpiderWeb_mouth_92: -6347347567701501705
+      SpiderWeb_mouth_93: -2112777935143630307
+      SpiderWeb_mouth_94: -3936481278274070487
+      SpiderWeb_mouth_95: 8991279587244207577
+      SpiderWeb_mouth_96: 2884509357102261917
+      SpiderWeb_mouth_97: 1412757398498808073
+      SpiderWeb_mouth_98: -4615028851918042298
+      SpiderWeb_mouth_99: 1296641445878793857
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

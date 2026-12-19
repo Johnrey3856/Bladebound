@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15b4380dd55a7e64a812bef60f69a094, type: 3}
+  m_Name: BerserkerTornadoStrike
+  m_EditorClassIdentifier: Assembly-CSharp::TornadoStrikeData
+  damage: 80
+  cooldown: 3
+  invincibleWhileCasting: 1
+  windSpeed: 16
+  windDistance: 11
+  windScale: 1
+  spawnForward: 3
+  windFps: 14
+  windUpFrameTime: 0.07
+  slashFrameTime: 0.06
+  recoveryFrameTime: 0.07
+  dissipateFrameTime: 0.06
+  windUp:
+  - {fileID: 1154337161, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 1416849038, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 713552624, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -1998513383, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -1617629550, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  slashBody:
+  - {fileID: -1523044433, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 825538215, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -1016752491, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  windFlight:
+  - {fileID: -708222952, guid: 6392ee5e5342d2d4395cc58b0f7bc467, type: 3}
+  - {fileID: -635073512, guid: 6392ee5e5342d2d4395cc58b0f7bc467, type: 3}
+  - {fileID: -1645247964, guid: 6392ee5e5342d2d4395cc58b0f7bc467, type: 3}
+  - {fileID: -1810733593, guid: 6392ee5e5342d2d4395cc58b0f7bc467, type: 3}
+  dissipate:
+  - {fileID: 1830257002, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 1985921721, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -1429057888, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -195620167, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -1281239386, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 1739015304, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 2102290633, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  recovery:
+  - {fileID: -944996179, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 1013798777, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: 1199901448, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}
+  - {fileID: -256549090, guid: b2cec37fb698a2c4fbf4cc485ad83138, type: 3}

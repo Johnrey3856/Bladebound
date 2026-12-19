@@ -1,0 +1,801 @@
+fileFormatVersion: 2
+guid: 09cabfd849edbc943acdf8501fad7dbf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3353990907364704625
+    second: ChatGPT Image Oct 7, 2026, 08_01_28 PM_0
+  - first:
+      213: -1526600128602675085
+    second: ChatGPT Image Oct 7, 2026, 08_01_28 PM_1
+  - first:
+      213: 9028115199135160111
+    second: Skill_WindUp_0
+  - first:
+      213: -418829718308503711
+    second: Skill_WindUp_1
+  - first:
+      213: 5118356122457368446
+    second: Skill_WindUp_2
+  - first:
+      213: 2139006046647682369
+    second: Skill_WindUp_3
+  - first:
+      213: -7221541178639367831
+    second: Skill_WindUp_4
+  - first:
+      213: -5996024137128244843
+    second: Skill_Slash_0
+  - first:
+      213: 7247859949681707190
+    second: Skill_Slash_1
+  - first:
+      213: -3060728567721862412
+    second: Skill_Slash_2
+  - first:
+      213: 785289848819442683
+    second: Skill_Slash_3
+  - first:
+      213: -7706283939252720820
+    second: Skill_Slash_4
+  - first:
+      213: -2636676076377592463
+    second: Skill_Slash_5
+  - first:
+      213: 5715982550118872597
+    second: Skill_Slash_6
+  - first:
+      213: 2333699940238448185
+    second: Skill_Dissipate_0
+  - first:
+      213: -8070124425764767451
+    second: Skill_Dissipate_1
+  - first:
+      213: 9093049988645200465
+    second: Skill_Dissipate_2
+  - first:
+      213: -4444140569474153354
+    second: Skill_Dissipate_3
+  - first:
+      213: 7589892302411302677
+    second: Skill_Dissipate_4
+  - first:
+      213: -7081990736902709232
+    second: Skill_Dissipate_5
+  - first:
+      213: -3132816185920029686
+    second: Skill_Dissipate_6
+  - first:
+      213: 3119261664380986517
+    second: Skill_Dissipate_7
+  - first:
+      213: 2505499751270370201
+    second: Skill_Recovery_0
+  - first:
+      213: -5587997453051809270
+    second: Skill_Recovery_1
+  - first:
+      213: -3582259283262303431
+    second: Skill_Recovery_2
+  - first:
+      213: -8877055032467521161
+    second: Skill_Recovery_3
+  - first:
+      213: 629902751511691428
+    second: Skill_Recovery_4
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25.8
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skill_WindUp_0
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 743
+        width: 139
+        height: 114
+      alignment: 9
+      pivot: {x: 0.42432803, y: 0.51430917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2791cbc0fe4a4d70800000000000000
+      internalID: 9028115199135160111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_WindUp_1
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 743
+        width: 140
+        height: 113
+      alignment: 9
+      pivot: {x: 0.42044482, y: 0.5188606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f38da1794003af0800000000000000
+      internalID: -418829718308503711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_WindUp_2
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 740
+        width: 157
+        height: 121
+      alignment: 9
+      pivot: {x: 0.4929347, y: 0.5010847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77640176cd080740800000000000000
+      internalID: 5118356122457368446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_WindUp_3
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 740
+        width: 156
+        height: 121
+      alignment: 9
+      pivot: {x: 0.4426164, y: 0.50934917}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14509de9aa64fad10800000000000000
+      internalID: 2139006046647682369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_WindUp_4
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 740
+        width: 181
+        height: 120
+      alignment: 9
+      pivot: {x: 0.4441589, y: 0.51359373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96148543f8ee7cb90800000000000000
+      internalID: -7221541178639367831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_0
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 584
+        width: 165
+        height: 119
+      alignment: 9
+      pivot: {x: 0.23234864, y: 0.49269956}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5998dc9c0d7d9cca0800000000000000
+      internalID: -5996024137128244843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_1
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 584
+        width: 186
+        height: 99
+      alignment: 9
+      pivot: {x: 0.29092818, y: 0.59223485}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b80f823932959460800000000000000
+      internalID: 7247859949681707190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_2
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 581
+        width: 212
+        height: 105
+      alignment: 9
+      pivot: {x: 0.35731593, y: 0.58696425}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa5c07859b1685d0800000000000000
+      internalID: -3060728567721862412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_3
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 575
+        width: 209
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf36a94f4f8e5ea00800000000000000
+      internalID: 785289848819442683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_4
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 573
+        width: 189
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b2b8e3697cd0590800000000000000
+      internalID: -7706283939252720820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_5
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 577
+        width: 174
+        height: 115
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d2eb70415a86bd0800000000000000
+      internalID: -2636676076377592463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Slash_6
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 574
+        width: 193
+        height: 125
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516ba2248df335f40800000000000000
+      internalID: 5715982550118872597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_0
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 242
+        width: 157
+        height: 122
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936534e2bb7f26020800000000000000
+      internalID: 2333699940238448185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_1
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 255
+        width: 110
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52976159798210090800000000000000
+      internalID: -8070124425764767451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_2
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 256
+        width: 129
+        height: 93
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1522112a9c0013e70800000000000000
+      internalID: 9093049988645200465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_3
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 257
+        width: 120
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6744798b2bd3352c0800000000000000
+      internalID: -4444140569474153354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_4
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 254
+        width: 111
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51782b806d6b45960800000000000000
+      internalID: 7589892302411302677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_5
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 256
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010ae4062f6b7bd90800000000000000
+      internalID: -7081990736902709232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_6
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 263
+        width: 64
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c74abf6400684d0800000000000000
+      internalID: -3132816185920029686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Dissipate_7
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 272
+        width: 31
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5942cea05f7d94b20800000000000000
+      internalID: 3119261664380986517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Recovery_0
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 74
+        width: 134
+        height: 118
+      alignment: 9
+      pivot: {x: 0.42718574, y: 0.496875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bcc43cfb255c220800000000000000
+      internalID: 2505499751270370201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Recovery_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 74
+        width: 120
+        height: 117
+      alignment: 9
+      pivot: {x: 0.42166188, y: 0.50112176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a023f054ce17372b0800000000000000
+      internalID: -5587997453051809270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Recovery_2
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 69
+        width: 153
+        height: 119
+      alignment: 9
+      pivot: {x: 0.4901566, y: 0.49269956}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9331ec75922494ec0800000000000000
+      internalID: -3582259283262303431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Recovery_3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 70
+        width: 152
+        height: 113
+      alignment: 9
+      pivot: {x: 0.46849662, y: 0.5188606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7710e2a0b7d5ec480800000000000000
+      internalID: -8877055032467521161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill_Recovery_4
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 73
+        width: 135
+        height: 113
+      alignment: 9
+      pivot: {x: 0.40887588, y: 0.5188606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a045e2173dddb800800000000000000
+      internalID: 629902751511691428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: adafd80a1125dc74582243a6918806c0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ChatGPT Image Oct 7, 2026, 08_01_28 PM_0: 3353990907364704625
+      ChatGPT Image Oct 7, 2026, 08_01_28 PM_1: -1526600128602675085
+      Skill_Dissipate_0: 2333699940238448185
+      Skill_Dissipate_1: -8070124425764767451
+      Skill_Dissipate_2: 9093049988645200465
+      Skill_Dissipate_3: -4444140569474153354
+      Skill_Dissipate_4: 7589892302411302677
+      Skill_Dissipate_5: -7081990736902709232
+      Skill_Dissipate_6: -3132816185920029686
+      Skill_Dissipate_7: 3119261664380986517
+      Skill_Recovery_0: 2505499751270370201
+      Skill_Recovery_1: -5587997453051809270
+      Skill_Recovery_2: -3582259283262303431
+      Skill_Recovery_3: -8877055032467521161
+      Skill_Recovery_4: 629902751511691428
+      Skill_Slash_0: -5996024137128244843
+      Skill_Slash_1: 7247859949681707190
+      Skill_Slash_2: -3060728567721862412
+      Skill_Slash_3: 785289848819442683
+      Skill_Slash_4: -7706283939252720820
+      Skill_Slash_5: -2636676076377592463
+      Skill_Slash_6: 5715982550118872597
+      Skill_WindUp_0: 9028115199135160111
+      Skill_WindUp_1: -418829718308503711
+      Skill_WindUp_2: 5118356122457368446
+      Skill_WindUp_3: 2139006046647682369
+      Skill_WindUp_4: -7221541178639367831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

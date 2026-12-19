@@ -1,0 +1,1314 @@
+fileFormatVersion: 2
+guid: 58039ba536203ad4ea3d658eb4b81911
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7381179096177597901
+    second: Woodland Vine Monster Sprite Sheet_0
+  - first:
+      213: -114634542642086954
+    second: Woodland Vine Monster Sprite Sheet_1
+  - first:
+      213: -3426192420098383072
+    second: Woodland Vine Monster Sprite Sheet_2
+  - first:
+      213: -6497577962759464905
+    second: Woodland Vine Monster Sprite Sheet_3
+  - first:
+      213: 8013388813273493080
+    second: Woodland Vine Monster Sprite Sheet_4
+  - first:
+      213: -9066981494580848972
+    second: Woodland Vine Monster Sprite Sheet_5
+  - first:
+      213: 1448157461268393206
+    second: Woodland Vine Monster Sprite Sheet_6
+  - first:
+      213: -3928185664025305953
+    second: Woodland Vine Monster Sprite Sheet_7
+  - first:
+      213: -4418824382522428164
+    second: Woodland Vine Monster Sprite Sheet_8
+  - first:
+      213: -8211917651883546872
+    second: Woodland Vine Monster Sprite Sheet_9
+  - first:
+      213: 4740817417632133548
+    second: Woodland Vine Monster Sprite Sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Vine_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 824
+        width: 78
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5951f146d8570ea4fa7afc75791cf208
+      internalID: -1200864912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 824
+        width: 58
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ec404d67b9c52249ac078ad92abf209
+      internalID: 602410338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 824
+        width: 66
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e334dcda14259c94094f5b913cf13951
+      internalID: -717280916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 824
+        width: 55
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6b676b1725ae4440b0b65bfb3b1695c
+      internalID: -21074027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 824
+        width: 58
+        height: 135
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8103125b75feb4e881eb278dd55884
+      internalID: 24806983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 824
+        width: 70
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e94f9934f7d3ee419717a8a1dbb5472
+      internalID: 1179906709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 826
+        width: 87
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4586227e84e8564898b82f5c0a6d5ab
+      internalID: -1957920884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 824
+        width: 69
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41b97020397e874fb053ea271b7c5d4
+      internalID: -1438786459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 823
+        width: 81
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47aaba09298739478623b736fde5424
+      internalID: 1275856237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 826
+        width: 76
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e3fe2179323844fae931b12a01ac79
+      internalID: -1662628761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 825
+        width: 88
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fd381389d3e45749b1315068e945bf1
+      internalID: 372854302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Hurt_0
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 823
+        width: 73
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd444261cc1fab468c6f9abfec4f0e9
+      internalID: 904419665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Hurt_1
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 823
+        width: 70
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d1283e5aab36b4197edf4439ce0c95
+      internalID: -790875450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Hurt_2
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 825
+        width: 52
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ab374a1518c6a49a49edb37ffb5047
+      internalID: 437025463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Hurt_3
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 825
+        width: 63
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a29cf2e0616722499ad431a594bef80
+      internalID: -2127145968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Death_0
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 824
+        width: 91
+        height: 141
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e41213e1912da45a4d2a0b6f3d4215
+      internalID: -363991281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 824
+        width: 82
+        height: 117
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3815241729953864a868e8d430ee41f9
+      internalID: -112542596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Death_2
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 825
+        width: 77
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9a3bf4aa943ff44ac32272445bfc2b
+      internalID: -2052107234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 825
+        width: 84
+        height: 71
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73282ccffa3d6754a88c44a1c7639be3
+      internalID: -136955398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Death_4
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 824
+        width: 99
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35cc72df1b053a444be40f634a9eaf0c
+      internalID: 2039126806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 616
+        width: 93
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1af20cf32125f04e81d19754ac2b97b
+      internalID: -263568062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 617
+        width: 99
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c8b9e895fb75841a5e3582d589dcb7
+      internalID: 1646113962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 616
+        width: 86
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e8df71700f691479e47f10d5a574b6
+      internalID: -1454909183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 617
+        width: 103
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68aa7a13589bf824284896261ecf361c
+      internalID: -473528056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_4
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 616
+        width: 95
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 970337c23db866f4cb232c7904b9cc12
+      internalID: 729506074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Prep_5
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 616
+        width: 151
+        height: 150
+      alignment: 9
+      pivot: {x: 0.30463576, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9e1d77ae93969f45bb98fc9fff016eb
+      internalID: 1285825043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_0
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 617
+        width: 91
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f12cce4414f0147a56a36c5b74d0fd
+      internalID: 1031848002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_1
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 616
+        width: 91
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc9295d258745b49999f9cf06ae704c
+      internalID: 255737475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_2
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 615
+        width: 92
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776a9c2bc0fc5ca4a9c74ffe55c29ab1
+      internalID: 15044888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_3
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 617
+        width: 367
+        height: 108
+      alignment: 9
+      pivot: {x: 0.1253406, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e603f71d91c21124da8469c0b8444144
+      internalID: -538925795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_4
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 615
+        width: 87
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c7544f542a7124e86386db4d515c32
+      internalID: -1797381583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Whip_5
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 616
+        width: 77
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59098e25e94c0ae4b9f19fceb59d2f8c
+      internalID: -1078759901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Snare_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 395
+        width: 87
+        height: 144
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e02ffc394808a4d8b7958f175d32fb
+      internalID: -82244029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Snare_1
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 388
+        width: 117
+        height: 151
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad67c9b4f2e778a4f89534915c3c5006
+      internalID: -1956812581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Snare_2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 385
+        width: 227
+        height: 148
+      alignment: 9
+      pivot: {x: 0.20264317, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2390168f6219e7408c958a4c33bb435
+      internalID: 1643018269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Snare_3
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 390
+        width: 96
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809a3b710be66ad46ba0bb6fde35492d
+      internalID: -1581956069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Root_0
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 387
+        width: 118
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e25099152daabb49858ba80224b0e69
+      internalID: 1488993072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Root_1
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 385
+        width: 118
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0428a5f4f12e9904bb38ac24e2a051e3
+      internalID: 1307558630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_0
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 395
+        width: 90
+        height: 139
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bcc15f6171bf144085b9ecec8e849d6
+      internalID: 316338213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_1
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 396
+        width: 98
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5eb676409cd06d4aa9d39addb863cd2
+      internalID: 541624653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_2
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 395
+        width: 93
+        height: 131
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4368507466ccdf442ad282046d25252f
+      internalID: 1094036430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_3
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 395
+        width: 274
+        height: 123
+      alignment: 9
+      pivot: {x: 0.16788322, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806d2e7106210d2428e85f0117de1618
+      internalID: -222862957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_4
+      rect:
+        serializedVersion: 2
+        x: 1371
+        y: 392
+        width: 82
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0821d2dfd2e7d44485cd07152a678f1
+      internalID: -400319593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Grab_5
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 391
+        width: 74
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d790118d6dd83714a8f1daff9f79a6bc
+      internalID: 1821457228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_RootErupt
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 219
+        width: 139
+        height: 109
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 986d174ae03bc0f4494475230e87bd4a
+      internalID: -1497301681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_RootHold
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 218
+        width: 162
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d55583afc187d054f8c4107b1b1b620f
+      internalID: -1278621017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_GrabPull
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 219
+        width: 153
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd80247850714a74db3aef3bdf61ec98
+      internalID: 1603189760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Impact
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 60
+        width: 192
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38cbfb6aab0785f41964f1623a90e277
+      internalID: -50567573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Vine_Crack
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 59
+        width: 227
+        height: 49
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c581a8abd3e5b64488025816714a3eed
+      internalID: 291864518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b177958a0812c674b9cf2c8c9b18f4d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Vine_Crack: 291864518
+      Vine_Death_0: -363991281
+      Vine_Death_1: -112542596
+      Vine_Death_2: -2052107234
+      Vine_Death_3: -136955398
+      Vine_Death_4: 2039126806
+      Vine_GrabPull: 1603189760
+      Vine_Grab_0: 316338213
+      Vine_Grab_1: 541624653
+      Vine_Grab_2: 1094036430
+      Vine_Grab_3: -222862957
+      Vine_Grab_4: -400319593
+      Vine_Grab_5: 1821457228
+      Vine_Hurt_0: 904419665
+      Vine_Hurt_1: -790875450
+      Vine_Hurt_2: 437025463
+      Vine_Hurt_3: -2127145968
+      Vine_Idle_0: -1200864912
+      Vine_Idle_1: 602410338
+      Vine_Idle_2: -717280916
+      Vine_Idle_3: -21074027
+      Vine_Idle_4: 24806983
+      Vine_Idle_5: 1179906709
+      Vine_Impact: -50567573
+      Vine_Prep_0: -263568062
+      Vine_Prep_1: 1646113962
+      Vine_Prep_2: -1454909183
+      Vine_Prep_3: -473528056
+      Vine_Prep_4: 729506074
+      Vine_Prep_5: 1285825043
+      Vine_RootErupt: -1497301681
+      Vine_RootHold: -1278621017
+      Vine_Root_0: 1488993072
+      Vine_Root_1: 1307558630
+      Vine_Snare_0: -82244029
+      Vine_Snare_1: -1956812581
+      Vine_Snare_2: 1643018269
+      Vine_Snare_3: -1581956069
+      Vine_Walk_0: -1957920884
+      Vine_Walk_1: -1438786459
+      Vine_Walk_2: 1275856237
+      Vine_Walk_3: -1662628761
+      Vine_Walk_4: 372854302
+      Vine_Whip_0: 1031848002
+      Vine_Whip_1: 255737475
+      Vine_Whip_2: 15044888
+      Vine_Whip_3: -538925795
+      Vine_Whip_4: -1797381583
+      Vine_Whip_5: -1078759901
+      Woodland Vine Monster Sprite Sheet_0: -7381179096177597901
+      Woodland Vine Monster Sprite Sheet_1: -114634542642086954
+      Woodland Vine Monster Sprite Sheet_10: 4740817417632133548
+      Woodland Vine Monster Sprite Sheet_2: -3426192420098383072
+      Woodland Vine Monster Sprite Sheet_3: -6497577962759464905
+      Woodland Vine Monster Sprite Sheet_4: 8013388813273493080
+      Woodland Vine Monster Sprite Sheet_5: -9066981494580848972
+      Woodland Vine Monster Sprite Sheet_6: 1448157461268393206
+      Woodland Vine Monster Sprite Sheet_7: -3928185664025305953
+      Woodland Vine Monster Sprite Sheet_8: -4418824382522428164
+      Woodland Vine Monster Sprite Sheet_9: -8211917651883546872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

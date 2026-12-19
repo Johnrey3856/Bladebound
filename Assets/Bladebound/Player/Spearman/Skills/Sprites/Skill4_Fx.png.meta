@@ -1,0 +1,372 @@
+fileFormatVersion: 2
+guid: c8c5e79783ee4704ebabe27c2cc92a25
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1314863325297089802
+    second: Skill4_Fx_0
+  - first:
+      213: -7120385336863778633
+    second: Skill4_Fx_1
+  - first:
+      213: -2110939172210268971
+    second: Skill4_Fx_2
+  - first:
+      213: 3058678042277057143
+    second: Skill4_Fx_3
+  - first:
+      213: 4679918286343566397
+    second: Skill4_Fx_4
+  - first:
+      213: 6661178210762867534
+    second: Skill4_Fx_5
+  - first:
+      213: -8193239300360790362
+    second: Skill4_Fx_6
+  - first:
+      213: -4560678516563208450
+    second: Skill4_Fx_7
+  - first:
+      213: -5322133219995151881
+    second: Skill4_Fx_8
+  - first:
+      213: -1336742768100544886
+    second: Skill4_Fx_9
+  - first:
+      213: 1682553544174436226
+    second: Skill4_Fx_10
+  - first:
+      213: -2984414581711927520
+    second: Skill4_Fx_11
+  - first:
+      213: 7768783914141034715
+    second: Skill4_Fx_12
+  - first:
+      213: -203815640987563141
+    second: Skill4_Fx_13
+  - first:
+      213: 7744237844964097515
+    second: Skill4_Fx_14
+  - first:
+      213: 2492173580592492013
+    second: Skill4_Fx_15
+  - first:
+      213: 4596547148256105009
+    second: Skill4_Fx_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32.4
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skill4_Fx_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f6570dd2de4bc438e6e09362d9338d
+      internalID: 1767066688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18b2d6dc422f89949b9dcdc402a0c7c4
+      internalID: -2114174180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c17bb83e84677f4ea83562cae6f91b1
+      internalID: -1958608939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba181d6792d25114ba1272c3d1d81f02
+      internalID: -1385564868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e309c48f8bd18a4b8fd0f38672553fc
+      internalID: 1707840753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_05
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aad5b9c9dacaf94d929d041ed92d86c
+      internalID: 2073319134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skill4_Fx_06
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 239
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008368201}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c809e544e69e44eb88bdb7ed8f62af
+      internalID: 568574108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 373d980229cbe7149a7a634be744acd2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skill4_Fx_0: -1314863325297089802
+      Skill4_Fx_00: 1767066688
+      Skill4_Fx_01: -2114174180
+      Skill4_Fx_02: -1958608939
+      Skill4_Fx_03: -1385564868
+      Skill4_Fx_04: 1707840753
+      Skill4_Fx_05: 2073319134
+      Skill4_Fx_06: 568574108
+      Skill4_Fx_1: -7120385336863778633
+      Skill4_Fx_10: 1682553544174436226
+      Skill4_Fx_11: -2984414581711927520
+      Skill4_Fx_12: 7768783914141034715
+      Skill4_Fx_13: -203815640987563141
+      Skill4_Fx_14: 7744237844964097515
+      Skill4_Fx_15: 2492173580592492013
+      Skill4_Fx_16: 4596547148256105009
+      Skill4_Fx_2: -2110939172210268971
+      Skill4_Fx_3: 3058678042277057143
+      Skill4_Fx_4: 4679918286343566397
+      Skill4_Fx_5: 6661178210762867534
+      Skill4_Fx_6: -8193239300360790362
+      Skill4_Fx_7: -4560678516563208450
+      Skill4_Fx_8: -5322133219995151881
+      Skill4_Fx_9: -1336742768100544886
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

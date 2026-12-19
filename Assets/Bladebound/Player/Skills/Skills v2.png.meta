@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: ea43c181500f54042b92d09b6b55d8f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8441314558399729388
+    second: Chibi Guard Sprite Sheet_0
+  - first:
+      213: 1933458614970294673
+    second: Chibi Guard Sprite Sheet_1
+  - first:
+      213: -4003126736959893003
+    second: Chibi Guard Sprite Sheet_2
+  - first:
+      213: -8447238244543796678
+    second: Chibi Guard Sprite Sheet_3
+  - first:
+      213: -6013350808370057914
+    second: Chibi Guard Sprite Sheet_4
+  - first:
+      213: 8454167475812887485
+    second: Chibi Guard Sprite Sheet_5
+  - first:
+      213: -7655112504498882044
+    second: Chibi Guard Sprite Sheet_6
+  - first:
+      213: 4615680010503740913
+    second: Chibi Guard Sprite Sheet_7
+  - first:
+      213: 3407556486608020589
+    second: Chibi Guard Sprite Sheet_8
+  - first:
+      213: 5680316655880570239
+    second: Chibi Guard Sprite Sheet_9
+  - first:
+      213: -2006516581666336763
+    second: Chibi Guard Sprite Sheet_10
+  - first:
+      213: -2464482759754658910
+    second: Chibi Guard Sprite Sheet_11
+  - first:
+      213: -2256880911052568793
+    second: Chibi Guard Sprite Sheet_12
+  - first:
+      213: -8937962026740976663
+    second: Chibi Guard Sprite Sheet_13
+  - first:
+      213: 3269233771951881898
+    second: Chibi Guard Sprite Sheet_14
+  - first:
+      213: -1207895226075544063
+    second: Chibi Guard Sprite Sheet_15
+  - first:
+      213: 6144669487004021277
+    second: Chibi Guard Sprite Sheet_16
+  - first:
+      213: 1850920281407622323
+    second: Chibi Guard Sprite Sheet_17
+  - first:
+      213: -5948654725774783343
+    second: Chibi Guard Sprite Sheet_18
+  - first:
+      213: -721675907054885113
+    second: Chibi Guard Sprite Sheet_19
+  - first:
+      213: -4289577696820885316
+    second: Chibi Guard Sprite Sheet_20
+  - first:
+      213: -1358207745440000487
+    second: Chibi Guard Sprite Sheet_21
+  - first:
+      213: -7986708268053374316
+    second: Chibi Guard Sprite Sheet_22
+  - first:
+      213: 8855177978576152639
+    second: Chibi Guard Sprite Sheet_23
+  - first:
+      213: -3324621004621299984
+    second: Chibi Guard Sprite Sheet_24
+  - first:
+      213: 7280009494585852894
+    second: Chibi Guard Sprite Sheet_25
+  - first:
+      213: -7227298483954007848
+    second: Chibi Guard Sprite Sheet_26
+  - first:
+      213: -7311889234415940300
+    second: Chibi Guard Sprite Sheet_27
+  - first:
+      213: 1378921261782294594
+    second: Chibi Guard Sprite Sheet_28
+  - first:
+      213: 252223792123567039
+    second: Chibi Guard Sprite Sheet_29
+  - first:
+      213: -2025749016478243548
+    second: Chibi Guard Sprite Sheet_30
+  - first:
+      213: -5967861273041469034
+    second: Chibi Guard Sprite Sheet_31
+  - first:
+      213: -8069217574983252582
+    second: Chibi Guard Sprite Sheet_32
+  - first:
+      213: 6663932015269500426
+    second: Chibi Guard Sprite Sheet_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 859
+        width: 276
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceecfbaedd2952570800000000000000
+      internalID: 8441314558399729388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 945
+        width: 619
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 191293dcd5605da10800000000000000
+      internalID: 1933458614970294673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 243
+        width: 327
+        height: 773
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f113a431790278c0800000000000000
+      internalID: -4003126736959893003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 590
+        width: 308
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a6fdc629165ca80800000000000000
+      internalID: -8447238244543796678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 587
+        width: 133
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d6b45cc494c8ca0800000000000000
+      internalID: -6013350808370057914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 589
+        width: 133
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbbec73f68c335570800000000000000
+      internalID: 8454167475812887485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 589
+        width: 133
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40a71b55cb393c590800000000000000
+      internalID: -7655112504498882044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 590
+        width: 125
+        height: 258
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd52feb3803e0040800000000000000
+      internalID: 4615680010503740913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 717
+        width: 163
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64695012921a4f20800000000000000
+      internalID: 3407556486608020589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 715
+        width: 119
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f750f7527e984de40800000000000000
+      internalID: 5680316655880570239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 717
+        width: 118
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500d8d9cccb6724e0800000000000000
+      internalID: -2006516581666336763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 589
+        width: 120
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abcfb5ccf56ccdd0800000000000000
+      internalID: -2464482759754658910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 587
+        width: 121
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7270a54d4c2fda0e0800000000000000
+      internalID: -2256880911052568793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 588
+        width: 119
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e37c2c54eaf5f380800000000000000
+      internalID: -8937962026740976663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 441
+        width: 295
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaef6e06bc6ae5d20800000000000000
+      internalID: 3269233771951881898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 441
+        width: 121
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10680eb01b1bc3fe0800000000000000
+      internalID: -1207895226075544063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 445
+        width: 135
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d127e03b750464550800000000000000
+      internalID: 6144669487004021277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 442
+        width: 139
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc0ed8703acfa910800000000000000
+      internalID: 1850920281407622323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 443
+        width: 143
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cceb25b02227da0800000000000000
+      internalID: -5948654725774783343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 443
+        width: 133
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 707290d06971cf5f0800000000000000
+      internalID: -721675907054885113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 441
+        width: 134
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb88d88dfcb5874c0800000000000000
+      internalID: -4289577696820885316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 443
+        width: 153
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9165dd9604da62de0800000000000000
+      internalID: -1358207745440000487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 1337
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49ad0064523892190800000000000000
+      internalID: -7986708268053374316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 173
+        width: 297
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38a4eb6479e3ea70800000000000000
+      internalID: 8855177978576152639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 173
+        width: 136
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0febeb69fc29cd1d0800000000000000
+      internalID: -3324621004621299984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 169
+        width: 119
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3c24e601ac70560800000000000000
+      internalID: 7280009494585852894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 173
+        width: 125
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0c33a125a73bb90800000000000000
+      internalID: -7227298483954007848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 171
+        width: 123
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d82a93b73f68a90800000000000000
+      internalID: -7311889234415940300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 283
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24064cde499e22310800000000000000
+      internalID: 1378921261782294594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 281
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb5d6dd334108300800000000000000
+      internalID: 252223792123567039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 0
+        width: 859
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425a7bc900813e3e0800000000000000
+      internalID: -2025749016478243548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 173
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6918d8f8ac5ed2da0800000000000000
+      internalID: -5967861273041469034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 171
+        width: 133
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95c8cb3e51640090800000000000000
+      internalID: -8069217574983252582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chibi Guard Sprite Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 15
+        width: 651
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06dd716cda0b7c50800000000000000
+      internalID: 6663932015269500426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chibi Guard Sprite Sheet_0: 8441314558399729388
+      Chibi Guard Sprite Sheet_1: 1933458614970294673
+      Chibi Guard Sprite Sheet_10: -2006516581666336763
+      Chibi Guard Sprite Sheet_11: -2464482759754658910
+      Chibi Guard Sprite Sheet_12: -2256880911052568793
+      Chibi Guard Sprite Sheet_13: -8937962026740976663
+      Chibi Guard Sprite Sheet_14: 3269233771951881898
+      Chibi Guard Sprite Sheet_15: -1207895226075544063
+      Chibi Guard Sprite Sheet_16: 6144669487004021277
+      Chibi Guard Sprite Sheet_17: 1850920281407622323
+      Chibi Guard Sprite Sheet_18: -5948654725774783343
+      Chibi Guard Sprite Sheet_19: -721675907054885113
+      Chibi Guard Sprite Sheet_2: -4003126736959893003
+      Chibi Guard Sprite Sheet_20: -4289577696820885316
+      Chibi Guard Sprite Sheet_21: -1358207745440000487
+      Chibi Guard Sprite Sheet_22: -7986708268053374316
+      Chibi Guard Sprite Sheet_23: 8855177978576152639
+      Chibi Guard Sprite Sheet_24: -3324621004621299984
+      Chibi Guard Sprite Sheet_25: 7280009494585852894
+      Chibi Guard Sprite Sheet_26: -7227298483954007848
+      Chibi Guard Sprite Sheet_27: -7311889234415940300
+      Chibi Guard Sprite Sheet_28: 1378921261782294594
+      Chibi Guard Sprite Sheet_29: 252223792123567039
+      Chibi Guard Sprite Sheet_3: -8447238244543796678
+      Chibi Guard Sprite Sheet_30: -2025749016478243548
+      Chibi Guard Sprite Sheet_31: -5967861273041469034
+      Chibi Guard Sprite Sheet_32: -8069217574983252582
+      Chibi Guard Sprite Sheet_33: 6663932015269500426
+      Chibi Guard Sprite Sheet_4: -6013350808370057914
+      Chibi Guard Sprite Sheet_5: 8454167475812887485
+      Chibi Guard Sprite Sheet_6: -7655112504498882044
+      Chibi Guard Sprite Sheet_7: 4615680010503740913
+      Chibi Guard Sprite Sheet_8: 3407556486608020589
+      Chibi Guard Sprite Sheet_9: 5680316655880570239
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,869 @@
+fileFormatVersion: 2
+guid: 3283d033764ed454da5474fd4320ab52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9055738973467889286
+    second: Ignivar-lava_eruption_and_meteor_strike_0
+  - first:
+      213: 2929639794223086290
+    second: Ignivar-lava_eruption_and_meteor_strike_1
+  - first:
+      213: 1832554125213474746
+    second: Ignivar-lava_eruption_and_meteor_strike_2
+  - first:
+      213: 4557978693718529673
+    second: Ignivar-lava_eruption_and_meteor_strike_3
+  - first:
+      213: 8658941039323398462
+    second: Ignivar-lava_eruption_and_meteor_strike_4
+  - first:
+      213: -7914649576293935047
+    second: Ignivar-lava_eruption_and_meteor_strike_5
+  - first:
+      213: -7630768666282229837
+    second: Ignivar-lava_eruption_and_meteor_strike_6
+  - first:
+      213: 3427922986905331160
+    second: Ignivar-lava_eruption_and_meteor_strike_7
+  - first:
+      213: -2343241068251690092
+    second: Ignivar-lava_eruption_and_meteor_strike_8
+  - first:
+      213: -8176309464096931521
+    second: Ignivar-lava_eruption_and_meteor_strike_9
+  - first:
+      213: 1298771211353807006
+    second: Ignivar-lava_eruption_and_meteor_strike_10
+  - first:
+      213: 7244069707966217689
+    second: Ignivar-lava_eruption_and_meteor_strike_11
+  - first:
+      213: 4649005621556055947
+    second: Ignivar-lava_eruption_and_meteor_strike_12
+  - first:
+      213: 7851608578609608954
+    second: Ignivar-lava_eruption_and_meteor_strike_13
+  - first:
+      213: 3468422578444556195
+    second: Ignivar-lava_eruption_and_meteor_strike_14
+  - first:
+      213: 5433662947810585320
+    second: Ignivar-lava_eruption_and_meteor_strike_15
+  - first:
+      213: 3874184755915023445
+    second: Ignivar-lava_eruption_and_meteor_strike_16
+  - first:
+      213: 7153188418112194118
+    second: Ignivar-lava_eruption_and_meteor_strike_17
+  - first:
+      213: 1656215120225238352
+    second: Ignivar-lava_eruption_and_meteor_strike_18
+  - first:
+      213: -6122078382483013311
+    second: Ignivar-lava_eruption_and_meteor_strike_19
+  - first:
+      213: 543987061656776274
+    second: Ignivar-lava_eruption_and_meteor_strike_20
+  - first:
+      213: 5537869324323697153
+    second: Ignivar-lava_eruption_and_meteor_strike_21
+  - first:
+      213: 1875334655952949130
+    second: Ignivar-lava_eruption_and_meteor_strike_22
+  - first:
+      213: 8368517668925241018
+    second: Ignivar-lava_eruption_and_meteor_strike_23
+  - first:
+      213: 2881491518866122266
+    second: Ignivar-lava_eruption_and_meteor_strike_24
+  - first:
+      213: -7978202742201176967
+    second: Ignivar-lava_eruption_and_meteor_strike_25
+  - first:
+      213: 9170586162862647062
+    second: Ignivar-lava_eruption_and_meteor_strike_26
+  - first:
+      213: -4267327956831548041
+    second: Ignivar-lava_eruption_and_meteor_strike_27
+  - first:
+      213: -4403986085149657288
+    second: Ignivar-lava_eruption_and_meteor_strike_28
+  - first:
+      213: 4726900188896648792
+    second: Ignivar-lava_eruption_and_meteor_strike_29
+  - first:
+      213: 1935266403092432040
+    second: Ignivar-lava_eruption_and_meteor_strike_30
+  - first:
+      213: 1589545861380363271
+    second: Ignivar-lava_eruption_and_meteor_strike_31
+  - first:
+      213: 8149905975052523394
+    second: Ignivar-lava_eruption_and_meteor_strike_32
+  - first:
+      213: 6799136565936130871
+    second: Ignivar-lava_eruption_and_meteor_strike_33
+  - first:
+      213: -7586712291486699921
+    second: Ignivar-lava_eruption_and_meteor_strike_34
+  - first:
+      213: -4756476028142166933
+    second: Ignivar-lava_eruption_and_meteor_strike_35
+  - first:
+      213: -4634753746521311784
+    second: Ignivar-lava_eruption_and_meteor_strike_36
+  - first:
+      213: 5388597779471944129
+    second: Ignivar-lava_eruption_and_meteor_strike_37
+  - first:
+      213: -4041100620306599140
+    second: Ignivar-lava_eruption_and_meteor_strike_38
+  - first:
+      213: -8702225840703563909
+    second: Ignivar-lava_eruption_and_meteor_strike_39
+  - first:
+      213: -5117287612730664952
+    second: Ignivar-lava_eruption_and_meteor_strike_40
+  - first:
+      213: -6911084556541318623
+    second: Ignivar-lava_eruption_and_meteor_strike_41
+  - first:
+      213: -1012234514698332628
+    second: Ignivar-lava_eruption_and_meteor_strike_42
+  - first:
+      213: 6056799080015642723
+    second: Ignivar-lava_eruption_and_meteor_strike_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1038
+        width: 177
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7139cb026d835280800000000000000
+      internalID: -9055738973467889286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_1
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1039
+        width: 180
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daf386fedb28a820800000000000000
+      internalID: 2929639794223086290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_2
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1038
+        width: 196
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf9601844a8e6910800000000000000
+      internalID: 1832554125213474746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_3
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 1038
+        width: 139
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98654e40971314f30800000000000000
+      internalID: 4557978693718529673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_4
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1038
+        width: 106
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e314ceb8ffcba2870800000000000000
+      internalID: 8658941039323398462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 782
+        width: 138
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 938dd4bd424892290800000000000000
+      internalID: -7914649576293935047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 782
+        width: 137
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bff01bd3501a1690800000000000000
+      internalID: -7630768666282229837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_7
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 782
+        width: 132
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d563ef6bcd629f20800000000000000
+      internalID: 3427922986905331160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_8
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 782
+        width: 182
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b40c7d9a22b7fd0800000000000000
+      internalID: -2343241068251690092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_9
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 777
+        width: 222
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3186d2ccd9e78e80800000000000000
+      internalID: -8176309464096931521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 514
+        width: 217
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e985f391989260210800000000000000
+      internalID: 1298771211353807006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_11
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 510
+        width: 217
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd7e77c40b188460800000000000000
+      internalID: 7244069707966217689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_14
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 515
+        width: 218
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7d12765ff422030800000000000000
+      internalID: 3468422578444556195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_15
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 513
+        width: 219
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa37989af386b40800000000000000
+      internalID: 5433662947810585320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_16
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 513
+        width: 214
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5546c8a528ed3c530800000000000000
+      internalID: 3874184755915023445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_17
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 261
+        width: 190
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646040197fa354360800000000000000
+      internalID: 7153188418112194118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_18
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 256
+        width: 236
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05df7a870ee0cf610800000000000000
+      internalID: 1656215120225238352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_20
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 270
+        width: 170
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ee574b951ac8700800000000000000
+      internalID: 543987061656776274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_21
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 258
+        width: 222
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102b8d04fc67adc40800000000000000
+      internalID: 5537869324323697153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_23
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 260
+        width: 198
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab67ed84b72f22470800000000000000
+      internalID: 8368517668925241018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_25
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 14
+        width: 156
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c2d0550eab74190800000000000000
+      internalID: -7978202742201176967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_26
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 14
+        width: 145
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6176a8bf687744f70800000000000000
+      internalID: 9170586162862647062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_28
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 14
+        width: 184
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83734e62df5e1e2c0800000000000000
+      internalID: -4403986085149657288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_40
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 14
+        width: 177
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8089ead570ebbf8b0800000000000000
+      internalID: -5117287612730664952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ignivar-lava_eruption_and_meteor_strike_42
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 14
+        width: 177
+        height: 239
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26140a6212d3f1f0800000000000000
+      internalID: -1012234514698332628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d387889dccd65940a9e749f38b67875
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ignivar-lava_eruption_and_meteor_strike_0: -9055738973467889286
+      Ignivar-lava_eruption_and_meteor_strike_1: 2929639794223086290
+      Ignivar-lava_eruption_and_meteor_strike_10: 1298771211353807006
+      Ignivar-lava_eruption_and_meteor_strike_11: 7244069707966217689
+      Ignivar-lava_eruption_and_meteor_strike_12: 4649005621556055947
+      Ignivar-lava_eruption_and_meteor_strike_13: 7851608578609608954
+      Ignivar-lava_eruption_and_meteor_strike_14: 3468422578444556195
+      Ignivar-lava_eruption_and_meteor_strike_15: 5433662947810585320
+      Ignivar-lava_eruption_and_meteor_strike_16: 3874184755915023445
+      Ignivar-lava_eruption_and_meteor_strike_17: 7153188418112194118
+      Ignivar-lava_eruption_and_meteor_strike_18: 1656215120225238352
+      Ignivar-lava_eruption_and_meteor_strike_19: -6122078382483013311
+      Ignivar-lava_eruption_and_meteor_strike_2: 1832554125213474746
+      Ignivar-lava_eruption_and_meteor_strike_20: 543987061656776274
+      Ignivar-lava_eruption_and_meteor_strike_21: 5537869324323697153
+      Ignivar-lava_eruption_and_meteor_strike_22: 1875334655952949130
+      Ignivar-lava_eruption_and_meteor_strike_23: 8368517668925241018
+      Ignivar-lava_eruption_and_meteor_strike_24: 2881491518866122266
+      Ignivar-lava_eruption_and_meteor_strike_25: -7978202742201176967
+      Ignivar-lava_eruption_and_meteor_strike_26: 9170586162862647062
+      Ignivar-lava_eruption_and_meteor_strike_27: -4267327956831548041
+      Ignivar-lava_eruption_and_meteor_strike_28: -4403986085149657288
+      Ignivar-lava_eruption_and_meteor_strike_29: 4726900188896648792
+      Ignivar-lava_eruption_and_meteor_strike_3: 4557978693718529673
+      Ignivar-lava_eruption_and_meteor_strike_30: 1935266403092432040
+      Ignivar-lava_eruption_and_meteor_strike_31: 1589545861380363271
+      Ignivar-lava_eruption_and_meteor_strike_32: 8149905975052523394
+      Ignivar-lava_eruption_and_meteor_strike_33: 6799136565936130871
+      Ignivar-lava_eruption_and_meteor_strike_34: -7586712291486699921
+      Ignivar-lava_eruption_and_meteor_strike_35: -4756476028142166933
+      Ignivar-lava_eruption_and_meteor_strike_36: -4634753746521311784
+      Ignivar-lava_eruption_and_meteor_strike_37: 5388597779471944129
+      Ignivar-lava_eruption_and_meteor_strike_38: -4041100620306599140
+      Ignivar-lava_eruption_and_meteor_strike_39: -8702225840703563909
+      Ignivar-lava_eruption_and_meteor_strike_4: 8658941039323398462
+      Ignivar-lava_eruption_and_meteor_strike_40: -5117287612730664952
+      Ignivar-lava_eruption_and_meteor_strike_41: -6911084556541318623
+      Ignivar-lava_eruption_and_meteor_strike_42: -1012234514698332628
+      Ignivar-lava_eruption_and_meteor_strike_43: 6056799080015642723
+      Ignivar-lava_eruption_and_meteor_strike_5: -7914649576293935047
+      Ignivar-lava_eruption_and_meteor_strike_6: -7630768666282229837
+      Ignivar-lava_eruption_and_meteor_strike_7: 3427922986905331160
+      Ignivar-lava_eruption_and_meteor_strike_8: -2343241068251690092
+      Ignivar-lava_eruption_and_meteor_strike_9: -8176309464096931521
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

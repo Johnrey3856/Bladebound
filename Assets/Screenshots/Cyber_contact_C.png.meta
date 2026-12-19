@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: 2e9a4e6d737d3e34ea8b0fb6b8fcd8b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3594135267110166075
+    second: Cyber_contact_C_0
+  - first:
+      213: 6844944000474981777
+    second: Cyber_contact_C_1
+  - first:
+      213: -3143254613190870019
+    second: Cyber_contact_C_2
+  - first:
+      213: -9108066237826513520
+    second: Cyber_contact_C_3
+  - first:
+      213: 1777451799019507587
+    second: Cyber_contact_C_4
+  - first:
+      213: -130327514473689235
+    second: Cyber_contact_C_5
+  - first:
+      213: -7120600994444820788
+    second: Cyber_contact_C_6
+  - first:
+      213: 4583961721496600256
+    second: Cyber_contact_C_7
+  - first:
+      213: 8598950307674821626
+    second: Cyber_contact_C_8
+  - first:
+      213: 50877807918622103
+    second: Cyber_contact_C_9
+  - first:
+      213: -5311001615881569334
+    second: Cyber_contact_C_10
+  - first:
+      213: -8607056077200558341
+    second: Cyber_contact_C_11
+  - first:
+      213: -2156980970201770685
+    second: Cyber_contact_C_12
+  - first:
+      213: -5611712737113102763
+    second: Cyber_contact_C_13
+  - first:
+      213: 3633201859874303527
+    second: Cyber_contact_C_14
+  - first:
+      213: 900762396605096858
+    second: Cyber_contact_C_15
+  - first:
+      213: -4073934183466138648
+    second: Cyber_contact_C_16
+  - first:
+      213: 3275375197033430520
+    second: Cyber_contact_C_17
+  - first:
+      213: -7813425389455502150
+    second: Cyber_contact_C_18
+  - first:
+      213: 6239567657845759046
+    second: Cyber_contact_C_19
+  - first:
+      213: -4320090451232042836
+    second: Cyber_contact_C_20
+  - first:
+      213: -2789417035587363019
+    second: Cyber_contact_C_21
+  - first:
+      213: -8946695404615322810
+    second: Cyber_contact_C_22
+  - first:
+      213: 7620023743740734662
+    second: Cyber_contact_C_23
+  - first:
+      213: 4892130211354619405
+    second: Cyber_contact_C_24
+  - first:
+      213: -8698646866528708692
+    second: Cyber_contact_C_25
+  - first:
+      213: -746336025764569510
+    second: Cyber_contact_C_26
+  - first:
+      213: -7394230214957357441
+    second: Cyber_contact_C_27
+  - first:
+      213: -4843472423211835850
+    second: Cyber_contact_C_28
+  - first:
+      213: 2700851826062091098
+    second: Cyber_contact_C_29
+  - first:
+      213: 2717203011850897604
+    second: Cyber_contact_C_30
+  - first:
+      213: 6422529976070529700
+    second: Cyber_contact_C_31
+  - first:
+      213: 298180285245618683
+    second: Cyber_contact_C_32
+  - first:
+      213: -7743720456475628505
+    second: Cyber_contact_C_33
+  - first:
+      213: -7675301946824950029
+    second: Cyber_contact_C_34
+  - first:
+      213: -5453857762365789055
+    second: Cyber_contact_C_35
+  - first:
+      213: 4626891636755595469
+    second: Cyber_contact_C_36
+  - first:
+      213: -4416807264595751166
+    second: Cyber_contact_C_37
+  - first:
+      213: -4403688832982685120
+    second: Cyber_contact_C_38
+  - first:
+      213: 3284514213499723069
+    second: Cyber_contact_C_39
+  - first:
+      213: 9177886223696707446
+    second: Cyber_contact_C_40
+  - first:
+      213: 3833574730137213827
+    second: Cyber_contact_C_41
+  - first:
+      213: -3644779781321027551
+    second: Cyber_contact_C_42
+  - first:
+      213: 1512892936238122821
+    second: Cyber_contact_C_43
+  - first:
+      213: -4407783258087585950
+    second: Cyber_contact_C_44
+  - first:
+      213: 4385554745215458290
+    second: Cyber_contact_C_45
+  - first:
+      213: -7788192346972253731
+    second: Cyber_contact_C_46
+  - first:
+      213: 1439959065074954214
+    second: Cyber_contact_C_47
+  - first:
+      213: -6065476640691073760
+    second: Cyber_contact_C_48
+  - first:
+      213: -5958548381314952208
+    second: Cyber_contact_C_49
+  - first:
+      213: -1624617625423961123
+    second: Cyber_contact_C_50
+  - first:
+      213: -1884982639456909577
+    second: Cyber_contact_C_51
+  - first:
+      213: -7068855727516075097
+    second: Cyber_contact_C_52
+  - first:
+      213: -8272125094564018419
+    second: Cyber_contact_C_53
+  - first:
+      213: -8758574939469268953
+    second: Cyber_contact_C_54
+  - first:
+      213: -4882685023438844013
+    second: Cyber_contact_C_55
+  - first:
+      213: 8859675007753559997
+    second: Cyber_contact_C_56
+  - first:
+      213: -3675118528391501859
+    second: Cyber_contact_C_57
+  - first:
+      213: 1132595286968888167
+    second: Cyber_contact_C_58
+  - first:
+      213: -411445439302489530
+    second: Cyber_contact_C_59
+  - first:
+      213: -1311318108385679267
+    second: Cyber_contact_C_60
+  - first:
+      213: -1749276375687789785
+    second: Cyber_contact_C_61
+  - first:
+      213: -3577555336326776945
+    second: Cyber_contact_C_62
+  - first:
+      213: 5592306196152747668
+    second: Cyber_contact_C_63
+  - first:
+      213: -2006146463720242512
+    second: Cyber_contact_C_64
+  - first:
+      213: 4937902227491905882
+    second: Cyber_contact_C_65
+  - first:
+      213: 8803039399157667410
+    second: Cyber_contact_C_66
+  - first:
+      213: -227759524479094971
+    second: Cyber_contact_C_67
+  - first:
+      213: -836164508861713453
+    second: Cyber_contact_C_68
+  - first:
+      213: -1605754069950669679
+    second: Cyber_contact_C_69
+  - first:
+      213: 6535797138757943237
+    second: Cyber_contact_C_70
+  - first:
+      213: 8130289194143538366
+    second: Cyber_contact_C_71
+  - first:
+      213: 6614175661893861290
+    second: Cyber_contact_C_72
+  - first:
+      213: -994832003963115250
+    second: Cyber_contact_C_73
+  - first:
+      213: -7770112399245825341
+    second: Cyber_contact_C_74
+  - first:
+      213: 1246969513374680616
+    second: Cyber_contact_C_75
+  - first:
+      213: -8736701126706593083
+    second: Cyber_contact_C_76
+  - first:
+      213: -1029322697423366621
+    second: Cyber_contact_C_77
+  - first:
+      213: -2221807499039073359
+    second: Cyber_contact_C_78
+  - first:
+      213: -8238822048399017512
+    second: Cyber_contact_C_79
+  - first:
+      213: 2526447591404887873
+    second: Cyber_contact_C_80
+  - first:
+      213: 4063719058908920054
+    second: Cyber_contact_C_81
+  - first:
+      213: -6182804776817150549
+    second: Cyber_contact_C_82
+  - first:
+      213: -7155593228303273130
+    second: Cyber_contact_C_83
+  - first:
+      213: -5137593274972696652
+    second: Cyber_contact_C_84
+  - first:
+      213: 8569599114915283015
+    second: Cyber_contact_C_85
+  - first:
+      213: -7708363619925198706
+    second: Cyber_contact_C_86
+  - first:
+      213: -22871863693357353
+    second: Cyber_contact_C_87
+  - first:
+      213: 4231661923191498883
+    second: Cyber_contact_C_88
+  - first:
+      213: 716233132800215275
+    second: Cyber_contact_C_89
+  - first:
+      213: 3442557869536052744
+    second: Cyber_contact_C_90
+  - first:
+      213: -5591871485004498026
+    second: Cyber_contact_C_91
+  - first:
+      213: -1233445642880385994
+    second: Cyber_contact_C_92
+  - first:
+      213: 507548904180924122
+    second: Cyber_contact_C_93
+  - first:
+      213: 5463313590397351857
+    second: Cyber_contact_C_94
+  - first:
+      213: 8087575193774389366
+    second: Cyber_contact_C_95
+  - first:
+      213: 343008937566662590
+    second: Cyber_contact_C_96
+  - first:
+      213: 2050860751709601113
+    second: Cyber_contact_C_97
+  - first:
+      213: -139294904521965598
+    second: Cyber_contact_C_98
+  - first:
+      213: -5650369787595095844
+    second: Cyber_contact_C_99
+  - first:
+      213: 6996514279962988436
+    second: Cyber_contact_C_100
+  - first:
+      213: -7350588534742339182
+    second: Cyber_contact_C_101
+  - first:
+      213: -1087901668308425243
+    second: Cyber_contact_C_102
+  - first:
+      213: -4431364654536943001
+    second: Cyber_contact_C_103
+  - first:
+      213: 8071382004189763544
+    second: Cyber_contact_C_104
+  - first:
+      213: -4750461197655066227
+    second: Cyber_contact_C_105
+  - first:
+      213: 7639191062064160389
+    second: Cyber_contact_C_106
+  - first:
+      213: -4571103163099240021
+    second: Cyber_contact_C_107
+  - first:
+      213: 5614351775837088311
+    second: Cyber_contact_C_108
+  - first:
+      213: -1849608762182255488
+    second: Cyber_contact_C_109
+  - first:
+      213: -5634637176073283791
+    second: Cyber_contact_C_110
+  - first:
+      213: 5190741060060587500
+    second: Cyber_contact_C_111
+  - first:
+      213: -4396341440510689312
+    second: Cyber_contact_C_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cyber_contact_C_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 378
+        width: 28
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e1ece9bfee0e130800000000000000
+      internalID: 3594135267110166075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_1
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 409
+        width: 17
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195a0c76d402efe50800000000000000
+      internalID: 6844944000474981777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_2
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 403
+        width: 11
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb762e359ae064d0800000000000000
+      internalID: -3143254613190870019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 409
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0954f976306a99180800000000000000
+      internalID: -9108066237826513520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_4
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 400
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fcfed6ef6caa810800000000000000
+      internalID: 1777451799019507587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_5
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 418
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f065be0dbf03ef0800000000000000
+      internalID: -130327514473689235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_6
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 404
+        width: 17
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceb2d24f1b8e2d90800000000000000
+      internalID: -7120600994444820788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_7
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 418
+        width: 50
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cefac916e08d9f30800000000000000
+      internalID: 4583961721496600256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_8
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 415
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af39132eebb955770800000000000000
+      internalID: 8598950307674821626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_9
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 378
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a0f3c811c4b000800000000000000
+      internalID: 50877807918622103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_10
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 379
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb7ad35b288b46b0800000000000000
+      internalID: -5311001615881569334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_11
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 378
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6f79499189d8880800000000000000
+      internalID: -8607056077200558341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 378
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34598db5c3dd012e0800000000000000
+      internalID: -2156980970201770685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 378
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556a6da6ff03f12b0800000000000000
+      internalID: -5611712737113102763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_14
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 378
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ea81f87d9bb6230800000000000000
+      internalID: 3633201859874303527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_15
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 379
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a932da490a6208c00800000000000000
+      internalID: 900762396605096858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_16
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 378
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e30e2cd17a7677c0800000000000000
+      internalID: -4073934183466138648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_17
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 379
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd7d455368747d20800000000000000
+      internalID: 3275375197033430520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 379
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab49c7e6103219390800000000000000
+      internalID: -7813425389455502150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_19
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 379
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c99e5e9b5679650800000000000000
+      internalID: 6239567657845759046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_20
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 379
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0d1c89f94fb04c0800000000000000
+      internalID: -4320090451232042836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_21
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 379
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f546f2cfff949d0800000000000000
+      internalID: -2789417035587363019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_22
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 378
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643b84e5ee3f6d380800000000000000
+      internalID: -8946695404615322810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_23
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 379
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc65b9e833cfb960800000000000000
+      internalID: 7620023743740734662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_24
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 336
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eafb2f18654e340800000000000000
+      internalID: 4892130211354619405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 339
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7ddf523c2384780800000000000000
+      internalID: -8698646866528708692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_26
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 333
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ed93db65b74a5f0800000000000000
+      internalID: -746336025764569510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_27
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 335
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76a10abbca626990800000000000000
+      internalID: -7394230214957357441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_28
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 335
+        width: 46
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ede0f2e7788ccb0800000000000000
+      internalID: -4843472423211835850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_29
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 335
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5365631d6a5b7520800000000000000
+      internalID: 2700851826062091098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_30
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 337
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c88eff2eb175b520800000000000000
+      internalID: 2717203011850897604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_31
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 323
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a26bf63cf8612950800000000000000
+      internalID: 6422529976070529700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_32
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 330
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9f61db369532400800000000000000
+      internalID: 298180285245618683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_33
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 298
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c28d7d547c88490800000000000000
+      internalID: -7743720456475628505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_34
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe72ab7b89db7590800000000000000
+      internalID: -7675301946824950029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_35
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c2eaac2410054b0800000000000000
+      internalID: -5453857762365789055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_36
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc00b07ed65063040800000000000000
+      internalID: 4626891636755595469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_37
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fc760b13954b2c0800000000000000
+      internalID: -4416807264595751166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_38
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 298
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a66b09654f2e2c0800000000000000
+      internalID: -4403688832982685120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_39
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d5f5b6640f49d20800000000000000
+      internalID: 3284514213499723069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_40
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb468d4e66e5f70800000000000000
+      internalID: 9177886223696707446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_41
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 298
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b1eb9e7e7933530800000000000000
+      internalID: 3833574730137213827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_42
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12095d989142b6dc0800000000000000
+      internalID: -3644779781321027551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_43
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547cbaf1c10eef410800000000000000
+      internalID: 1512892936238122821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_44
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26786ceea7864d2c0800000000000000
+      internalID: -4407783258087585950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_45
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 298
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb989b1ece9cdc30800000000000000
+      internalID: 4385554745215458290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_46
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd19d44f258cae390800000000000000
+      internalID: -7788192346972253731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_47
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 298
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef65e4f323cbf310800000000000000
+      internalID: 1439959065074954214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_48
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 298
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02dcd2ea12913dba0800000000000000
+      internalID: -6065476640691073760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_49
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 298
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f35eb221dbfe4da0800000000000000
+      internalID: -5958548381314952208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_50
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 255
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd324c490e23479e0800000000000000
+      internalID: -1624617625423961123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_51
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 248
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f68467c64237d5e0800000000000000
+      internalID: -1884982639456909577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_52
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 245
+        width: 27
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab3be01b2166ed90800000000000000
+      internalID: -7068855727516075097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_53
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 250
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07cae8dd02833d80800000000000000
+      internalID: -8272125094564018419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_54
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 254
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728bb4a5f7a437680800000000000000
+      internalID: -8758574939469268953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_55
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 250
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fcecb37d73d3cb0800000000000000
+      internalID: -4882685023438844013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_56
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 242
+        width: 25
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf9e8e9a73e3fa70800000000000000
+      internalID: 8859675007753559997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_57
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 253
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7a4c78b2b5ffcc0800000000000000
+      internalID: -3675118528391501859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_58
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 251
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bef0aa969c7bf00800000000000000
+      internalID: 1132595286968888167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_59
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 217
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64aabe98d804a4af0800000000000000
+      internalID: -411445439302489530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_60
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 217
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58622ac0234dcde0800000000000000
+      internalID: -1311318108385679267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_61
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7238525876259b7e0800000000000000
+      internalID: -1749276375687789785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_62
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8770f55068f95ec0800000000000000
+      internalID: -3577555336326776945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_63
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49686e82bdcdb9d40800000000000000
+      internalID: 5592306196152747668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_64
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b28c869b6cb824e0800000000000000
+      internalID: -2006146463720242512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_65
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 218
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51e34de9e3f68440800000000000000
+      internalID: 4937902227491905882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_66
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 217
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2569f8a61bdaa2a70800000000000000
+      internalID: 8803039399157667410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_67
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 217
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f26315be5d6dcf0800000000000000
+      internalID: -227759524479094971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_68
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d332833fc85564f0800000000000000
+      internalID: -836164508861713453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_69
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19cd3f75e2737b9e0800000000000000
+      internalID: -1605754069950669679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_70
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf7eab9ed0d3ba50800000000000000
+      internalID: 6535797138757943237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_71
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc5f1a22f694d070800000000000000
+      internalID: 8130289194143538366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_72
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafb73998b54acb50800000000000000
+      internalID: 6614175661893861290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_73
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 218
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09a6903095a132f0800000000000000
+      internalID: -994832003963115250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_74
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 217
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca2812d0f30b2490800000000000000
+      internalID: -7770112399245825341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_75
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 218
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826807a6a202e4110800000000000000
+      internalID: 1246969513374680616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_76
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 176
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c206e14d9001c680800000000000000
+      internalID: -8736701126706593083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_77
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 180
+        width: 41
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32655d4d57c17b1f0800000000000000
+      internalID: -1029322697423366621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_78
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 163
+        width: 22
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb1a7ce9dd8a21e0800000000000000
+      internalID: -2221807499039073359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_79
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 162
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d935858ff2d9ad80800000000000000
+      internalID: -8238822048399017512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_80
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 165
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f545dd2bebf0320800000000000000
+      internalID: 2526447591404887873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_81
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 161
+        width: 22
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8304d14fa356830800000000000000
+      internalID: 4063719058908920054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_82
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 164
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5b93a30d3423aa0800000000000000
+      internalID: -6182804776817150549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_83
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 173
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653facdeed932bc90800000000000000
+      internalID: -7155593228303273130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_84
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 173
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf01d4f22a93b8b0800000000000000
+      internalID: -5137593274972696652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_85
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 137
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7400708cdf45de670800000000000000
+      internalID: 8569599114915283015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_86
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 137
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8870dad024660590800000000000000
+      internalID: -7708363619925198706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_87
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dec431492ebeaff0800000000000000
+      internalID: -22871863693357353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_88
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 137
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388206d4912e9ba30800000000000000
+      internalID: 4231661923191498883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_89
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be80ce05d3290f900800000000000000
+      internalID: 716233132800215275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_90
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8060c64942c66cf20800000000000000
+      internalID: 3442557869536052744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_91
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 137
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bbbaae28ea562b0800000000000000
+      internalID: -5591871485004498026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_92
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 137
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c7c5e09bbe1eee0800000000000000
+      internalID: -1233445642880385994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_93
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adeb7db0a0d2b0700800000000000000
+      internalID: 507548904180924122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_94
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7b23cb3c691db40800000000000000
+      internalID: 5463313590397351857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_95
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678fe27f9c6dc3070800000000000000
+      internalID: 8087575193774389366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_96
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 137
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfe176bfcc92c400800000000000000
+      internalID: 343008937566662590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_97
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 137
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95df07ddcfe167c10800000000000000
+      internalID: 2050860751709601113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_98
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 137
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef32f8b500211ef0800000000000000
+      internalID: -139294904521965598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_99
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 137
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd08bc87d9ad591b0800000000000000
+      internalID: -5650369787595095844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_100
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 137
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49f44232bac981160800000000000000
+      internalID: 6996514279962988436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_101
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 90
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291bf983ca67df990800000000000000
+      internalID: -7350588534742339182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_102
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 91
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5ebe5523ff6e0f0800000000000000
+      internalID: -1087901668308425243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_103
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 86
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a9a183351a082c0800000000000000
+      internalID: -4431364654536943001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_104
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 89
+        width: 65
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d716363b2f430070800000000000000
+      internalID: 8071382004189763544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_105
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d893e72b5b8f21eb0800000000000000
+      internalID: -4750461197655066227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_106
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e5ca9fbcbd30a60800000000000000
+      internalID: 7639191062064160389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_107
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 56
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba92ec354ed2090c0800000000000000
+      internalID: -4571103163099240021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_108
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a6adaa13f2aed40800000000000000
+      internalID: 5614351775837088311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_109
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c3da461aed456e0800000000000000
+      internalID: -1849608762182255488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_110
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 56
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13711f9875fbdc1b0800000000000000
+      internalID: -5634637176073283791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_111
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce522fd0e77390840800000000000000
+      internalID: 5190741060060587500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cyber_contact_C_112
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 56
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eff70fa0ce0df2c0800000000000000
+      internalID: -4396341440510689312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cyber_contact_C_0: 3594135267110166075
+      Cyber_contact_C_1: 6844944000474981777
+      Cyber_contact_C_10: -5311001615881569334
+      Cyber_contact_C_100: 6996514279962988436
+      Cyber_contact_C_101: -7350588534742339182
+      Cyber_contact_C_102: -1087901668308425243
+      Cyber_contact_C_103: -4431364654536943001
+      Cyber_contact_C_104: 8071382004189763544
+      Cyber_contact_C_105: -4750461197655066227
+      Cyber_contact_C_106: 7639191062064160389
+      Cyber_contact_C_107: -4571103163099240021
+      Cyber_contact_C_108: 5614351775837088311
+      Cyber_contact_C_109: -1849608762182255488
+      Cyber_contact_C_11: -8607056077200558341
+      Cyber_contact_C_110: -5634637176073283791
+      Cyber_contact_C_111: 5190741060060587500
+      Cyber_contact_C_112: -4396341440510689312
+      Cyber_contact_C_12: -2156980970201770685
+      Cyber_contact_C_13: -5611712737113102763
+      Cyber_contact_C_14: 3633201859874303527
+      Cyber_contact_C_15: 900762396605096858
+      Cyber_contact_C_16: -4073934183466138648
+      Cyber_contact_C_17: 3275375197033430520
+      Cyber_contact_C_18: -7813425389455502150
+      Cyber_contact_C_19: 6239567657845759046
+      Cyber_contact_C_2: -3143254613190870019
+      Cyber_contact_C_20: -4320090451232042836
+      Cyber_contact_C_21: -2789417035587363019
+      Cyber_contact_C_22: -8946695404615322810
+      Cyber_contact_C_23: 7620023743740734662
+      Cyber_contact_C_24: 4892130211354619405
+      Cyber_contact_C_25: -8698646866528708692
+      Cyber_contact_C_26: -746336025764569510
+      Cyber_contact_C_27: -7394230214957357441
+      Cyber_contact_C_28: -4843472423211835850
+      Cyber_contact_C_29: 2700851826062091098
+      Cyber_contact_C_3: -9108066237826513520
+      Cyber_contact_C_30: 2717203011850897604
+      Cyber_contact_C_31: 6422529976070529700
+      Cyber_contact_C_32: 298180285245618683
+      Cyber_contact_C_33: -7743720456475628505
+      Cyber_contact_C_34: -7675301946824950029
+      Cyber_contact_C_35: -5453857762365789055
+      Cyber_contact_C_36: 4626891636755595469
+      Cyber_contact_C_37: -4416807264595751166
+      Cyber_contact_C_38: -4403688832982685120
+      Cyber_contact_C_39: 3284514213499723069
+      Cyber_contact_C_4: 1777451799019507587
+      Cyber_contact_C_40: 9177886223696707446
+      Cyber_contact_C_41: 3833574730137213827
+      Cyber_contact_C_42: -3644779781321027551
+      Cyber_contact_C_43: 1512892936238122821
+      Cyber_contact_C_44: -4407783258087585950
+      Cyber_contact_C_45: 4385554745215458290
+      Cyber_contact_C_46: -7788192346972253731
+      Cyber_contact_C_47: 1439959065074954214
+      Cyber_contact_C_48: -6065476640691073760
+      Cyber_contact_C_49: -5958548381314952208
+      Cyber_contact_C_5: -130327514473689235
+      Cyber_contact_C_50: -1624617625423961123
+      Cyber_contact_C_51: -1884982639456909577
+      Cyber_contact_C_52: -7068855727516075097
+      Cyber_contact_C_53: -8272125094564018419
+      Cyber_contact_C_54: -8758574939469268953
+      Cyber_contact_C_55: -4882685023438844013
+      Cyber_contact_C_56: 8859675007753559997
+      Cyber_contact_C_57: -3675118528391501859
+      Cyber_contact_C_58: 1132595286968888167
+      Cyber_contact_C_59: -411445439302489530
+      Cyber_contact_C_6: -7120600994444820788
+      Cyber_contact_C_60: -1311318108385679267
+      Cyber_contact_C_61: -1749276375687789785
+      Cyber_contact_C_62: -3577555336326776945
+      Cyber_contact_C_63: 5592306196152747668
+      Cyber_contact_C_64: -2006146463720242512
+      Cyber_contact_C_65: 4937902227491905882
+      Cyber_contact_C_66: 8803039399157667410
+      Cyber_contact_C_67: -227759524479094971
+      Cyber_contact_C_68: -836164508861713453
+      Cyber_contact_C_69: -1605754069950669679
+      Cyber_contact_C_7: 4583961721496600256
+      Cyber_contact_C_70: 6535797138757943237
+      Cyber_contact_C_71: 8130289194143538366
+      Cyber_contact_C_72: 6614175661893861290
+      Cyber_contact_C_73: -994832003963115250
+      Cyber_contact_C_74: -7770112399245825341
+      Cyber_contact_C_75: 1246969513374680616
+      Cyber_contact_C_76: -8736701126706593083
+      Cyber_contact_C_77: -1029322697423366621
+      Cyber_contact_C_78: -2221807499039073359
+      Cyber_contact_C_79: -8238822048399017512
+      Cyber_contact_C_8: 8598950307674821626
+      Cyber_contact_C_80: 2526447591404887873
+      Cyber_contact_C_81: 4063719058908920054
+      Cyber_contact_C_82: -6182804776817150549
+      Cyber_contact_C_83: -7155593228303273130
+      Cyber_contact_C_84: -5137593274972696652
+      Cyber_contact_C_85: 8569599114915283015
+      Cyber_contact_C_86: -7708363619925198706
+      Cyber_contact_C_87: -22871863693357353
+      Cyber_contact_C_88: 4231661923191498883
+      Cyber_contact_C_89: 716233132800215275
+      Cyber_contact_C_9: 50877807918622103
+      Cyber_contact_C_90: 3442557869536052744
+      Cyber_contact_C_91: -5591871485004498026
+      Cyber_contact_C_92: -1233445642880385994
+      Cyber_contact_C_93: 507548904180924122
+      Cyber_contact_C_94: 5463313590397351857
+      Cyber_contact_C_95: 8087575193774389366
+      Cyber_contact_C_96: 343008937566662590
+      Cyber_contact_C_97: 2050860751709601113
+      Cyber_contact_C_98: -139294904521965598
+      Cyber_contact_C_99: -5650369787595095844
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

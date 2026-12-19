@@ -1,0 +1,973 @@
+fileFormatVersion: 2
+guid: e90d89239ab330c44a3cc590819d5f48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5139863445624406558
+    second: FrostWitch-ice_bolt_and_frost_trap_0
+  - first:
+      213: -964377537770596226
+    second: FrostWitch-ice_bolt_and_frost_trap_1
+  - first:
+      213: -523652964296343752
+    second: FrostWitch-ice_bolt_and_frost_trap_2
+  - first:
+      213: 8923994304471415428
+    second: FrostWitch-ice_bolt_and_frost_trap_3
+  - first:
+      213: -7230397821219226
+    second: FrostWitch-ice_bolt_and_frost_trap_4
+  - first:
+      213: 7500837840509136794
+    second: FrostWitch-ice_bolt_and_frost_trap_5
+  - first:
+      213: -4260965190812000367
+    second: FrostWitch-ice_bolt_and_frost_trap_6
+  - first:
+      213: -1471068677389878200
+    second: FrostWitch-ice_bolt_and_frost_trap_7
+  - first:
+      213: -9001309921342401006
+    second: FrostWitch-ice_bolt_and_frost_trap_8
+  - first:
+      213: 1214757637496446829
+    second: FrostWitch-ice_bolt_and_frost_trap_9
+  - first:
+      213: 236610219459373974
+    second: FrostWitch-ice_bolt_and_frost_trap_10
+  - first:
+      213: 4010549148066820423
+    second: FrostWitch-ice_bolt_and_frost_trap_11
+  - first:
+      213: -2006707904580002238
+    second: FrostWitch-ice_bolt_and_frost_trap_12
+  - first:
+      213: 6899825242687151979
+    second: FrostWitch-ice_bolt_and_frost_trap_13
+  - first:
+      213: -5720212721248176417
+    second: FrostWitch-ice_bolt_and_frost_trap_14
+  - first:
+      213: -7404299175960834817
+    second: FrostWitch-ice_bolt_and_frost_trap_15
+  - first:
+      213: 1031416446732560386
+    second: FrostWitch-ice_bolt_and_frost_trap_16
+  - first:
+      213: 8049129853431202944
+    second: FrostWitch-ice_bolt_and_frost_trap_17
+  - first:
+      213: 7356945933301908368
+    second: FrostWitch-ice_bolt_and_frost_trap_18
+  - first:
+      213: -9044511767082439950
+    second: FrostWitch-ice_bolt_and_frost_trap_19
+  - first:
+      213: 4854805136495025172
+    second: FrostWitch-ice_bolt_and_frost_trap_20
+  - first:
+      213: 5847285346194911841
+    second: FrostWitch-ice_bolt_and_frost_trap_21
+  - first:
+      213: 1481523770271435407
+    second: FrostWitch-ice_bolt_and_frost_trap_22
+  - first:
+      213: -3869718102989135950
+    second: FrostWitch-ice_bolt_and_frost_trap_23
+  - first:
+      213: -2776112971545752553
+    second: FrostWitch-ice_bolt_and_frost_trap_24
+  - first:
+      213: 6503361028752900626
+    second: FrostWitch-ice_bolt_and_frost_trap_25
+  - first:
+      213: 4644369663116774667
+    second: FrostWitch-ice_bolt_and_frost_trap_26
+  - first:
+      213: -272248075575315941
+    second: FrostWitch-ice_bolt_and_frost_trap_27
+  - first:
+      213: 4055096753410212983
+    second: FrostWitch-ice_bolt_and_frost_trap_28
+  - first:
+      213: -6109096304491534355
+    second: FrostWitch-ice_bolt_and_frost_trap_29
+  - first:
+      213: -5587828430709735337
+    second: FrostWitch-ice_bolt_and_frost_trap_30
+  - first:
+      213: -5039130092326089329
+    second: FrostWitch-ice_bolt_and_frost_trap_31
+  - first:
+      213: -1578704478550261848
+    second: FrostWitch-ice_bolt_and_frost_trap_32
+  - first:
+      213: 4683081196975975750
+    second: FrostWitch-ice_bolt_and_frost_trap_33
+  - first:
+      213: 5983483507767649842
+    second: FrostWitch-ice_bolt_and_frost_trap_34
+  - first:
+      213: 1077163898552107527
+    second: FrostWitch-ice_bolt_and_frost_trap_35
+  - first:
+      213: -5964944929059187016
+    second: FrostWitch-ice_bolt_and_frost_trap_36
+  - first:
+      213: -7013622618163122823
+    second: FrostWitch-ice_bolt_and_frost_trap_37
+  - first:
+      213: 2532049892624721905
+    second: FrostWitch-ice_bolt_and_frost_trap_38
+  - first:
+      213: -2387864887502756039
+    second: FrostWitch-ice_bolt_and_frost_trap_39
+  - first:
+      213: -728053893758666466
+    second: FrostWitch-ice_bolt_and_frost_trap_40
+  - first:
+      213: 7021427009185579404
+    second: FrostWitch-ice_bolt_and_frost_trap_41
+  - first:
+      213: -514868050277163568
+    second: FrostWitch-ice_bolt_and_frost_trap_42
+  - first:
+      213: 2048613369839095476
+    second: FrostWitch-ice_bolt_and_frost_trap_43
+  - first:
+      213: 7208697760743396115
+    second: FrostWitch-ice_bolt_and_frost_trap_44
+  - first:
+      213: 2739969787028112596
+    second: FrostWitch-ice_bolt_and_frost_trap_45
+  - first:
+      213: -7394919144677899199
+    second: FrostWitch-ice_bolt_and_frost_trap_46
+  - first:
+      213: 5476211126172101320
+    second: FrostWitch-ice_bolt_and_frost_trap_47
+  - first:
+      213: -4580281087850965048
+    second: FrostWitch-ice_bolt_and_frost_trap_48
+  - first:
+      213: -8293067261900149168
+    second: FrostWitch-ice_bolt_and_frost_trap_49
+  - first:
+      213: -3352915204655052660
+    second: FrostWitch-ice_bolt_and_frost_trap_50
+  - first:
+      213: 9113706604840351827
+    second: FrostWitch-ice_bolt_and_frost_trap_51
+  - first:
+      213: -2970129526105611030
+    second: FrostWitch-ice_bolt_and_frost_trap_52
+  - first:
+      213: -8063405847883699765
+    second: FrostWitch-ice_bolt_and_frost_trap_53
+  - first:
+      213: 54068166015834409
+    second: FrostWitch-ice_bolt_and_frost_trap_54
+  - first:
+      213: -4976686033318461866
+    second: FrostWitch-ice_bolt_and_frost_trap_55
+  - first:
+      213: 4777830502092736904
+    second: FrostWitch-ice_bolt_and_frost_trap_56
+  - first:
+      213: -3223565868723215869
+    second: FrostWitch-ice_bolt_and_frost_trap_57
+  - first:
+      213: 7420327006970621294
+    second: FrostWitch-ice_bolt_and_frost_trap_58
+  - first:
+      213: -4938300084353018979
+    second: FrostWitch-ice_bolt_and_frost_trap_59
+  - first:
+      213: 1727706674663827759
+    second: FrostWitch-ice_bolt_and_frost_trap_60
+  - first:
+      213: -9186094575260187086
+    second: FrostWitch-ice_bolt_and_frost_trap_61
+  - first:
+      213: -5899006017738433153
+    second: FrostWitch-ice_bolt_and_frost_trap_62
+  - first:
+      213: 773813079852167548
+    second: FrostWitch-ice_bolt_and_frost_trap_63
+  - first:
+      213: 3674129556037382237
+    second: FrostWitch-ice_bolt_and_frost_trap_64
+  - first:
+      213: 4280858829548922084
+    second: FrostWitch-ice_bolt_and_frost_trap_65
+  - first:
+      213: 2290303547823772459
+    second: FrostWitch-ice_bolt_and_frost_trap_66
+  - first:
+      213: 1412013458719602791
+    second: FrostWitch-ice_bolt_and_frost_trap_67
+  - first:
+      213: 3132593405158274138
+    second: FrostWitch-ice_bolt_and_frost_trap_68
+  - first:
+      213: -5974301366845824306
+    second: FrostWitch-ice_bolt_and_frost_trap_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1058
+        width: 130
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1245765296745740800000000000000
+      internalID: 5139863445624406558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1058
+        width: 130
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7851d72db7dd92f0800000000000000
+      internalID: -964377537770596226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_2
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1058
+        width: 130
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f3985476c9bb8f0800000000000000
+      internalID: -523652964296343752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_3
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 1058
+        width: 118
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ab0afd98568db70800000000000000
+      internalID: 8923994304471415428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_4
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1058
+        width: 113
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e0842ddff46eff0800000000000000
+      internalID: -7230397821219226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 802
+        width: 144
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fea595644581860800000000000000
+      internalID: 7500837840509136794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 802
+        width: 187
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f98590cb20ed4c0800000000000000
+      internalID: -4260965190812000367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_17
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 802
+        width: 211
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08442c0a4f044bf60800000000000000
+      internalID: 8049129853431202944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_21
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 802
+        width: 224
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1627b48ca0bb52150800000000000000
+      internalID: 5847285346194911841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_24
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 802
+        width: 212
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c49aaf5f34979d0800000000000000
+      internalID: -2776112971545752553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_39
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 546
+        width: 131
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93725c849899cded0800000000000000
+      internalID: -2387864887502756039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_42
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 546
+        width: 201
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd18057c32dad8f0800000000000000
+      internalID: -514868050277163568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_0
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 549
+        width: 180
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313934a8b607a0460800000000000000
+      internalID: 7208697760743396115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-ice_bolt_and_frost_trap_45
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 546
+        width: 186
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d40d1b1104560620800000000000000
+      internalID: 2739969787028112596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_2
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 542
+        width: 201
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c714333e929f60c0800000000000000
+      internalID: -4580281087850965048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_3
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 280
+        width: 229
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d935bddcc32a77bb0800000000000000
+      internalID: -4938300084353018979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_4
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 275
+        width: 229
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29a86b111c0af710800000000000000
+      internalID: 1727706674663827759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_5
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 275
+        width: 228
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236497067af648080800000000000000
+      internalID: -9186094575260187086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_6
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 276
+        width: 228
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d1fc8f745822ea0800000000000000
+      internalID: -5899006017738433153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_7
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 276
+        width: 223
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71b32375e22dba00800000000000000
+      internalID: 773813079852167548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_8
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 20
+        width: 216
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d503f566d512df230800000000000000
+      internalID: 3674129556037382237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_9
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 22
+        width: 214
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4abdcac6aa86b30800000000000000
+      internalID: 4280858829548922084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_10
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 21
+        width: 197
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7687d0172ca789310800000000000000
+      internalID: 1412013458719602791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_11
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 34
+        width: 130
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54b034da15397b20800000000000000
+      internalID: 3132593405158274138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: frost_trap_12
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 35
+        width: 130
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec226006f84071da0800000000000000
+      internalID: -5974301366845824306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a4923ce100b0337489976732611fa6e0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWitch-ice_bolt_and_frost_trap_0: 5139863445624406558
+      FrostWitch-ice_bolt_and_frost_trap_1: -964377537770596226
+      FrostWitch-ice_bolt_and_frost_trap_10: 236610219459373974
+      FrostWitch-ice_bolt_and_frost_trap_11: 4010549148066820423
+      FrostWitch-ice_bolt_and_frost_trap_12: -2006707904580002238
+      FrostWitch-ice_bolt_and_frost_trap_13: 6899825242687151979
+      FrostWitch-ice_bolt_and_frost_trap_14: -5720212721248176417
+      FrostWitch-ice_bolt_and_frost_trap_15: -7404299175960834817
+      FrostWitch-ice_bolt_and_frost_trap_16: 1031416446732560386
+      FrostWitch-ice_bolt_and_frost_trap_17: 8049129853431202944
+      FrostWitch-ice_bolt_and_frost_trap_18: 7356945933301908368
+      FrostWitch-ice_bolt_and_frost_trap_19: -9044511767082439950
+      FrostWitch-ice_bolt_and_frost_trap_2: -523652964296343752
+      FrostWitch-ice_bolt_and_frost_trap_20: 4854805136495025172
+      FrostWitch-ice_bolt_and_frost_trap_21: 5847285346194911841
+      FrostWitch-ice_bolt_and_frost_trap_22: 1481523770271435407
+      FrostWitch-ice_bolt_and_frost_trap_23: -3869718102989135950
+      FrostWitch-ice_bolt_and_frost_trap_24: -2776112971545752553
+      FrostWitch-ice_bolt_and_frost_trap_25: 6503361028752900626
+      FrostWitch-ice_bolt_and_frost_trap_26: 4644369663116774667
+      FrostWitch-ice_bolt_and_frost_trap_27: -272248075575315941
+      FrostWitch-ice_bolt_and_frost_trap_28: 4055096753410212983
+      FrostWitch-ice_bolt_and_frost_trap_29: -6109096304491534355
+      FrostWitch-ice_bolt_and_frost_trap_3: 8923994304471415428
+      FrostWitch-ice_bolt_and_frost_trap_30: -5587828430709735337
+      FrostWitch-ice_bolt_and_frost_trap_31: -5039130092326089329
+      FrostWitch-ice_bolt_and_frost_trap_32: -1578704478550261848
+      FrostWitch-ice_bolt_and_frost_trap_33: 4683081196975975750
+      FrostWitch-ice_bolt_and_frost_trap_34: 5983483507767649842
+      FrostWitch-ice_bolt_and_frost_trap_35: 1077163898552107527
+      FrostWitch-ice_bolt_and_frost_trap_36: -5964944929059187016
+      FrostWitch-ice_bolt_and_frost_trap_37: -7013622618163122823
+      FrostWitch-ice_bolt_and_frost_trap_38: 2532049892624721905
+      FrostWitch-ice_bolt_and_frost_trap_39: -2387864887502756039
+      FrostWitch-ice_bolt_and_frost_trap_4: -7230397821219226
+      FrostWitch-ice_bolt_and_frost_trap_40: -728053893758666466
+      FrostWitch-ice_bolt_and_frost_trap_41: 7021427009185579404
+      FrostWitch-ice_bolt_and_frost_trap_42: -514868050277163568
+      FrostWitch-ice_bolt_and_frost_trap_43: 2048613369839095476
+      FrostWitch-ice_bolt_and_frost_trap_45: 2739969787028112596
+      FrostWitch-ice_bolt_and_frost_trap_46: -7394919144677899199
+      FrostWitch-ice_bolt_and_frost_trap_47: 5476211126172101320
+      FrostWitch-ice_bolt_and_frost_trap_49: -8293067261900149168
+      FrostWitch-ice_bolt_and_frost_trap_5: 7500837840509136794
+      FrostWitch-ice_bolt_and_frost_trap_50: -3352915204655052660
+      FrostWitch-ice_bolt_and_frost_trap_51: 9113706604840351827
+      FrostWitch-ice_bolt_and_frost_trap_52: -2970129526105611030
+      FrostWitch-ice_bolt_and_frost_trap_53: -8063405847883699765
+      FrostWitch-ice_bolt_and_frost_trap_54: 54068166015834409
+      FrostWitch-ice_bolt_and_frost_trap_55: -4976686033318461866
+      FrostWitch-ice_bolt_and_frost_trap_56: 4777830502092736904
+      FrostWitch-ice_bolt_and_frost_trap_57: -3223565868723215869
+      FrostWitch-ice_bolt_and_frost_trap_58: 7420327006970621294
+      FrostWitch-ice_bolt_and_frost_trap_6: -4260965190812000367
+      FrostWitch-ice_bolt_and_frost_trap_66: 2290303547823772459
+      FrostWitch-ice_bolt_and_frost_trap_7: -1471068677389878200
+      FrostWitch-ice_bolt_and_frost_trap_8: -9001309921342401006
+      FrostWitch-ice_bolt_and_frost_trap_9: 1214757637496446829
+      frost_trap_0: 7208697760743396115
+      frost_trap_10: 1412013458719602791
+      frost_trap_11: 3132593405158274138
+      frost_trap_12: -5974301366845824306
+      frost_trap_2: -4580281087850965048
+      frost_trap_3: -4938300084353018979
+      frost_trap_4: 1727706674663827759
+      frost_trap_5: -9186094575260187086
+      frost_trap_6: -5899006017738433153
+      frost_trap_7: 773813079852167548
+      frost_trap_8: 3674129556037382237
+      frost_trap_9: 4280858829548922084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

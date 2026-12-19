@@ -1,0 +1,388 @@
+fileFormatVersion: 2
+guid: a16d3f2695280284daf10999d4498547
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6118616225273069160
+    second: Barrage_0
+  - first:
+      213: -4156554666078601281
+    second: Barrage_1
+  - first:
+      213: -7966483125953540560
+    second: Barrage_2
+  - first:
+      213: 3223288768851462005
+    second: Barrage_3
+  - first:
+      213: -8266530123415658834
+    second: Barrage_4
+  - first:
+      213: 8282535608065646986
+    second: Barrage_5
+  - first:
+      213: 4828511159006710444
+    second: Barrage_6
+  - first:
+      213: -4016265242620135764
+    second: Barrage_7
+  - first:
+      213: 5648888530208893893
+    second: Barrage_8
+  - first:
+      213: 9161609025052211078
+    second: Barrage_9
+  - first:
+      213: -1157877430479272997
+    second: Barrage_10
+  - first:
+      213: 271163891938639182
+    second: Barrage_11
+  - first:
+      213: 1573720091864519732
+    second: Barrage_12
+  - first:
+      213: 1108325110719653063
+    second: Barrage_13
+  - first:
+      213: 1645408154839329701
+    second: Barrage_14
+  - first:
+      213: -1932560471841943833
+    second: Barrage_15
+  - first:
+      213: -6964990959170629923
+    second: Barrage_16
+  - first:
+      213: -3572070938759555947
+    second: Barrage_17
+  - first:
+      213: 8971010296162201970
+    second: Barrage_18
+  - first:
+      213: -7724636655469200328
+    second: Barrage_19
+  - first:
+      213: -6680471130411940383
+    second: Barrage_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barrage_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010df594fa83e5942a612321cb755929
+      internalID: -1695956959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_01
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae5137b16e6ec44198a51ba9795f92c
+      internalID: -333005252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_02
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3eae6be7b1083d4d85a2f2845f34708
+      internalID: 301249713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_03
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b73a00add6df6f48a5a3565978e23c8
+      internalID: 812506395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_04
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db8b1e04f7ced9f46b0b5dab6e282abd
+      internalID: 1333737566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_05
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ab60d0a8e3fd941a646473fc93a6df
+      internalID: 725897160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barrage_06
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 0
+        width: 225
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5, y: 0.022099448}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 177f297c5e854b146af2d83e6c393252
+      internalID: 970219264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 193145891d2380c46a94ac3a42d42244
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barrage_0: -6118616225273069160
+      Barrage_00: -1695956959
+      Barrage_01: -333005252
+      Barrage_02: 301249713
+      Barrage_03: 812506395
+      Barrage_04: 1333737566
+      Barrage_05: 725897160
+      Barrage_06: 970219264
+      Barrage_1: -4156554666078601281
+      Barrage_10: -1157877430479272997
+      Barrage_11: 271163891938639182
+      Barrage_12: 1573720091864519732
+      Barrage_13: 1108325110719653063
+      Barrage_14: 1645408154839329701
+      Barrage_15: -1932560471841943833
+      Barrage_16: -6964990959170629923
+      Barrage_17: -3572070938759555947
+      Barrage_18: 8971010296162201970
+      Barrage_19: -7724636655469200328
+      Barrage_2: -7966483125953540560
+      Barrage_20: -6680471130411940383
+      Barrage_3: 3223288768851462005
+      Barrage_4: -8266530123415658834
+      Barrage_5: 8282535608065646986
+      Barrage_6: 4828511159006710444
+      Barrage_7: -4016265242620135764
+      Barrage_8: 5648888530208893893
+      Barrage_9: 9161609025052211078
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: 8a079360f0b3811418a5132c3135fa3e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4207531887134279278
+    second: Level9_contact_B_0
+  - first:
+      213: -8425634340731093686
+    second: Level9_contact_B_1
+  - first:
+      213: 6912806559212176205
+    second: Level9_contact_B_2
+  - first:
+      213: -864613672759554684
+    second: Level9_contact_B_3
+  - first:
+      213: -1734640588178740583
+    second: Level9_contact_B_4
+  - first:
+      213: -6167103636577334711
+    second: Level9_contact_B_5
+  - first:
+      213: -6327424585436608288
+    second: Level9_contact_B_6
+  - first:
+      213: -2881303561771362940
+    second: Level9_contact_B_7
+  - first:
+      213: -2601440694286234142
+    second: Level9_contact_B_8
+  - first:
+      213: -5595678993193210854
+    second: Level9_contact_B_9
+  - first:
+      213: -888671560218563935
+    second: Level9_contact_B_10
+  - first:
+      213: -3945596556223670705
+    second: Level9_contact_B_11
+  - first:
+      213: 6734962418042872553
+    second: Level9_contact_B_12
+  - first:
+      213: -929414987158631366
+    second: Level9_contact_B_13
+  - first:
+      213: -5132510643251929901
+    second: Level9_contact_B_14
+  - first:
+      213: 489247233875525370
+    second: Level9_contact_B_15
+  - first:
+      213: 3829523877685795055
+    second: Level9_contact_B_16
+  - first:
+      213: -2601340157764652693
+    second: Level9_contact_B_17
+  - first:
+      213: 6497871115059512700
+    second: Level9_contact_B_18
+  - first:
+      213: -1961083350281079823
+    second: Level9_contact_B_19
+  - first:
+      213: 1107558799433434146
+    second: Level9_contact_B_20
+  - first:
+      213: -8755387434751450566
+    second: Level9_contact_B_21
+  - first:
+      213: -5942636022134921252
+    second: Level9_contact_B_22
+  - first:
+      213: -2726252621944314676
+    second: Level9_contact_B_23
+  - first:
+      213: -3976992704571969056
+    second: Level9_contact_B_24
+  - first:
+      213: 96121107840284277
+    second: Level9_contact_B_25
+  - first:
+      213: -4124229941232663314
+    second: Level9_contact_B_26
+  - first:
+      213: 248132900412652750
+    second: Level9_contact_B_27
+  - first:
+      213: -9131062334485885391
+    second: Level9_contact_B_28
+  - first:
+      213: 2384357824412050241
+    second: Level9_contact_B_29
+  - first:
+      213: -6638489117063500144
+    second: Level9_contact_B_30
+  - first:
+      213: 3247187053860340736
+    second: Level9_contact_B_31
+  - first:
+      213: -2592758176593319397
+    second: Level9_contact_B_32
+  - first:
+      213: 4552090415741823696
+    second: Level9_contact_B_33
+  - first:
+      213: 2268823168828272084
+    second: Level9_contact_B_34
+  - first:
+      213: 2567862795656110857
+    second: Level9_contact_B_35
+  - first:
+      213: 641220946749629968
+    second: Level9_contact_B_36
+  - first:
+      213: -5941334335961198721
+    second: Level9_contact_B_37
+  - first:
+      213: -36012010959038457
+    second: Level9_contact_B_38
+  - first:
+      213: -5575791674162507854
+    second: Level9_contact_B_39
+  - first:
+      213: 7971406035493047581
+    second: Level9_contact_B_40
+  - first:
+      213: -2919492122928922616
+    second: Level9_contact_B_41
+  - first:
+      213: -3315033549700609476
+    second: Level9_contact_B_42
+  - first:
+      213: -4977987003084426674
+    second: Level9_contact_B_43
+  - first:
+      213: -4387496766973414117
+    second: Level9_contact_B_44
+  - first:
+      213: 1989362227462420331
+    second: Level9_contact_B_45
+  - first:
+      213: -5418075784414429862
+    second: Level9_contact_B_46
+  - first:
+      213: -1183959305682531363
+    second: Level9_contact_B_47
+  - first:
+      213: 7260827482962465722
+    second: Level9_contact_B_48
+  - first:
+      213: -74148564970644077
+    second: Level9_contact_B_49
+  - first:
+      213: -1760083454982845709
+    second: Level9_contact_B_50
+  - first:
+      213: -8552262128362995871
+    second: Level9_contact_B_51
+  - first:
+      213: 6260904617005824446
+    second: Level9_contact_B_52
+  - first:
+      213: -814438437900759040
+    second: Level9_contact_B_53
+  - first:
+      213: -4992116593324486474
+    second: Level9_contact_B_54
+  - first:
+      213: 3431416420059818192
+    second: Level9_contact_B_55
+  - first:
+      213: 649621398399757860
+    second: Level9_contact_B_56
+  - first:
+      213: 7190635457738813113
+    second: Level9_contact_B_57
+  - first:
+      213: -7568451696697608153
+    second: Level9_contact_B_58
+  - first:
+      213: -2445134134643252432
+    second: Level9_contact_B_59
+  - first:
+      213: 8589298850012484872
+    second: Level9_contact_B_60
+  - first:
+      213: 3403954349105255704
+    second: Level9_contact_B_61
+  - first:
+      213: -5399512729277275111
+    second: Level9_contact_B_62
+  - first:
+      213: 8659693593850367293
+    second: Level9_contact_B_63
+  - first:
+      213: -7061864417083738649
+    second: Level9_contact_B_64
+  - first:
+      213: 7169978657226537868
+    second: Level9_contact_B_65
+  - first:
+      213: 4055238155808594075
+    second: Level9_contact_B_66
+  - first:
+      213: 7569043553244965110
+    second: Level9_contact_B_67
+  - first:
+      213: -3142122710924746533
+    second: Level9_contact_B_68
+  - first:
+      213: 6039113409828168414
+    second: Level9_contact_B_69
+  - first:
+      213: 4719683922069071572
+    second: Level9_contact_B_70
+  - first:
+      213: -904130451679649640
+    second: Level9_contact_B_71
+  - first:
+      213: -723756628964074300
+    second: Level9_contact_B_72
+  - first:
+      213: 126393633826002417
+    second: Level9_contact_B_73
+  - first:
+      213: 8937885932065253672
+    second: Level9_contact_B_74
+  - first:
+      213: 393830349015164052
+    second: Level9_contact_B_75
+  - first:
+      213: -4886550726079470816
+    second: Level9_contact_B_76
+  - first:
+      213: 4135860498408532417
+    second: Level9_contact_B_77
+  - first:
+      213: 2563059095573647713
+    second: Level9_contact_B_78
+  - first:
+      213: 8484720734793505890
+    second: Level9_contact_B_79
+  - first:
+      213: -8575895311997884849
+    second: Level9_contact_B_80
+  - first:
+      213: -5912519451275029318
+    second: Level9_contact_B_81
+  - first:
+      213: 7893979684276995194
+    second: Level9_contact_B_82
+  - first:
+      213: -8823693570322139815
+    second: Level9_contact_B_83
+  - first:
+      213: 1603582369073631884
+    second: Level9_contact_B_84
+  - first:
+      213: 2670734873098636076
+    second: Level9_contact_B_85
+  - first:
+      213: -7387573407096119750
+    second: Level9_contact_B_86
+  - first:
+      213: -680646858235286065
+    second: Level9_contact_B_87
+  - first:
+      213: -8150206068071672634
+    second: Level9_contact_B_88
+  - first:
+      213: 2732717217175295932
+    second: Level9_contact_B_89
+  - first:
+      213: 7440271913154766221
+    second: Level9_contact_B_90
+  - first:
+      213: -1770950184984739823
+    second: Level9_contact_B_91
+  - first:
+      213: -3952960305932153054
+    second: Level9_contact_B_92
+  - first:
+      213: 8122153979724320243
+    second: Level9_contact_B_93
+  - first:
+      213: 4042543120239338691
+    second: Level9_contact_B_94
+  - first:
+      213: -5239528166580441182
+    second: Level9_contact_B_95
+  - first:
+      213: 2916282169976189585
+    second: Level9_contact_B_96
+  - first:
+      213: 687672771691639567
+    second: Level9_contact_B_97
+  - first:
+      213: 5951166605360282590
+    second: Level9_contact_B_98
+  - first:
+      213: -8523872129812122238
+    second: Level9_contact_B_99
+  - first:
+      213: -6466712269404448071
+    second: Level9_contact_B_100
+  - first:
+      213: 8917678537198182404
+    second: Level9_contact_B_101
+  - first:
+      213: -8300125459167156260
+    second: Level9_contact_B_102
+  - first:
+      213: -6130018166907512493
+    second: Level9_contact_B_103
+  - first:
+      213: 6733427750817438045
+    second: Level9_contact_B_104
+  - first:
+      213: -6654136603510799795
+    second: Level9_contact_B_105
+  - first:
+      213: -1695702966424517315
+    second: Level9_contact_B_106
+  - first:
+      213: -2187290285338625900
+    second: Level9_contact_B_107
+  - first:
+      213: 7046168987523832184
+    second: Level9_contact_B_108
+  - first:
+      213: 8763834389347105515
+    second: Level9_contact_B_109
+  - first:
+      213: 5469535808199287378
+    second: Level9_contact_B_110
+  - first:
+      213: -399899571881422382
+    second: Level9_contact_B_111
+  - first:
+      213: -2520174689186811692
+    second: Level9_contact_B_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Level9_contact_B_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 837
+        width: 107
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2997b368a08db95c0800000000000000
+      internalID: -4207531887134279278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4df3614532221b80800000000000000
+      internalID: -8425634340731093686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 797
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4305d2a0f83fef50800000000000000
+      internalID: 6912806559212176205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_3
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d883f02764004f0800000000000000
+      internalID: -864613672759554684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 796
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99aa1a853915de7e0800000000000000
+      internalID: -1734640588178740583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_5
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ac9c0daeb0a6aa0800000000000000
+      internalID: -6167103636577334711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_6
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 796
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e84af91dd87038a0800000000000000
+      internalID: -6327424585436608288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_7
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485dc862dad8308d0800000000000000
+      internalID: -2881303561771362940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_8
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 797
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edc2d8b873d5ebd0800000000000000
+      internalID: -2601440694286234142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_9
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c6a955a972852b0800000000000000
+      internalID: -5595678993193210854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_10
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 796
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa2e23acedcaa3f0800000000000000
+      internalID: -888671560218563935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_11
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 797
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46984736dc6e39c0800000000000000
+      internalID: -3945596556223670705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_12
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 796
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e22d07c2a4677d50800000000000000
+      internalID: 6734962418042872553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_13
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 796
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c4c715efd0a13f0800000000000000
+      internalID: -929414987158631366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_14
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 796
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc9e0f53c8a5c8b0800000000000000
+      internalID: -5132510643251929901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_15
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 796
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe3e7e54c72ac600800000000000000
+      internalID: 489247233875525370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_16
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 797
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe896545da3352530800000000000000
+      internalID: 3829523877685795055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_17
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 675
+        width: 51
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61ba74b8ee26ebd0800000000000000
+      internalID: -2601340157764652693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_18
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 670
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75c4691a531d2a50800000000000000
+      internalID: 6497871115059512700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 689
+        width: 115
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3309b4515d8c4e0800000000000000
+      internalID: -1961083350281079823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_20
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 672
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22486182cd6de5f00800000000000000
+      internalID: 1107558799433434146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_21
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 666
+        width: 50
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32a8b0248d9e7680800000000000000
+      internalID: -8755387434751450566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_22
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 670
+        width: 45
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd72537f504878da0800000000000000
+      internalID: -5942636022134921252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_23
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 672
+        width: 42
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc428054fa76a2ad0800000000000000
+      internalID: -2726252621944314676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_24
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 667
+        width: 62
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1faa9c432eec8c0800000000000000
+      internalID: -3976992704571969056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_25
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576bc3863ad755100800000000000000
+      internalID: 96121107840284277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_26
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 607
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee40cc438bac3c6c0800000000000000
+      internalID: -4124229941232663314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_27
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccfe2aee8b817300800000000000000
+      internalID: 248132900412652750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_28
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e050b6f23f74180800000000000000
+      internalID: -9131062334485885391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_29
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143e085fec0f61120800000000000000
+      internalID: 2384357824412050241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_30
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 607
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e222cf1595fd3a0800000000000000
+      internalID: -6638489117063500144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_31
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 606
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c790db63501d20800000000000000
+      internalID: 3247187053860340736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_32
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 606
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a6aa7ec2ca40cd0800000000000000
+      internalID: -2592758176593319397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_33
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 606
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da60c77d164c2f30800000000000000
+      internalID: 4552090415741823696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_34
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 606
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd6f2cb6aa7c7f10800000000000000
+      internalID: 2268823168828272084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_35
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90326078b91e2a320800000000000000
+      internalID: 2567862795656110857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_36
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 607
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0162d81cd0316e800800000000000000
+      internalID: 641220946749629968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_37
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f833566e32c8da0800000000000000
+      internalID: -5941334335961198721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_38
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708932f444f008ff0800000000000000
+      internalID: -36012010959038457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_39
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf86ff930fce92b0800000000000000
+      internalID: -5575791674162507854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_40
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 606
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dc7f11e8f10ae60800000000000000
+      internalID: 7971406035493047581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_41
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 492
+        width: 86
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8004540e161eb77d0800000000000000
+      internalID: -2919492122928922616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_42
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 475
+        width: 129
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ac793ec82aef1d0800000000000000
+      internalID: -3315033549700609476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_43
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 486
+        width: 103
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4234a8f133aaeab0800000000000000
+      internalID: -4977987003084426674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_44
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 492
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15ff57bfea7c13c0800000000000000
+      internalID: -4387496766973414117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_45
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 550
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b673a71e762ab9b10800000000000000
+      internalID: 1989362227462420331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_46
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 492
+        width: 24
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5df4dfb7c02fc4b0800000000000000
+      internalID: -5418075784414429862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_47
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 494
+        width: 102
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb464cc84bb19fe0800000000000000
+      internalID: -1183959305682531363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_48
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 495
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab31f515024a3c460800000000000000
+      internalID: 7260827482962465722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_49
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 504
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39dd154e54298fef0800000000000000
+      internalID: -74148564970644077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_50
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa84ba4c6de297e0800000000000000
+      internalID: -1760083454982845709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_51
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 416
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fb5e4f7e2405980800000000000000
+      internalID: -8552262128362995871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_52
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb93c35d39333e650800000000000000
+      internalID: 6260904617005824446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_53
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 417
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00050894e8882b4f0800000000000000
+      internalID: -814438437900759040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_54
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b09f81686078bab0800000000000000
+      internalID: -4992116593324486474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_55
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 417
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8ab1abd07de9f20800000000000000
+      internalID: 3431416420059818192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_56
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e2c12583be30900800000000000000
+      internalID: 649621398399757860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_57
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 416
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bea9d7e9d44ac360800000000000000
+      internalID: 7190635457738813113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_58
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 417
+        width: 55
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728f2aef74577f690800000000000000
+      internalID: -7568451696697608153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_59
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033286c9573211ed0800000000000000
+      internalID: -2445134134643252432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_60
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 416
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8055aa8cbc1533770800000000000000
+      internalID: 8589298850012484872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_61
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 815901212764d3f20800000000000000
+      internalID: 3403954349105255704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_62
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 416
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9146a33d7c31115b0800000000000000
+      internalID: -5399512729277275111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_63
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 417
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d4d2d41796d2870800000000000000
+      internalID: 8659693593850367293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_64
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 417
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5b0cf5ab73ffd90800000000000000
+      internalID: -7061864417083738649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_65
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 305
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bbe1fb991e08360800000000000000
+      internalID: 7169978657226537868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_66
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 311
+        width: 59
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98d49cfd99174830800000000000000
+      internalID: 4055238155808594075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_67
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 307
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f860a85205aa0960800000000000000
+      internalID: 7569043553244965110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_68
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 303
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0a4a6ca00f464d0800000000000000
+      internalID: -3142122710924746533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_69
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 303
+        width: 42
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed22b1f46ad3fc350800000000000000
+      internalID: 6039113409828168414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_70
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 299
+        width: 33
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6ac0b658faf7140800000000000000
+      internalID: 4719683922069071572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_71
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 284
+        width: 42
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890650df422e373f0800000000000000
+      internalID: -904130451679649640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_72
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 286
+        width: 41
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc13ca3e23b4f5f0800000000000000
+      internalID: -723756628964074300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_73
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 227
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5d11e175a01c100800000000000000
+      internalID: 126393633826002417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_74
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829e5b776efb90c70800000000000000
+      internalID: 8937885932065253672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_75
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 227
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49421d6ad9a277500800000000000000
+      internalID: 393830349015164052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_76
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 226
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0232b13310c7f2cb0800000000000000
+      internalID: -4886550726079470816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_77
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9e538e537856930800000000000000
+      internalID: 4135860498408532417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_78
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1615002faa0d19320800000000000000
+      internalID: 2563059095573647713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_79
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c12c7ed88cfb570800000000000000
+      internalID: 8484720734793505890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_80
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 227
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46ad6996ac4cf880800000000000000
+      internalID: -8575895311997884849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_81
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab41a2b82e282fda0800000000000000
+      internalID: -5912519451275029318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_82
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 227
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a740b71e2bc0d8d60800000000000000
+      internalID: 7893979684276995194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_83
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 226
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955fc0e9271fb8580800000000000000
+      internalID: -8823693570322139815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_84
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8296b42ba1114610800000000000000
+      internalID: 1603582369073631884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_85
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 226
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2bca48873b501520800000000000000
+      internalID: 2670734873098636076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_86
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 227
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ed9e590211a7990800000000000000
+      internalID: -7387573407096119750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_87
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 226
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd6665e94bdd86f0800000000000000
+      internalID: -680646858235286065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_88
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 226
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4da5243c6a4ee80800000000000000
+      internalID: -8150206068071672634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_89
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 81
+        width: 54
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7d35994df8ce520800000000000000
+      internalID: 2732717217175295932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_90
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 87
+        width: 59
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85e7ef72e7214760800000000000000
+      internalID: 7440271913154766221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_91
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 87
+        width: 86
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110821d80325c67e0800000000000000
+      internalID: -1770950184984739823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_92
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 84
+        width: 77
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fc1b1ab834429c0800000000000000
+      internalID: -3952960305932153054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_93
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 91
+        width: 100
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd4e74f200b7b070800000000000000
+      internalID: 8122153979724320243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_94
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 100
+        width: 39
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4a01fac8ff91830800000000000000
+      internalID: 4042543120239338691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_95
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 96
+        width: 54
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afa15884e47947b0800000000000000
+      internalID: -5239528166580441182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_96
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 99
+        width: 57
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1927c36be27b87820800000000000000
+      internalID: 2916282169976189585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_97
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 36
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03736e0eba1b8900800000000000000
+      internalID: 687672771691639567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_98
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbbaa73f7ac69250800000000000000
+      internalID: 5951166605360282590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_99
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 36
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28532b7957f15b980800000000000000
+      internalID: -8523872129812122238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_100
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 37
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9badc7df37f9146a0800000000000000
+      internalID: -6466712269404448071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_101
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400a2d6b165f1cb70800000000000000
+      internalID: 8917678537198182404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_102
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd76a2feed700dc80800000000000000
+      internalID: -8300125459167156260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_103
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35959c694fccdeaa0800000000000000
+      internalID: -6130018166907512493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_104
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d591b383dd0f17d50800000000000000
+      internalID: 6733427750817438045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_105
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4280d4a302c7a3a0800000000000000
+      internalID: -6654136603510799795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_106
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35c0b1e227a778e0800000000000000
+      internalID: -1695702966424517315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_107
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4987ab1031f25a1e0800000000000000
+      internalID: -2187290285338625900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_108
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 37
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8795bb8ac5509c160800000000000000
+      internalID: 7046168987523832184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_109
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 36
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaf26fb1f46f9970800000000000000
+      internalID: 8763834389347105515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_110
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 37
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2526ff5b6d1b7eb40800000000000000
+      internalID: 5469535808199287378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_111
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 36
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d15d284575437af0800000000000000
+      internalID: -399899571881422382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Level9_contact_B_112
+      rect:
+        serializedVersion: 2
+        x: 1415
+        y: 36
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0f61ff87a860dd0800000000000000
+      internalID: -2520174689186811692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Level9_contact_B_0: -4207531887134279278
+      Level9_contact_B_1: -8425634340731093686
+      Level9_contact_B_10: -888671560218563935
+      Level9_contact_B_100: -6466712269404448071
+      Level9_contact_B_101: 8917678537198182404
+      Level9_contact_B_102: -8300125459167156260
+      Level9_contact_B_103: -6130018166907512493
+      Level9_contact_B_104: 6733427750817438045
+      Level9_contact_B_105: -6654136603510799795
+      Level9_contact_B_106: -1695702966424517315
+      Level9_contact_B_107: -2187290285338625900
+      Level9_contact_B_108: 7046168987523832184
+      Level9_contact_B_109: 8763834389347105515
+      Level9_contact_B_11: -3945596556223670705
+      Level9_contact_B_110: 5469535808199287378
+      Level9_contact_B_111: -399899571881422382
+      Level9_contact_B_112: -2520174689186811692
+      Level9_contact_B_12: 6734962418042872553
+      Level9_contact_B_13: -929414987158631366
+      Level9_contact_B_14: -5132510643251929901
+      Level9_contact_B_15: 489247233875525370
+      Level9_contact_B_16: 3829523877685795055
+      Level9_contact_B_17: -2601340157764652693
+      Level9_contact_B_18: 6497871115059512700
+      Level9_contact_B_19: -1961083350281079823
+      Level9_contact_B_2: 6912806559212176205
+      Level9_contact_B_20: 1107558799433434146
+      Level9_contact_B_21: -8755387434751450566
+      Level9_contact_B_22: -5942636022134921252
+      Level9_contact_B_23: -2726252621944314676
+      Level9_contact_B_24: -3976992704571969056
+      Level9_contact_B_25: 96121107840284277
+      Level9_contact_B_26: -4124229941232663314
+      Level9_contact_B_27: 248132900412652750
+      Level9_contact_B_28: -9131062334485885391
+      Level9_contact_B_29: 2384357824412050241
+      Level9_contact_B_3: -864613672759554684
+      Level9_contact_B_30: -6638489117063500144
+      Level9_contact_B_31: 3247187053860340736
+      Level9_contact_B_32: -2592758176593319397
+      Level9_contact_B_33: 4552090415741823696
+      Level9_contact_B_34: 2268823168828272084
+      Level9_contact_B_35: 2567862795656110857
+      Level9_contact_B_36: 641220946749629968
+      Level9_contact_B_37: -5941334335961198721
+      Level9_contact_B_38: -36012010959038457
+      Level9_contact_B_39: -5575791674162507854
+      Level9_contact_B_4: -1734640588178740583
+      Level9_contact_B_40: 7971406035493047581
+      Level9_contact_B_41: -2919492122928922616
+      Level9_contact_B_42: -3315033549700609476
+      Level9_contact_B_43: -4977987003084426674
+      Level9_contact_B_44: -4387496766973414117
+      Level9_contact_B_45: 1989362227462420331
+      Level9_contact_B_46: -5418075784414429862
+      Level9_contact_B_47: -1183959305682531363
+      Level9_contact_B_48: 7260827482962465722
+      Level9_contact_B_49: -74148564970644077
+      Level9_contact_B_5: -6167103636577334711
+      Level9_contact_B_50: -1760083454982845709
+      Level9_contact_B_51: -8552262128362995871
+      Level9_contact_B_52: 6260904617005824446
+      Level9_contact_B_53: -814438437900759040
+      Level9_contact_B_54: -4992116593324486474
+      Level9_contact_B_55: 3431416420059818192
+      Level9_contact_B_56: 649621398399757860
+      Level9_contact_B_57: 7190635457738813113
+      Level9_contact_B_58: -7568451696697608153
+      Level9_contact_B_59: -2445134134643252432
+      Level9_contact_B_6: -6327424585436608288
+      Level9_contact_B_60: 8589298850012484872
+      Level9_contact_B_61: 3403954349105255704
+      Level9_contact_B_62: -5399512729277275111
+      Level9_contact_B_63: 8659693593850367293
+      Level9_contact_B_64: -7061864417083738649
+      Level9_contact_B_65: 7169978657226537868
+      Level9_contact_B_66: 4055238155808594075
+      Level9_contact_B_67: 7569043553244965110
+      Level9_contact_B_68: -3142122710924746533
+      Level9_contact_B_69: 6039113409828168414
+      Level9_contact_B_7: -2881303561771362940
+      Level9_contact_B_70: 4719683922069071572
+      Level9_contact_B_71: -904130451679649640
+      Level9_contact_B_72: -723756628964074300
+      Level9_contact_B_73: 126393633826002417
+      Level9_contact_B_74: 8937885932065253672
+      Level9_contact_B_75: 393830349015164052
+      Level9_contact_B_76: -4886550726079470816
+      Level9_contact_B_77: 4135860498408532417
+      Level9_contact_B_78: 2563059095573647713
+      Level9_contact_B_79: 8484720734793505890
+      Level9_contact_B_8: -2601440694286234142
+      Level9_contact_B_80: -8575895311997884849
+      Level9_contact_B_81: -5912519451275029318
+      Level9_contact_B_82: 7893979684276995194
+      Level9_contact_B_83: -8823693570322139815
+      Level9_contact_B_84: 1603582369073631884
+      Level9_contact_B_85: 2670734873098636076
+      Level9_contact_B_86: -7387573407096119750
+      Level9_contact_B_87: -680646858235286065
+      Level9_contact_B_88: -8150206068071672634
+      Level9_contact_B_89: 2732717217175295932
+      Level9_contact_B_9: -5595678993193210854
+      Level9_contact_B_90: 7440271913154766221
+      Level9_contact_B_91: -1770950184984739823
+      Level9_contact_B_92: -3952960305932153054
+      Level9_contact_B_93: 8122153979724320243
+      Level9_contact_B_94: 4042543120239338691
+      Level9_contact_B_95: -5239528166580441182
+      Level9_contact_B_96: 2916282169976189585
+      Level9_contact_B_97: 687672771691639567
+      Level9_contact_B_98: 5951166605360282590
+      Level9_contact_B_99: -8523872129812122238
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

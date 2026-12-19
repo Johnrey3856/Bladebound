@@ -1,0 +1,2056 @@
+fileFormatVersion: 2
+guid: a3d6ae3b4f780e543ba5d9d0849cd5dd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 352116263329935249
+    second: JaguarWarrior_clean_0
+  - first:
+      213: -7963928014891670075
+    second: JaguarWarrior_clean_1
+  - first:
+      213: -4312877445192586286
+    second: JaguarWarrior_clean_2
+  - first:
+      213: 6308768110942669777
+    second: JaguarWarrior_clean_3
+  - first:
+      213: -6495886771713300866
+    second: JaguarWarrior_clean_4
+  - first:
+      213: 6402306430112021158
+    second: JaguarWarrior_clean_5
+  - first:
+      213: -826199066386119871
+    second: JaguarWarrior_clean_6
+  - first:
+      213: -6925748587262894229
+    second: JaguarWarrior_clean_7
+  - first:
+      213: -6006310779465057495
+    second: JaguarWarrior_clean_8
+  - first:
+      213: 388786671537556726
+    second: JaguarWarrior_clean_9
+  - first:
+      213: -8265469902782508962
+    second: JaguarWarrior_clean_10
+  - first:
+      213: -5554568042687633737
+    second: JaguarWarrior_clean_11
+  - first:
+      213: 3452442631838232761
+    second: JaguarWarrior_clean_12
+  - first:
+      213: 4164625904973526590
+    second: JaguarWarrior_clean_13
+  - first:
+      213: -841942524187977214
+    second: JaguarWarrior_clean_14
+  - first:
+      213: 8204537850443314918
+    second: JaguarWarrior_clean_15
+  - first:
+      213: 4315865161394112969
+    second: JaguarWarrior_clean_16
+  - first:
+      213: -4563551440531456368
+    second: JaguarWarrior_clean_17
+  - first:
+      213: -7784265366359198105
+    second: JaguarWarrior_clean_18
+  - first:
+      213: 5887208543502002981
+    second: JaguarWarrior_clean_19
+  - first:
+      213: 7145578658037832336
+    second: JaguarWarrior_clean_20
+  - first:
+      213: -5530605184931522666
+    second: JaguarWarrior_clean_21
+  - first:
+      213: -3492044077719511538
+    second: JaguarWarrior_clean_22
+  - first:
+      213: -1499384874694588439
+    second: JaguarWarrior_clean_23
+  - first:
+      213: 6605198521862715450
+    second: JaguarWarrior_clean_24
+  - first:
+      213: 1954138925855788906
+    second: JaguarWarrior_clean_25
+  - first:
+      213: -4055709544119622490
+    second: JaguarWarrior_clean_26
+  - first:
+      213: -4917250854379684430
+    second: JaguarWarrior_clean_27
+  - first:
+      213: 2799750412813732244
+    second: JaguarWarrior_clean_28
+  - first:
+      213: 5779578942312510497
+    second: JaguarWarrior_clean_29
+  - first:
+      213: 3571094332844686829
+    second: JaguarWarrior_clean_30
+  - first:
+      213: 7863045835810414125
+    second: JaguarWarrior_clean_31
+  - first:
+      213: 7634679692577889589
+    second: JaguarWarrior_clean_32
+  - first:
+      213: -6941859675612245199
+    second: JaguarWarrior_clean_33
+  - first:
+      213: -3220729026976162133
+    second: JaguarWarrior_clean_34
+  - first:
+      213: 1407752516778162678
+    second: JaguarWarrior_clean_35
+  - first:
+      213: -9011751355996925021
+    second: JaguarWarrior_clean_36
+  - first:
+      213: 2420147710034988413
+    second: JaguarWarrior_clean_37
+  - first:
+      213: 289113816672042463
+    second: JaguarWarrior_clean_38
+  - first:
+      213: -1283031664183747799
+    second: JaguarWarrior_clean_39
+  - first:
+      213: -2139807707563274607
+    second: JaguarWarrior_clean_40
+  - first:
+      213: -7514693559248437729
+    second: JaguarWarrior_clean_41
+  - first:
+      213: 8129743196442065554
+    second: JaguarWarrior_clean_42
+  - first:
+      213: 5715864126235138940
+    second: JaguarWarrior_clean_43
+  - first:
+      213: -5968731905520309006
+    second: JaguarWarrior_clean_44
+  - first:
+      213: 8090235879722235054
+    second: JaguarWarrior_clean_45
+  - first:
+      213: 1560182076159007998
+    second: JaguarWarrior_clean_46
+  - first:
+      213: 7361699406437625968
+    second: JaguarWarrior_clean_47
+  - first:
+      213: -8016543084385978295
+    second: JaguarWarrior_clean_48
+  - first:
+      213: -2070905196924968232
+    second: JaguarWarrior_clean_49
+  - first:
+      213: -8769474269408472352
+    second: JaguarWarrior_clean_50
+  - first:
+      213: 3321719800521864495
+    second: JaguarWarrior_clean_51
+  - first:
+      213: 1800978476094636230
+    second: JaguarWarrior_clean_52
+  - first:
+      213: -6212308065505196589
+    second: JaguarWarrior_clean_53
+  - first:
+      213: 1506818474992764518
+    second: JaguarWarrior_clean_54
+  - first:
+      213: -7046889387009472182
+    second: JaguarWarrior_clean_55
+  - first:
+      213: -2442650957942427896
+    second: JaguarWarrior_clean_56
+  - first:
+      213: -8830005659939144662
+    second: JaguarWarrior_clean_57
+  - first:
+      213: 2593013167301453720
+    second: JaguarWarrior_clean_58
+  - first:
+      213: -3183447246749088441
+    second: JaguarWarrior_clean_59
+  - first:
+      213: 5069856554753648302
+    second: JaguarWarrior_clean_60
+  - first:
+      213: -8251159800678933724
+    second: JaguarWarrior_clean_61
+  - first:
+      213: 1823429442334049128
+    second: JaguarWarrior_clean_62
+  - first:
+      213: -8447696831612158770
+    second: JaguarWarrior_clean_63
+  - first:
+      213: 7147278344702861439
+    second: JaguarWarrior_clean_64
+  - first:
+      213: -8520830980362555697
+    second: JaguarWarrior_clean_65
+  - first:
+      213: 3842930770303749555
+    second: JaguarWarrior_clean_66
+  - first:
+      213: 1023217693563641077
+    second: JaguarWarrior_clean_67
+  - first:
+      213: 3586994088894838908
+    second: JaguarWarrior_clean_68
+  - first:
+      213: 8108964330220426243
+    second: JaguarWarrior_clean_69
+  - first:
+      213: -352928626471965579
+    second: JaguarWarrior_clean_70
+  - first:
+      213: -725159371669400090
+    second: JaguarWarrior_clean_71
+  - first:
+      213: 9165069871153132356
+    second: JaguarWarrior_clean_72
+  - first:
+      213: 2524541206412439771
+    second: JaguarWarrior_clean_73
+  - first:
+      213: 5820391324781730729
+    second: JaguarWarrior_clean_74
+  - first:
+      213: -4043173847013213609
+    second: JaguarWarrior_clean_75
+  - first:
+      213: -408703450010807500
+    second: JaguarWarrior_clean_76
+  - first:
+      213: -543607102309939372
+    second: JaguarWarrior_clean_77
+  - first:
+      213: -6009667631995981003
+    second: JaguarWarrior_clean_78
+  - first:
+      213: -3289379755058185072
+    second: JaguarWarrior_clean_79
+  - first:
+      213: -5092449271410199020
+    second: JaguarWarrior_clean_80
+  - first:
+      213: -4615351381594732211
+    second: JaguarWarrior_clean_81
+  - first:
+      213: 962637999898892226
+    second: JaguarWarrior_clean_82
+  - first:
+      213: -5045831421951401232
+    second: JaguarWarrior_clean_83
+  - first:
+      213: -1254009867404024914
+    second: JaguarWarrior_clean_84
+  - first:
+      213: 6163969042126493794
+    second: JaguarWarrior_clean_85
+  - first:
+      213: -2072229852420759781
+    second: JaguarWarrior_clean_86
+  - first:
+      213: -7099660325797067703
+    second: JaguarWarrior_clean_87
+  - first:
+      213: -3032901483056888466
+    second: JaguarWarrior_clean_88
+  - first:
+      213: -2392175208484223194
+    second: JaguarWarrior_clean_89
+  - first:
+      213: -7353977694190160818
+    second: JaguarWarrior_clean_90
+  - first:
+      213: 1944638481374310137
+    second: JaguarWarrior_clean_91
+  - first:
+      213: 7861424899631672258
+    second: JaguarWarrior_clean_92
+  - first:
+      213: 868574666809674412
+    second: JaguarWarrior_clean_93
+  - first:
+      213: -158307368452591575
+    second: JaguarWarrior_clean_94
+  - first:
+      213: -1830897815621126743
+    second: JaguarWarrior_clean_95
+  - first:
+      213: -3022971847429077300
+    second: JaguarWarrior_clean_96
+  - first:
+      213: -4531212990338787611
+    second: JaguarWarrior_clean_97
+  - first:
+      213: -708450020947218476
+    second: JaguarWarrior_clean_98
+  - first:
+      213: 5065213269604617746
+    second: JaguarWarrior_clean_99
+  - first:
+      213: -8023091096536401281
+    second: JaguarWarrior_clean_100
+  - first:
+      213: 8131350566751556293
+    second: JaguarWarrior_clean_101
+  - first:
+      213: -6188052693034550777
+    second: JaguarWarrior_clean_102
+  - first:
+      213: 4919733528246332851
+    second: JaguarWarrior_clean_103
+  - first:
+      213: -5038933720474598289
+    second: JaguarWarrior_clean_104
+  - first:
+      213: -5615790486385914574
+    second: JaguarWarrior_clean_105
+  - first:
+      213: -5660688022538331185
+    second: JaguarWarrior_clean_106
+  - first:
+      213: -2051077760012510771
+    second: JaguarWarrior_clean_107
+  - first:
+      213: 4922217867236243615
+    second: JaguarWarrior_clean_108
+  - first:
+      213: 7742073628655034649
+    second: JaguarWarrior_clean_109
+  - first:
+      213: 4372521026459265848
+    second: JaguarWarrior_clean_110
+  - first:
+      213: 8248689326358847699
+    second: JaguarWarrior_clean_111
+  - first:
+      213: -7531803491288308141
+    second: JaguarWarrior_clean_112
+  - first:
+      213: 75267906198891902
+    second: JaguarWarrior_clean_113
+  - first:
+      213: -2811772492333962866
+    second: JaguarWarrior_clean_114
+  - first:
+      213: 4241976637612063052
+    second: JaguarWarrior_clean_115
+  - first:
+      213: -3862377530501328367
+    second: JaguarWarrior_clean_116
+  - first:
+      213: 6482997324716763615
+    second: JaguarWarrior_clean_117
+  - first:
+      213: 640576802781325109
+    second: JaguarWarrior_clean_118
+  - first:
+      213: 3102100273857806720
+    second: JaguarWarrior_clean_119
+  - first:
+      213: -2884352095457928836
+    second: JaguarWarrior_clean_120
+  - first:
+      213: -7622844838226946045
+    second: JaguarWarrior_clean_121
+  - first:
+      213: -8059770754461243212
+    second: JaguarWarrior_clean_122
+  - first:
+      213: 2433564441988166644
+    second: JaguarWarrior_clean_123
+  - first:
+      213: -8263098033753141866
+    second: JaguarWarrior_clean_124
+  - first:
+      213: -2974738893997380747
+    second: JaguarWarrior_clean_125
+  - first:
+      213: -1656806310893174503
+    second: JaguarWarrior_clean_126
+  - first:
+      213: 4470531172284540003
+    second: JaguarWarrior_clean_127
+  - first:
+      213: 3140276515274983164
+    second: JaguarWarrior_clean_128
+  - first:
+      213: -1163024040785332514
+    second: JaguarWarrior_clean_129
+  - first:
+      213: -6293171216605190261
+    second: JaguarWarrior_clean_130
+  - first:
+      213: 6468816291018111118
+    second: JaguarWarrior_clean_131
+  - first:
+      213: 3962952230853056463
+    second: JaguarWarrior_clean_132
+  - first:
+      213: 5972738112182755917
+    second: JaguarWarrior_clean_133
+  - first:
+      213: 1582886840054204956
+    second: JaguarWarrior_clean_134
+  - first:
+      213: 415425836436822055
+    second: JaguarWarrior_clean_135
+  - first:
+      213: 1403714786341432886
+    second: JaguarWarrior_clean_136
+  - first:
+      213: -3081063870792320724
+    second: JaguarWarrior_clean_137
+  - first:
+      213: -5046858933774292875
+    second: JaguarWarrior_clean_138
+  - first:
+      213: 4949536793084534242
+    second: JaguarWarrior_clean_139
+  - first:
+      213: -462186143430147901
+    second: JaguarWarrior_clean_140
+  - first:
+      213: -5016356595656867655
+    second: JaguarWarrior_clean_141
+  - first:
+      213: 6837552549326168378
+    second: JaguarWarrior_clean_142
+  - first:
+      213: 1245765326655885076
+    second: JaguarWarrior_clean_143
+  - first:
+      213: -616654403377449840
+    second: JaguarWarrior_clean_144
+  - first:
+      213: -3516584635419273821
+    second: JaguarWarrior_clean_145
+  - first:
+      213: 4798820850626639920
+    second: JaguarWarrior_clean_146
+  - first:
+      213: -2459813625867828777
+    second: JaguarWarrior_clean_147
+  - first:
+      213: -4670955189910801049
+    second: JaguarWarrior_clean_148
+  - first:
+      213: -1790194935126895301
+    second: JaguarWarrior_clean_149
+  - first:
+      213: 6016892552720541450
+    second: JaguarWarrior_clean_150
+  - first:
+      213: 3094727660704985433
+    second: JaguarWarrior_clean_151
+  - first:
+      213: 1865211902132951721
+    second: JaguarWarrior_clean_152
+  - first:
+      213: -8096489810419118788
+    second: JaguarWarrior_clean_153
+  - first:
+      213: 3967606979232014274
+    second: JaguarWarrior_clean_154
+  - first:
+      213: -7573957980806867208
+    second: JaguarWarrior_clean_155
+  - first:
+      213: 6707898519053195409
+    second: JaguarWarrior_clean_156
+  - first:
+      213: -7421133149421326767
+    second: JaguarWarrior_clean_157
+  - first:
+      213: -3912437581391980874
+    second: JaguarWarrior_clean_158
+  - first:
+      213: 8987407357915077985
+    second: JaguarWarrior_clean_159
+  - first:
+      213: 6934369768498111392
+    second: JaguarWarrior_clean_160
+  - first:
+      213: -2265830221149757101
+    second: JaguarWarrior_clean_161
+  - first:
+      213: 8977229710254759214
+    second: JaguarWarrior_clean_162
+  - first:
+      213: -511859672864608824
+    second: JaguarWarrior_clean_163
+  - first:
+      213: 1458908709274639177
+    second: JaguarWarrior_clean_164
+  - first:
+      213: -2226332496437159064
+    second: JaguarWarrior_clean_165
+  - first:
+      213: -4242243653104958866
+    second: JaguarWarrior_clean_166
+  - first:
+      213: -5798076699365611030
+    second: JaguarWarrior_clean_167
+  - first:
+      213: 1385188195051770966
+    second: JaguarWarrior_clean_168
+  - first:
+      213: -3550457961977330231
+    second: JaguarWarrior_clean_169
+  - first:
+      213: -5492620316978263980
+    second: JaguarWarrior_clean_170
+  - first:
+      213: -5223797035781097872
+    second: JaguarWarrior_clean_171
+  - first:
+      213: 6162004314553989854
+    second: JaguarWarrior_clean_172
+  - first:
+      213: -6518552674136106413
+    second: JaguarWarrior_clean_173
+  - first:
+      213: 5406508670008539728
+    second: JaguarWarrior_clean_174
+  - first:
+      213: -7909628107280820265
+    second: JaguarWarrior_clean_175
+  - first:
+      213: -1535279650910882433
+    second: JaguarWarrior_clean_176
+  - first:
+      213: 5800696153904987373
+    second: JaguarWarrior_clean_177
+  - first:
+      213: -1123606801543932616
+    second: JaguarWarrior_clean_178
+  - first:
+      213: -2973668522673839214
+    second: JaguarWarrior_clean_179
+  - first:
+      213: 6910654157993427268
+    second: JaguarWarrior_clean_180
+  - first:
+      213: 5596017007382826429
+    second: JaguarWarrior_clean_181
+  - first:
+      213: 845462212551237396
+    second: JaguarWarrior_clean_182
+  - first:
+      213: -9045286523747068765
+    second: JaguarWarrior_clean_183
+  - first:
+      213: 4419579623710147044
+    second: JaguarWarrior_clean_184
+  - first:
+      213: 2118458116890873653
+    second: JaguarWarrior_clean_185
+  - first:
+      213: -8814379430476086550
+    second: JaguarWarrior_clean_186
+  - first:
+      213: 3825983624462088875
+    second: JaguarWarrior_clean_187
+  - first:
+      213: 3589102747522045709
+    second: JaguarWarrior_clean_188
+  - first:
+      213: -1488267288731205586
+    second: JaguarWarrior_clean_189
+  - first:
+      213: 4738956827093184556
+    second: JaguarWarrior_clean_190
+  - first:
+      213: 89615640880178193
+    second: JaguarWarrior_clean_191
+  - first:
+      213: -8004639346858429578
+    second: JaguarWarrior_clean_192
+  - first:
+      213: -851614412406591055
+    second: JaguarWarrior_clean_193
+  - first:
+      213: 3815394141968668267
+    second: JaguarWarrior_clean_194
+  - first:
+      213: 6553517096776170888
+    second: JaguarWarrior_clean_195
+  - first:
+      213: -7754147929757232232
+    second: JaguarWarrior_clean_196
+  - first:
+      213: 8141127668553221158
+    second: JaguarWarrior_clean_197
+  - first:
+      213: -9160551214934980856
+    second: JaguarWarrior_clean_198
+  - first:
+      213: 7655992987204752742
+    second: JaguarWarrior_clean_199
+  - first:
+      213: -8157322116737629574
+    second: JaguarWarrior_clean_200
+  - first:
+      213: -1265133061095559677
+    second: JaguarWarrior_clean_201
+  - first:
+      213: 7768003681605688030
+    second: JaguarWarrior_clean_202
+  - first:
+      213: -5309157216324099725
+    second: JaguarWarrior_clean_203
+  - first:
+      213: 7176405174235112327
+    second: JaguarWarrior_clean_204
+  - first:
+      213: -4054582524550781389
+    second: JaguarWarrior_clean_205
+  - first:
+      213: 3414156993885408730
+    second: JaguarWarrior_clean_206
+  - first:
+      213: -6456991677002539916
+    second: JaguarWarrior_clean_207
+  - first:
+      213: -2997846969753101643
+    second: JaguarWarrior_clean_208
+  - first:
+      213: 6747291448355942290
+    second: JaguarWarrior_clean_209
+  - first:
+      213: -5238023506356903568
+    second: JaguarWarrior_clean_210
+  - first:
+      213: 7623920762661391551
+    second: JaguarWarrior_clean_211
+  - first:
+      213: 7534165976400582004
+    second: JaguarWarrior_clean_212
+  - first:
+      213: -5431614038490942482
+    second: JaguarWarrior_clean_213
+  - first:
+      213: 774133659202785654
+    second: JaguarWarrior_clean_214
+  - first:
+      213: 6149468233910416212
+    second: JaguarWarrior_clean_215
+  - first:
+      213: -7619353570199224153
+    second: JaguarWarrior_clean_216
+  - first:
+      213: -6979482548734261939
+    second: JaguarWarrior_clean_217
+  - first:
+      213: -519921999353457032
+    second: JaguarWarrior_clean_218
+  - first:
+      213: 3532594411456291427
+    second: JaguarWarrior_clean_219
+  - first:
+      213: 6269448706312424083
+    second: JaguarWarrior_clean_220
+  - first:
+      213: 4461975390865971588
+    second: JaguarWarrior_clean_221
+  - first:
+      213: -8160245140081769034
+    second: JaguarWarrior_clean_222
+  - first:
+      213: -1716289521371482910
+    second: JaguarWarrior_clean_223
+  - first:
+      213: 2735408514549721573
+    second: JaguarWarrior_clean_224
+  - first:
+      213: -163465050590452470
+    second: JaguarWarrior_clean_225
+  - first:
+      213: 5573786362726199391
+    second: JaguarWarrior_clean_226
+  - first:
+      213: -2033311044082533987
+    second: JaguarWarrior_clean_227
+  - first:
+      213: 7212651986479035087
+    second: JaguarWarrior_clean_228
+  - first:
+      213: 4960625231184534173
+    second: JaguarWarrior_clean_229
+  - first:
+      213: -3011561911502854480
+    second: JaguarWarrior_clean_230
+  - first:
+      213: -6772177763191019992
+    second: JaguarWarrior_clean_231
+  - first:
+      213: -2787160986664618526
+    second: JaguarWarrior_clean_232
+  - first:
+      213: 2346956350479944409
+    second: JaguarWarrior_clean_233
+  - first:
+      213: 7698631655193365784
+    second: JaguarWarrior_clean_234
+  - first:
+      213: 2542363009165389164
+    second: JaguarWarrior_clean_235
+  - first:
+      213: 5174712054041681280
+    second: JaguarWarrior_clean_236
+  - first:
+      213: -2344959415325746101
+    second: JaguarWarrior_clean_237
+  - first:
+      213: -7118070611039182117
+    second: JaguarWarrior_clean_238
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jw_idle_0
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 836
+        width: 92
+        height: 99
+      alignment: 9
+      pivot: {x: 0.54690534, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f463c82370b3bc4197f18270fb421a9
+      internalID: -195652338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_idle_1
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 834
+        width: 87
+        height: 100
+      alignment: 9
+      pivot: {x: 0.52737606, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2967787e62bfec94f95012752f530a82
+      internalID: -1750519531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_idle_2
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 833
+        width: 91
+        height: 101
+      alignment: 9
+      pivot: {x: 0.522059, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45f0f3594ebcaf64abfe21772cc41970
+      internalID: 762902288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_idle_3
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 833
+        width: 92
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5217767, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71e51668c353b3440be9bc263cf7a357
+      internalID: 1761978268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_walk_0
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 833
+        width: 92
+        height: 97
+      alignment: 9
+      pivot: {x: 0.5818494, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9490fb3b25553584c9bb7b4f3f6e2998
+      internalID: -1697086584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_walk_1
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 834
+        width: 87
+        height: 99
+      alignment: 9
+      pivot: {x: 0.5405043, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03cb5dc5fa79fa6419bf3c8621093ac1
+      internalID: 96898888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_walk_2
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 835
+        width: 93
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5734724, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa1fc20c5d2836441b436dc95aaf19b0
+      internalID: 93604710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_walk_3
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 835
+        width: 94
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5739015, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07da965dd5e40d47bf47154a3f12d8b
+      internalID: 1635740424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_walk_4
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 834
+        width: 86
+        height: 94
+      alignment: 9
+      pivot: {x: 0.49767512, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69b593314393ea14fa5063fe21d6c682
+      internalID: -1214877381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_run_0
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 838
+        width: 109
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5381931, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0ca91d9e5072394dbf3a510023e2b6f
+      internalID: 331836830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_run_1
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 838
+        width: 94
+        height: 93
+      alignment: 9
+      pivot: {x: 0.5250711, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bdabde522d39254888a480abc0b0877
+      internalID: -446048673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_run_2
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 837
+        width: 94
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5312276, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8c6ac6b6adc6e4a94c6d819d0f446f
+      internalID: -1162806565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_run_3
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 837
+        width: 99
+        height: 92
+      alignment: 9
+      pivot: {x: 0.52622736, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32627b5608da36441970a806913ca7ba
+      internalID: 1789077147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_claw_0
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 648
+        width: 112
+        height: 102
+      alignment: 9
+      pivot: {x: 0.49231386, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b457f7c65748a3448ab09fce84544f0d
+      internalID: -73977382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_claw_1
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 647
+        width: 110
+        height: 104
+      alignment: 9
+      pivot: {x: 0.46342126, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b66a9035e272fce409bde4f956e78310
+      internalID: 1172514012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_claw_2
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 647
+        width: 105
+        height: 112
+      alignment: 9
+      pivot: {x: 0.48366117, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8286d6fa784d7c848be49fc8f9b51c14
+      internalID: -891246560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_claw_3
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 645
+        width: 117
+        height: 104
+      alignment: 9
+      pivot: {x: 0.4823293, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df062e2bfad4e154dbce81e3c4ac0c68
+      internalID: 232157739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_claw_4
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 645
+        width: 117
+        height: 106
+      alignment: 9
+      pivot: {x: 0.54493177, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f32f18f2284aba4dad23ac268ea0bd5
+      internalID: 160449952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_hurt_0
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 645
+        width: 85
+        height: 101
+      alignment: 9
+      pivot: {x: 0.47239473, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296d2c5acf31f7440be7d1c2e057073c
+      internalID: 970375512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_hurt_1
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 643
+        width: 96
+        height: 114
+      alignment: 9
+      pivot: {x: 0.5307438, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87e5b89cfeec2f45ab64314720b507f
+      internalID: -654673725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_hurt_2
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 644
+        width: 72
+        height: 104
+      alignment: 9
+      pivot: {x: 0.48534384, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4581aa5dcc32154ca5df960333d24d2
+      internalID: 648242832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_death_0
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 644
+        width: 87
+        height: 109
+      alignment: 9
+      pivot: {x: 0.45918587, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 518eccc10923eb6468b92ff65d40c282
+      internalID: 1853619674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_death_1
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 643
+        width: 77
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5724928, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04fab77ac605b254ab636b764550537d
+      internalID: -834038118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_death_2
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 646
+        width: 98
+        height: 51
+      alignment: 9
+      pivot: {x: 0.478148, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 170a26090b0ec6643bb01cd1247e7e73
+      internalID: -1934130928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_death_3
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 646
+        width: 99
+        height: 49
+      alignment: 9
+      pivot: {x: 0.4987662, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6296668b9aac8254c9f5081020108569
+      internalID: -1112031143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 454
+        width: 109
+        height: 71
+      alignment: 9
+      pivot: {x: 0.57113826, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe0a9631b06f1a45b302a9d98faabde
+      internalID: 353055331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 454
+        width: 127
+        height: 91
+      alignment: 9
+      pivot: {x: 0.48410106, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f3851fc18108b4bbd27af9ad3c2d7f
+      internalID: 830007932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 483
+        width: 121
+        height: 112
+      alignment: 9
+      pivot: {x: 0.521748, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cdd79d380015b341994d5a3fde60007
+      internalID: -556329498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_3
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 456
+        width: 145
+        height: 86
+      alignment: 9
+      pivot: {x: 0.58031607, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f06059f16af464397d29a8833586b2
+      internalID: -1592334077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 454
+        width: 135
+        height: 59
+      alignment: 9
+      pivot: {x: 0.51557887, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6edc2a58cbfc3674fa1f4de45a8289be
+      internalID: 972355492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_pounce_5
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 452
+        width: 103
+        height: 76
+      alignment: 9
+      pivot: {x: 0.56720585, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaf28184a3102f246bbf1d1b91ba47f0
+      internalID: -1021106981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_roar_0
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 448
+        width: 125
+        height: 122
+      alignment: 9
+      pivot: {x: 0.48697785, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389ac17ea7b394241ad85e5278cc8ad7
+      internalID: 1897064767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_roar_1
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 447
+        width: 131
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5460743, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38bdd62978e491844bbfc9ba3f4a3382
+      internalID: -654994313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_claw1
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 286
+        width: 71
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e6208651dbd0be4b81530961babd2aa
+      internalID: -2130830521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_claw2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 287
+        width: 64
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4fcd915b8a50c44f92363238086bc60
+      internalID: -1968384215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_claw3
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 287
+        width: 55
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd7aef19de391a4fa861fb5c0619b3d
+      internalID: -293832994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_marks
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 295
+        width: 89
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f72d34def87d90244882ad289b33d3b4
+      internalID: -1454510959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_streak
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 289
+        width: 179
+        height: 85
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65c744679fadf624da8a244166da8a13
+      internalID: -2082552008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_landa
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 288
+        width: 131
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a6be9e1364974448930baac355542e3
+      internalID: 979235343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_landb
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 287
+        width: 138
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb00796432828da458bc494d4390d3ce
+      internalID: -307446848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_hurt1
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 300
+        width: 79
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0580d8dd8fa74f43bd590e9fb6739a2
+      internalID: -68286807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_hurt2
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 300
+        width: 44
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8477c0fffbea8014983375675894d27f
+      internalID: -1626721985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_hurt3
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 300
+        width: 55
+        height: 78
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39cf72465e97b1e47a2debfadb0eba9a
+      internalID: 615696084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_dust1
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 284
+        width: 91
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ae9e4ef5c929b543bf8051d0c601ede
+      internalID: -1435931269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_dust2
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 287
+        width: 95
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7003987286af524c8f07969a8adb908
+      internalID: -1389954362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_disperse
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 288
+        width: 57
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7971271d58b20041a72364553bf0abc
+      internalID: -1131874897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_glow
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 50
+        width: 96
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81107f39a13858d418081a1a2c124981
+      internalID: -949552707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_sparks
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 48
+        width: 92
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d758023e26a513849b91882655185665
+      internalID: 671378907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_rune
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 51
+        width: 85
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a16589f31d8f0c44ac0455e226a3187
+      internalID: 1919260254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_blood
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 51
+        width: 53
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ad4f1f677c746948baab8f1f5078d42
+      internalID: 541725431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_trailrun
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 57
+        width: 140
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcc3d3efe8e5284488888b3b84b1a68
+      internalID: -976579963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jw_fx_trailpounce
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 58
+        width: 126
+        height: 60
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1163438aaaa2ea34d90573ca7344057b
+      internalID: -1226806871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6be8712fcfc114f47b32bb3fbaa36bc7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jw_claw_0: -73977382
+      jw_claw_1: 1172514012
+      jw_claw_2: -891246560
+      jw_claw_3: 232157739
+      jw_claw_4: 160449952
+      jw_death_0: 1853619674
+      jw_death_1: -834038118
+      jw_death_2: -1934130928
+      jw_death_3: -1112031143
+      jw_fx_blood: 541725431
+      jw_fx_claw1: -2130830521
+      jw_fx_claw2: -1968384215
+      jw_fx_claw3: -293832994
+      jw_fx_disperse: -1131874897
+      jw_fx_dust1: -1435931269
+      jw_fx_dust2: -1389954362
+      jw_fx_glow: -949552707
+      jw_fx_hurt1: -68286807
+      jw_fx_hurt2: -1626721985
+      jw_fx_hurt3: 615696084
+      jw_fx_landa: 979235343
+      jw_fx_landb: -307446848
+      jw_fx_marks: -1454510959
+      jw_fx_rune: 1919260254
+      jw_fx_sparks: 671378907
+      jw_fx_streak: -2082552008
+      jw_fx_trailpounce: -1226806871
+      jw_fx_trailrun: -976579963
+      jw_hurt_0: 970375512
+      jw_hurt_1: -654673725
+      jw_hurt_2: 648242832
+      jw_idle_0: -195652338
+      jw_idle_1: -1750519531
+      jw_idle_2: 762902288
+      jw_idle_3: 1761978268
+      jw_pounce_0: 353055331
+      jw_pounce_1: 830007932
+      jw_pounce_2: -556329498
+      jw_pounce_3: -1592334077
+      jw_pounce_4: 972355492
+      jw_pounce_5: -1021106981
+      jw_roar_0: 1897064767
+      jw_roar_1: -654994313
+      jw_run_0: 331836830
+      jw_run_1: -446048673
+      jw_run_2: -1162806565
+      jw_run_3: 1789077147
+      jw_walk_0: -1697086584
+      jw_walk_1: 96898888
+      jw_walk_2: 93604710
+      jw_walk_3: 1635740424
+      jw_walk_4: -1214877381
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

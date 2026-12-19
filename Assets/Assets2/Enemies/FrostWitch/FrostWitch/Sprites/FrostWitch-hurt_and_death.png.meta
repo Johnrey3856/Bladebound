@@ -1,0 +1,813 @@
+fileFormatVersion: 2
+guid: 4b0e06da8dd289e4cb4f06bb2f2efb4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8250356619992019680
+    second: FrostWitch-hurt_and_death_0
+  - first:
+      213: -9089736983349916231
+    second: FrostWitch-hurt_and_death_1
+  - first:
+      213: 2874536582205087455
+    second: FrostWitch-hurt_and_death_2
+  - first:
+      213: 453976360533342941
+    second: FrostWitch-hurt_and_death_3
+  - first:
+      213: -6347459748233604704
+    second: FrostWitch-hurt_and_death_4
+  - first:
+      213: 7396888470008146277
+    second: FrostWitch-hurt_and_death_5
+  - first:
+      213: -1551473907657616146
+    second: FrostWitch-hurt_and_death_6
+  - first:
+      213: 1590217786814996195
+    second: FrostWitch-hurt_and_death_7
+  - first:
+      213: -868750706675542834
+    second: FrostWitch-hurt_and_death_8
+  - first:
+      213: -5294886162517971723
+    second: FrostWitch-hurt_and_death_9
+  - first:
+      213: -7179005329203223276
+    second: FrostWitch-hurt_and_death_10
+  - first:
+      213: 9036546438335687069
+    second: FrostWitch-hurt_and_death_11
+  - first:
+      213: 3508798213209740664
+    second: FrostWitch-hurt_and_death_12
+  - first:
+      213: -2019404889027271861
+    second: FrostWitch-hurt_and_death_13
+  - first:
+      213: -5888096315195399440
+    second: FrostWitch-hurt_and_death_14
+  - first:
+      213: -130131943857316881
+    second: FrostWitch-hurt_and_death_15
+  - first:
+      213: -247201696142383999
+    second: FrostWitch-hurt_and_death_16
+  - first:
+      213: 1157653395908872768
+    second: FrostWitch-hurt_and_death_17
+  - first:
+      213: 4979796578680711142
+    second: FrostWitch-hurt_and_death_18
+  - first:
+      213: -3957843309949969829
+    second: FrostWitch-hurt_and_death_19
+  - first:
+      213: 6302908522206730061
+    second: FrostWitch-hurt_and_death_20
+  - first:
+      213: -2889237612158451240
+    second: FrostWitch-hurt_and_death_21
+  - first:
+      213: 6788293130730477825
+    second: FrostWitch-hurt_and_death_22
+  - first:
+      213: -7719699941821753338
+    second: FrostWitch-hurt_and_death_23
+  - first:
+      213: 4130115942665465966
+    second: FrostWitch-hurt_and_death_24
+  - first:
+      213: -7498556404744605777
+    second: FrostWitch-hurt_and_death_25
+  - first:
+      213: 249607612370870073
+    second: FrostWitch-hurt_and_death_26
+  - first:
+      213: 4288368189130608271
+    second: FrostWitch-hurt_and_death_27
+  - first:
+      213: 4112017877052395089
+    second: FrostWitch-hurt_and_death_28
+  - first:
+      213: -3769765237602886573
+    second: FrostWitch-hurt_and_death_29
+  - first:
+      213: -8180513220202693922
+    second: FrostWitch-hurt_and_death_30
+  - first:
+      213: -2157531600767197770
+    second: FrostWitch-hurt_and_death_31
+  - first:
+      213: -7117883373372561355
+    second: FrostWitch-hurt_and_death_32
+  - first:
+      213: -7673185440403494163
+    second: FrostWitch-hurt_and_death_33
+  - first:
+      213: -4395133016168991886
+    second: FrostWitch-hurt_and_death_34
+  - first:
+      213: -6481692976297797654
+    second: FrostWitch-hurt_and_death_35
+  - first:
+      213: -2865710891407305089
+    second: FrostWitch-hurt_and_death_36
+  - first:
+      213: 8460938113660548212
+    second: FrostWitch-hurt_and_death_37
+  - first:
+      213: 6900584838281321244
+    second: FrostWitch-hurt_and_death_38
+  - first:
+      213: 1203765745808590018
+    second: FrostWitch-hurt_and_death_39
+  - first:
+      213: 818423671686782496
+    second: FrostWitch-hurt_and_death_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1054
+        width: 209
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2bae432a72f7270800000000000000
+      internalID: 8250356619992019680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_1
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1054
+        width: 209
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd82b58f54cad180800000000000000
+      internalID: -9089736983349916231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_2
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1055
+        width: 205
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde1334aac764e720800000000000000
+      internalID: 2874536582205087455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1054
+        width: 180
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddab30a3819dc4600800000000000000
+      internalID: 453976360533342941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_4
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1055
+        width: 164
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a112704dfa49e7a0800000000000000
+      internalID: -6347459748233604704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_5
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 799
+        width: 164
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569a4028fd607a660800000000000000
+      internalID: 7396888470008146277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_6
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 799
+        width: 173
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4d7c773be087ae0800000000000000
+      internalID: -1551473907657616146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_11
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 798
+        width: 222
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99e155ab13486d70800000000000000
+      internalID: 9036546438335687069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_13
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 799
+        width: 209
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43a7d3e3f1a9f3e0800000000000000
+      internalID: -2019404889027271861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_14
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 800
+        width: 228
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2ed790997494ea0800000000000000
+      internalID: -5888096315195399440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_15
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 543
+        width: 206
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb1470cfada13ef0800000000000000
+      internalID: -130131943857316881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_16
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 543
+        width: 209
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1842f89fd53c19cf0800000000000000
+      internalID: -247201696142383999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_17
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 543
+        width: 206
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a4c2c41afc01010800000000000000
+      internalID: 1157653395908872768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_18
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 543
+        width: 204
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e728fdaa9acb1540800000000000000
+      internalID: 4979796578680711142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_19
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 543
+        width: 206
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a96c9aa7ae219c0800000000000000
+      internalID: -3957843309949969829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 287
+        width: 216
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d471aed18ed687750800000000000000
+      internalID: 6302908522206730061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_21
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 287
+        width: 228
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1099713bd57e7d0800000000000000
+      internalID: -2889237612158451240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_22
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 287
+        width: 228
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1091a60f2acd43e50800000000000000
+      internalID: 6788293130730477825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_23
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 287
+        width: 228
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6085c1bbdcd1ed490800000000000000
+      internalID: -7719699941821753338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_24
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 287
+        width: 228
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60b0cb419e115930800000000000000
+      internalID: 4130115942665465966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 29
+        width: 230
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafa7fecda6cfe790800000000000000
+      internalID: -7498556404744605777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_26
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 30
+        width: 242
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f599c0dc8c67300800000000000000
+      internalID: 249607612370870073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-hurt_and_death_27
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 30
+        width: 260
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e0733b528538b30800000000000000
+      internalID: 4288368189130608271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bb1979b4488fefe46b7271e59a0d19fb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWitch-hurt_and_death_0: 8250356619992019680
+      FrostWitch-hurt_and_death_1: -9089736983349916231
+      FrostWitch-hurt_and_death_10: -7179005329203223276
+      FrostWitch-hurt_and_death_11: 9036546438335687069
+      FrostWitch-hurt_and_death_12: 3508798213209740664
+      FrostWitch-hurt_and_death_13: -2019404889027271861
+      FrostWitch-hurt_and_death_14: -5888096315195399440
+      FrostWitch-hurt_and_death_15: -130131943857316881
+      FrostWitch-hurt_and_death_16: -247201696142383999
+      FrostWitch-hurt_and_death_17: 1157653395908872768
+      FrostWitch-hurt_and_death_18: 4979796578680711142
+      FrostWitch-hurt_and_death_19: -3957843309949969829
+      FrostWitch-hurt_and_death_2: 2874536582205087455
+      FrostWitch-hurt_and_death_20: 6302908522206730061
+      FrostWitch-hurt_and_death_21: -2889237612158451240
+      FrostWitch-hurt_and_death_22: 6788293130730477825
+      FrostWitch-hurt_and_death_23: -7719699941821753338
+      FrostWitch-hurt_and_death_24: 4130115942665465966
+      FrostWitch-hurt_and_death_25: -7498556404744605777
+      FrostWitch-hurt_and_death_26: 249607612370870073
+      FrostWitch-hurt_and_death_27: 4288368189130608271
+      FrostWitch-hurt_and_death_28: 4112017877052395089
+      FrostWitch-hurt_and_death_29: -3769765237602886573
+      FrostWitch-hurt_and_death_3: 453976360533342941
+      FrostWitch-hurt_and_death_30: -8180513220202693922
+      FrostWitch-hurt_and_death_31: -2157531600767197770
+      FrostWitch-hurt_and_death_32: -7117883373372561355
+      FrostWitch-hurt_and_death_33: -7673185440403494163
+      FrostWitch-hurt_and_death_34: -4395133016168991886
+      FrostWitch-hurt_and_death_35: -6481692976297797654
+      FrostWitch-hurt_and_death_36: -2865710891407305089
+      FrostWitch-hurt_and_death_37: 8460938113660548212
+      FrostWitch-hurt_and_death_38: 6900584838281321244
+      FrostWitch-hurt_and_death_39: 1203765745808590018
+      FrostWitch-hurt_and_death_4: -6347459748233604704
+      FrostWitch-hurt_and_death_40: 818423671686782496
+      FrostWitch-hurt_and_death_5: 7396888470008146277
+      FrostWitch-hurt_and_death_6: -1551473907657616146
+      FrostWitch-hurt_and_death_7: 1590217786814996195
+      FrostWitch-hurt_and_death_8: -868750706675542834
+      FrostWitch-hurt_and_death_9: -5294886162517971723
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

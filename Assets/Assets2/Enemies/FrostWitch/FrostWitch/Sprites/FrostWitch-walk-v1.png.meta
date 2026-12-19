@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: a91f978b34dd90f4a9bbfaf3b377015c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9040165344332114178
+    second: FrostWitch-walk-v1_0
+  - first:
+      213: -8759045448854812894
+    second: FrostWitch-walk-v1_1
+  - first:
+      213: -3896318558455811538
+    second: FrostWitch-walk-v1_2
+  - first:
+      213: -2260954677691730391
+    second: FrostWitch-walk-v1_3
+  - first:
+      213: 7301052712667125320
+    second: FrostWitch-walk-v1_4
+  - first:
+      213: -2881870923441044582
+    second: FrostWitch-walk-v1_5
+  - first:
+      213: -4138590531340072790
+    second: FrostWitch-walk-v1_6
+  - first:
+      213: -8761734850369957204
+    second: FrostWitch-walk-v1_7
+  - first:
+      213: -7796913049912636279
+    second: FrostWitch-walk-v1_8
+  - first:
+      213: -8324924253489572327
+    second: FrostWitch-walk-v1_9
+  - first:
+      213: 1279785289027695932
+    second: FrostWitch-walk-v1_10
+  - first:
+      213: -9139142114074018108
+    second: FrostWitch-walk-v1_11
+  - first:
+      213: -5166088968285842717
+    second: FrostWitch-walk-v1_12
+  - first:
+      213: 7957187832785294857
+    second: FrostWitch-walk-v1_13
+  - first:
+      213: 9209323199598933121
+    second: FrostWitch-walk-v1_14
+  - first:
+      213: -9037832164000534311
+    second: FrostWitch-walk-v1_15
+  - first:
+      213: 3391747502980764409
+    second: FrostWitch-walk-v1_16
+  - first:
+      213: -4857491930330553446
+    second: FrostWitch-walk-v1_17
+  - first:
+      213: 556605719247598727
+    second: FrostWitch-walk-v1_18
+  - first:
+      213: 941690692442307079
+    second: FrostWitch-walk-v1_19
+  - first:
+      213: -103162152950099571
+    second: FrostWitch-walk-v1_20
+  - first:
+      213: -4111595170596665549
+    second: FrostWitch-walk-v1_21
+  - first:
+      213: 8062303082725970689
+    second: FrostWitch-walk-v1_22
+  - first:
+      213: 7840778781843390666
+    second: FrostWitch-walk-v1_23
+  - first:
+      213: -8874609644207003956
+    second: FrostWitch-walk-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1059
+        width: 175
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20966bbdb7e157d70800000000000000
+      internalID: 9040165344332114178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1059
+        width: 175
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227c189529e917680800000000000000
+      internalID: -8759045448854812894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 1059
+        width: 172
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22ba772aee7de9c0800000000000000
+      internalID: -3896318558455811538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_3
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 1058
+        width: 169
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9263dee13b97f90e0800000000000000
+      internalID: -2260954677691730391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 1058
+        width: 165
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8461de072cc825560800000000000000
+      internalID: 7301052712667125320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_5
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 802
+        width: 164
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9305c7f9a98108d0800000000000000
+      internalID: -2881870923441044582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 802
+        width: 167
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa80ea4c6d5c096c0800000000000000
+      internalID: -4138590531340072790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_7
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 802
+        width: 169
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2d9834390186680800000000000000
+      internalID: -8761734850369957204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_8
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 803
+        width: 169
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c895314eccbc390800000000000000
+      internalID: -7796913049912636279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 803
+        width: 167
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91658b0bf7de77c80800000000000000
+      internalID: -8324924253489572327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 546
+        width: 165
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35344590f5b2c110800000000000000
+      internalID: 1279785289027695932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_11
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 547
+        width: 166
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce3ec22bae3b2180800000000000000
+      internalID: -9139142114074018108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_12
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 547
+        width: 172
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e21247547d5e48b0800000000000000
+      internalID: -5166088968285842717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_13
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 546
+        width: 175
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9065a38cc2c9d6e60800000000000000
+      internalID: 7957187832785294857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 547
+        width: 174
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184bbdd28a61ecf70800000000000000
+      internalID: 9209323199598933121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_15
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 290
+        width: 170
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0f525088b239280800000000000000
+      internalID: -9037832164000534311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 290
+        width: 165
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f29cfa3268e11f20800000000000000
+      internalID: 3391747502980764409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_17
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 290
+        width: 164
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93225153d8b69cb0800000000000000
+      internalID: -4857491930330553446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_18
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 290
+        width: 166
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78434bfd3f579b700800000000000000
+      internalID: 556605719247598727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 290
+        width: 169
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ab05b02be811d00800000000000000
+      internalID: 941690692442307079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_20
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 35
+        width: 168
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d811527819e719ef0800000000000000
+      internalID: -103162152950099571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_21
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 34
+        width: 167
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337cf5cf9fda0f6c0800000000000000
+      internalID: -4111595170596665549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_22
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 35
+        width: 165
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1031b6510fd03ef60800000000000000
+      internalID: 8062303082725970689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_23
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 35
+        width: 166
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0023682ca00dc60800000000000000
+      internalID: 7840778781843390666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FrostWitch-walk-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 35
+        width: 171
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc629cc5c8d07d480800000000000000
+      internalID: -8874609644207003956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FrostWitch-walk-v1_0: 9040165344332114178
+      FrostWitch-walk-v1_1: -8759045448854812894
+      FrostWitch-walk-v1_10: 1279785289027695932
+      FrostWitch-walk-v1_11: -9139142114074018108
+      FrostWitch-walk-v1_12: -5166088968285842717
+      FrostWitch-walk-v1_13: 7957187832785294857
+      FrostWitch-walk-v1_14: 9209323199598933121
+      FrostWitch-walk-v1_15: -9037832164000534311
+      FrostWitch-walk-v1_16: 3391747502980764409
+      FrostWitch-walk-v1_17: -4857491930330553446
+      FrostWitch-walk-v1_18: 556605719247598727
+      FrostWitch-walk-v1_19: 941690692442307079
+      FrostWitch-walk-v1_2: -3896318558455811538
+      FrostWitch-walk-v1_20: -103162152950099571
+      FrostWitch-walk-v1_21: -4111595170596665549
+      FrostWitch-walk-v1_22: 8062303082725970689
+      FrostWitch-walk-v1_23: 7840778781843390666
+      FrostWitch-walk-v1_24: -8874609644207003956
+      FrostWitch-walk-v1_3: -2260954677691730391
+      FrostWitch-walk-v1_4: 7301052712667125320
+      FrostWitch-walk-v1_5: -2881870923441044582
+      FrostWitch-walk-v1_6: -4138590531340072790
+      FrostWitch-walk-v1_7: -8761734850369957204
+      FrostWitch-walk-v1_8: -7796913049912636279
+      FrostWitch-walk-v1_9: -8324924253489572327
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

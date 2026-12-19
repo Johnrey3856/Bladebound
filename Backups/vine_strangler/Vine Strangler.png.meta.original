@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 58039ba536203ad4ea3d658eb4b81911
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7381179096177597901
+    second: Woodland Vine Monster Sprite Sheet_0
+  - first:
+      213: -114634542642086954
+    second: Woodland Vine Monster Sprite Sheet_1
+  - first:
+      213: -3426192420098383072
+    second: Woodland Vine Monster Sprite Sheet_2
+  - first:
+      213: -6497577962759464905
+    second: Woodland Vine Monster Sprite Sheet_3
+  - first:
+      213: 8013388813273493080
+    second: Woodland Vine Monster Sprite Sheet_4
+  - first:
+      213: -9066981494580848972
+    second: Woodland Vine Monster Sprite Sheet_5
+  - first:
+      213: 1448157461268393206
+    second: Woodland Vine Monster Sprite Sheet_6
+  - first:
+      213: -3928185664025305953
+    second: Woodland Vine Monster Sprite Sheet_7
+  - first:
+      213: -4418824382522428164
+    second: Woodland Vine Monster Sprite Sheet_8
+  - first:
+      213: -8211917651883546872
+    second: Woodland Vine Monster Sprite Sheet_9
+  - first:
+      213: 4740817417632133548
+    second: Woodland Vine Monster Sprite Sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1536
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332abcc18b8c09990800000000000000
+      internalID: -7381179096177597901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 1015
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db34d6ad7cb86ef0800000000000000
+      internalID: -114634542642086954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 7
+        width: 51
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02366eb8528b370d0800000000000000
+      internalID: -3426192420098383072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738d05db447f3d5a0800000000000000
+      internalID: -6497577962759464905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 9
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e614e3ba6453f60800000000000000
+      internalID: 8013388813273493080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 7
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6d77e9e5c9b2280800000000000000
+      internalID: -9066981494580848972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 7
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcebb1d983e81410800000000000000
+      internalID: 1448157461268393206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 7
+        width: 117
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c5df373f74c79c0800000000000000
+      internalID: -3928185664025305953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 7
+        width: 139
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf47ae2d2ae2da2c0800000000000000
+      internalID: -4418824382522428164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 7
+        width: 247
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807a8ba7768690e80800000000000000
+      internalID: -8211917651883546872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Woodland Vine Monster Sprite Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 9
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1b2fac254cac140800000000000000
+      internalID: 4740817417632133548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Woodland Vine Monster Sprite Sheet_0: -7381179096177597901
+      Woodland Vine Monster Sprite Sheet_1: -114634542642086954
+      Woodland Vine Monster Sprite Sheet_10: 4740817417632133548
+      Woodland Vine Monster Sprite Sheet_2: -3426192420098383072
+      Woodland Vine Monster Sprite Sheet_3: -6497577962759464905
+      Woodland Vine Monster Sprite Sheet_4: 8013388813273493080
+      Woodland Vine Monster Sprite Sheet_5: -9066981494580848972
+      Woodland Vine Monster Sprite Sheet_6: 1448157461268393206
+      Woodland Vine Monster Sprite Sheet_7: -3928185664025305953
+      Woodland Vine Monster Sprite Sheet_8: -4418824382522428164
+      Woodland Vine Monster Sprite Sheet_9: -8211917651883546872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

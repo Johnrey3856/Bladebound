@@ -1,0 +1,6279 @@
+fileFormatVersion: 2
+guid: 74b3a32792530174ca2e725b9547f1bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2405388757392113645
+    second: Ice_contact_B_0
+  - first:
+      213: -5049569998172403059
+    second: Ice_contact_B_1
+  - first:
+      213: 2883708040983242241
+    second: Ice_contact_B_2
+  - first:
+      213: -539156596824016338
+    second: Ice_contact_B_3
+  - first:
+      213: -208783184314518551
+    second: Ice_contact_B_4
+  - first:
+      213: 4536858549739719624
+    second: Ice_contact_B_5
+  - first:
+      213: -3180544062295866501
+    second: Ice_contact_B_6
+  - first:
+      213: 42277794791934618
+    second: Ice_contact_B_7
+  - first:
+      213: 2139316477015889670
+    second: Ice_contact_B_8
+  - first:
+      213: 3551131571921759124
+    second: Ice_contact_B_9
+  - first:
+      213: -3540379496298698406
+    second: Ice_contact_B_10
+  - first:
+      213: 4451043281004520743
+    second: Ice_contact_B_11
+  - first:
+      213: 6246948394048895608
+    second: Ice_contact_B_12
+  - first:
+      213: -3446067196412834810
+    second: Ice_contact_B_13
+  - first:
+      213: -6486057551683939008
+    second: Ice_contact_B_14
+  - first:
+      213: -3750778436273682398
+    second: Ice_contact_B_15
+  - first:
+      213: -4605001774392767524
+    second: Ice_contact_B_16
+  - first:
+      213: -7219169941227906
+    second: Ice_contact_B_17
+  - first:
+      213: -582981493906820962
+    second: Ice_contact_B_18
+  - first:
+      213: 1585359553170097462
+    second: Ice_contact_B_19
+  - first:
+      213: -1379382359517947564
+    second: Ice_contact_B_20
+  - first:
+      213: -4527161421502376191
+    second: Ice_contact_B_21
+  - first:
+      213: -1732258441911927565
+    second: Ice_contact_B_22
+  - first:
+      213: 2964196814851566918
+    second: Ice_contact_B_23
+  - first:
+      213: -1914414388577676595
+    second: Ice_contact_B_24
+  - first:
+      213: -411802953708614784
+    second: Ice_contact_B_25
+  - first:
+      213: -8417092900338515046
+    second: Ice_contact_B_26
+  - first:
+      213: 3386314068839193290
+    second: Ice_contact_B_27
+  - first:
+      213: -1183083668147938734
+    second: Ice_contact_B_28
+  - first:
+      213: -8675977100476622900
+    second: Ice_contact_B_29
+  - first:
+      213: -8855585175008967536
+    second: Ice_contact_B_30
+  - first:
+      213: 4114157678158034754
+    second: Ice_contact_B_31
+  - first:
+      213: 7901030186718584307
+    second: Ice_contact_B_32
+  - first:
+      213: -7908285962812431723
+    second: Ice_contact_B_33
+  - first:
+      213: 8061524140734652778
+    second: Ice_contact_B_34
+  - first:
+      213: 6273938569734905315
+    second: Ice_contact_B_35
+  - first:
+      213: -4427307355177641470
+    second: Ice_contact_B_36
+  - first:
+      213: -1523486488564507089
+    second: Ice_contact_B_37
+  - first:
+      213: -1136424325071553719
+    second: Ice_contact_B_38
+  - first:
+      213: 4923701668602505827
+    second: Ice_contact_B_39
+  - first:
+      213: 8609521998098767252
+    second: Ice_contact_B_40
+  - first:
+      213: 2621955768230379076
+    second: Ice_contact_B_41
+  - first:
+      213: 5238495292541698769
+    second: Ice_contact_B_42
+  - first:
+      213: -6522729745502996937
+    second: Ice_contact_B_43
+  - first:
+      213: 6804573979866563603
+    second: Ice_contact_B_44
+  - first:
+      213: 6371112531549834149
+    second: Ice_contact_B_45
+  - first:
+      213: 7345191041246429633
+    second: Ice_contact_B_46
+  - first:
+      213: -1888458234958628626
+    second: Ice_contact_B_47
+  - first:
+      213: 4912777320877834233
+    second: Ice_contact_B_48
+  - first:
+      213: -1340953475065122900
+    second: Ice_contact_B_49
+  - first:
+      213: -1812808984398094374
+    second: Ice_contact_B_50
+  - first:
+      213: 4040825576062835014
+    second: Ice_contact_B_51
+  - first:
+      213: -5619778760802066445
+    second: Ice_contact_B_52
+  - first:
+      213: 7190532676020091945
+    second: Ice_contact_B_53
+  - first:
+      213: 7240577221271084908
+    second: Ice_contact_B_54
+  - first:
+      213: 1933146965070922436
+    second: Ice_contact_B_55
+  - first:
+      213: -5247995166220552736
+    second: Ice_contact_B_56
+  - first:
+      213: -8715462334393241150
+    second: Ice_contact_B_57
+  - first:
+      213: -1533911961847097471
+    second: Ice_contact_B_58
+  - first:
+      213: 6336025292327763052
+    second: Ice_contact_B_59
+  - first:
+      213: 5346208743015582348
+    second: Ice_contact_B_60
+  - first:
+      213: 8168418741855937938
+    second: Ice_contact_B_61
+  - first:
+      213: 7991294770901794487
+    second: Ice_contact_B_62
+  - first:
+      213: -930789194865627827
+    second: Ice_contact_B_63
+  - first:
+      213: -8565378494116721488
+    second: Ice_contact_B_64
+  - first:
+      213: -6638587624406408611
+    second: Ice_contact_B_65
+  - first:
+      213: 5700678222375892692
+    second: Ice_contact_B_66
+  - first:
+      213: 3929631484153964417
+    second: Ice_contact_B_67
+  - first:
+      213: -5453556119088532755
+    second: Ice_contact_B_68
+  - first:
+      213: -1046388968637962380
+    second: Ice_contact_B_69
+  - first:
+      213: -1568768000705432582
+    second: Ice_contact_B_70
+  - first:
+      213: -7907695259802922455
+    second: Ice_contact_B_71
+  - first:
+      213: 7187139847811463132
+    second: Ice_contact_B_72
+  - first:
+      213: -7167311384992600050
+    second: Ice_contact_B_73
+  - first:
+      213: 578201247488085675
+    second: Ice_contact_B_74
+  - first:
+      213: 8692785757884461970
+    second: Ice_contact_B_75
+  - first:
+      213: 672726289572694421
+    second: Ice_contact_B_76
+  - first:
+      213: -3087794841062138485
+    second: Ice_contact_B_77
+  - first:
+      213: 983028307007431673
+    second: Ice_contact_B_78
+  - first:
+      213: 1789574532845700111
+    second: Ice_contact_B_79
+  - first:
+      213: -7788507581561494495
+    second: Ice_contact_B_80
+  - first:
+      213: -1263389382415839429
+    second: Ice_contact_B_81
+  - first:
+      213: -5268723013921971360
+    second: Ice_contact_B_82
+  - first:
+      213: -6946172238938377086
+    second: Ice_contact_B_83
+  - first:
+      213: -3858256495043787037
+    second: Ice_contact_B_84
+  - first:
+      213: -947710711974878244
+    second: Ice_contact_B_85
+  - first:
+      213: 6925400257400064347
+    second: Ice_contact_B_86
+  - first:
+      213: -3932822493553657871
+    second: Ice_contact_B_87
+  - first:
+      213: 5790539465490959355
+    second: Ice_contact_B_88
+  - first:
+      213: 7243919565692799917
+    second: Ice_contact_B_89
+  - first:
+      213: 7850899145368643559
+    second: Ice_contact_B_90
+  - first:
+      213: -3029174759724164088
+    second: Ice_contact_B_91
+  - first:
+      213: 4726194598920531942
+    second: Ice_contact_B_92
+  - first:
+      213: -1885744903865862620
+    second: Ice_contact_B_93
+  - first:
+      213: 8498404078856894119
+    second: Ice_contact_B_94
+  - first:
+      213: 5901712367841739730
+    second: Ice_contact_B_95
+  - first:
+      213: 6204787103159953595
+    second: Ice_contact_B_96
+  - first:
+      213: 1567207624784439903
+    second: Ice_contact_B_97
+  - first:
+      213: 826037635795129591
+    second: Ice_contact_B_98
+  - first:
+      213: -7349936863835651596
+    second: Ice_contact_B_99
+  - first:
+      213: 3935661430790853665
+    second: Ice_contact_B_100
+  - first:
+      213: 3015935758679977417
+    second: Ice_contact_B_101
+  - first:
+      213: -8530485751186874578
+    second: Ice_contact_B_102
+  - first:
+      213: -6266108285177584845
+    second: Ice_contact_B_103
+  - first:
+      213: -4802334843558302040
+    second: Ice_contact_B_104
+  - first:
+      213: -7206518453677727119
+    second: Ice_contact_B_105
+  - first:
+      213: -1550742704232517250
+    second: Ice_contact_B_106
+  - first:
+      213: -1891255185141910124
+    second: Ice_contact_B_107
+  - first:
+      213: -6861211129944884321
+    second: Ice_contact_B_108
+  - first:
+      213: 6929255732813068772
+    second: Ice_contact_B_109
+  - first:
+      213: -1406636195155975430
+    second: Ice_contact_B_110
+  - first:
+      213: -2402223429471925175
+    second: Ice_contact_B_111
+  - first:
+      213: -6077115846521825472
+    second: Ice_contact_B_112
+  - first:
+      213: 2445486735495628862
+    second: Ice_contact_B_113
+  - first:
+      213: -7119848887988488578
+    second: Ice_contact_B_114
+  - first:
+      213: 4449887509622563420
+    second: Ice_contact_B_115
+  - first:
+      213: 9192135185791697820
+    second: Ice_contact_B_116
+  - first:
+      213: -6478456867525128444
+    second: Ice_contact_B_117
+  - first:
+      213: 4141906660231772456
+    second: Ice_contact_B_118
+  - first:
+      213: -7700383554837596320
+    second: Ice_contact_B_119
+  - first:
+      213: -2433703524640166897
+    second: Ice_contact_B_120
+  - first:
+      213: 1504753621065132128
+    second: Ice_contact_B_121
+  - first:
+      213: 1282974494651414017
+    second: Ice_contact_B_122
+  - first:
+      213: -3302188644925337720
+    second: Ice_contact_B_123
+  - first:
+      213: 5211228673074418164
+    second: Ice_contact_B_124
+  - first:
+      213: 6149804482342352654
+    second: Ice_contact_B_125
+  - first:
+      213: -532181777660831940
+    second: Ice_contact_B_126
+  - first:
+      213: -5893227069028913190
+    second: Ice_contact_B_127
+  - first:
+      213: 1101331142650698203
+    second: Ice_contact_B_128
+  - first:
+      213: -2649335196978765682
+    second: Ice_contact_B_129
+  - first:
+      213: -4613228191849305956
+    second: Ice_contact_B_130
+  - first:
+      213: 7402789740558670689
+    second: Ice_contact_B_131
+  - first:
+      213: 5598846246950559553
+    second: Ice_contact_B_132
+  - first:
+      213: -3564207752714938489
+    second: Ice_contact_B_133
+  - first:
+      213: -8734667582433573669
+    second: Ice_contact_B_134
+  - first:
+      213: -7059614623737174764
+    second: Ice_contact_B_135
+  - first:
+      213: 7792993838584839133
+    second: Ice_contact_B_136
+  - first:
+      213: -7212681326723816148
+    second: Ice_contact_B_137
+  - first:
+      213: 8937942134324366214
+    second: Ice_contact_B_138
+  - first:
+      213: -3929001756171375188
+    second: Ice_contact_B_139
+  - first:
+      213: 2307069000203905915
+    second: Ice_contact_B_140
+  - first:
+      213: -7431333892608593081
+    second: Ice_contact_B_141
+  - first:
+      213: -2469527053951461599
+    second: Ice_contact_B_142
+  - first:
+      213: 5086699658739308781
+    second: Ice_contact_B_143
+  - first:
+      213: 7626288535196573176
+    second: Ice_contact_B_144
+  - first:
+      213: 7998868318225790444
+    second: Ice_contact_B_145
+  - first:
+      213: -2761646363283232656
+    second: Ice_contact_B_146
+  - first:
+      213: 2312793971808953696
+    second: Ice_contact_B_147
+  - first:
+      213: 1496107266233086005
+    second: Ice_contact_B_148
+  - first:
+      213: 548946722173264491
+    second: Ice_contact_B_149
+  - first:
+      213: -5318812712368326901
+    second: Ice_contact_B_150
+  - first:
+      213: 2947907575619089692
+    second: Ice_contact_B_151
+  - first:
+      213: 1497357661230002803
+    second: Ice_contact_B_152
+  - first:
+      213: 2171204918084881819
+    second: Ice_contact_B_153
+  - first:
+      213: 4878983711982471167
+    second: Ice_contact_B_154
+  - first:
+      213: 8812887866382996575
+    second: Ice_contact_B_155
+  - first:
+      213: 2870000560399822932
+    second: Ice_contact_B_156
+  - first:
+      213: -7478916972930549355
+    second: Ice_contact_B_157
+  - first:
+      213: 3858676193972713303
+    second: Ice_contact_B_158
+  - first:
+      213: -8539054496160580038
+    second: Ice_contact_B_159
+  - first:
+      213: -3663411704622755357
+    second: Ice_contact_B_160
+  - first:
+      213: 2256945924844349947
+    second: Ice_contact_B_161
+  - first:
+      213: -8867315193451271318
+    second: Ice_contact_B_162
+  - first:
+      213: 2730764942618250031
+    second: Ice_contact_B_163
+  - first:
+      213: -3894171049917274163
+    second: Ice_contact_B_164
+  - first:
+      213: 7071593181348700355
+    second: Ice_contact_B_165
+  - first:
+      213: -2599160112461412342
+    second: Ice_contact_B_166
+  - first:
+      213: 1898251623323416404
+    second: Ice_contact_B_167
+  - first:
+      213: 4738543372188671507
+    second: Ice_contact_B_168
+  - first:
+      213: -7074862022744698334
+    second: Ice_contact_B_169
+  - first:
+      213: 2698185274249925125
+    second: Ice_contact_B_170
+  - first:
+      213: 8696784149626500478
+    second: Ice_contact_B_171
+  - first:
+      213: 6885414559555849050
+    second: Ice_contact_B_172
+  - first:
+      213: 2012389061981477383
+    second: Ice_contact_B_173
+  - first:
+      213: -2547119124585195998
+    second: Ice_contact_B_174
+  - first:
+      213: -4486568957903795975
+    second: Ice_contact_B_175
+  - first:
+      213: 6749508076001473029
+    second: Ice_contact_B_176
+  - first:
+      213: 7146105935278644958
+    second: Ice_contact_B_177
+  - first:
+      213: 2998333808242013040
+    second: Ice_contact_B_178
+  - first:
+      213: -80786832495100225
+    second: Ice_contact_B_179
+  - first:
+      213: 2520771082459936381
+    second: Ice_contact_B_180
+  - first:
+      213: 4930710909800159947
+    second: Ice_contact_B_181
+  - first:
+      213: -3362536185862791072
+    second: Ice_contact_B_182
+  - first:
+      213: 8899391204405181568
+    second: Ice_contact_B_183
+  - first:
+      213: -2229594183456418743
+    second: Ice_contact_B_184
+  - first:
+      213: -5974603999250505478
+    second: Ice_contact_B_185
+  - first:
+      213: 4666889438287444826
+    second: Ice_contact_B_186
+  - first:
+      213: 8815762908143174005
+    second: Ice_contact_B_187
+  - first:
+      213: 3689479258094202123
+    second: Ice_contact_B_188
+  - first:
+      213: 4198689077843352679
+    second: Ice_contact_B_189
+  - first:
+      213: 6748616979584697529
+    second: Ice_contact_B_190
+  - first:
+      213: -2355207003163692144
+    second: Ice_contact_B_191
+  - first:
+      213: -6551878140089193198
+    second: Ice_contact_B_192
+  - first:
+      213: -2212862107503104601
+    second: Ice_contact_B_193
+  - first:
+      213: -5883330442294036211
+    second: Ice_contact_B_194
+  - first:
+      213: -2419345615606981997
+    second: Ice_contact_B_195
+  - first:
+      213: -4219764224058819827
+    second: Ice_contact_B_196
+  - first:
+      213: -7252345365850249692
+    second: Ice_contact_B_197
+  - first:
+      213: -4819996565223442038
+    second: Ice_contact_B_198
+  - first:
+      213: 449502747537981411
+    second: Ice_contact_B_199
+  - first:
+      213: 4727513741943264776
+    second: Ice_contact_B_200
+  - first:
+      213: 8959899672846426575
+    second: Ice_contact_B_201
+  - first:
+      213: -3100941757174633712
+    second: Ice_contact_B_202
+  - first:
+      213: 3364845016765383341
+    second: Ice_contact_B_203
+  - first:
+      213: -1407035984326370488
+    second: Ice_contact_B_204
+  - first:
+      213: -5762613993931929247
+    second: Ice_contact_B_205
+  - first:
+      213: -2314769687130914030
+    second: Ice_contact_B_206
+  - first:
+      213: -7752564377255916203
+    second: Ice_contact_B_207
+  - first:
+      213: 9198923296954391791
+    second: Ice_contact_B_208
+  - first:
+      213: -939976259347308218
+    second: Ice_contact_B_209
+  - first:
+      213: 6122935058433652609
+    second: Ice_contact_B_210
+  - first:
+      213: 3491480037905852117
+    second: Ice_contact_B_211
+  - first:
+      213: -8591190906782421024
+    second: Ice_contact_B_212
+  - first:
+      213: 2960838981506633608
+    second: Ice_contact_B_213
+  - first:
+      213: -3133163399803713770
+    second: Ice_contact_B_214
+  - first:
+      213: 6320161348638262505
+    second: Ice_contact_B_215
+  - first:
+      213: 4374519681591782348
+    second: Ice_contact_B_216
+  - first:
+      213: -9149848381845342665
+    second: Ice_contact_B_217
+  - first:
+      213: -8374333877657521611
+    second: Ice_contact_B_218
+  - first:
+      213: 2772857031183100374
+    second: Ice_contact_B_219
+  - first:
+      213: 163398377075151078
+    second: Ice_contact_B_220
+  - first:
+      213: -7480889227660223070
+    second: Ice_contact_B_221
+  - first:
+      213: -3624055089007677914
+    second: Ice_contact_B_222
+  - first:
+      213: 8832355570623078429
+    second: Ice_contact_B_223
+  - first:
+      213: 6473026630016563857
+    second: Ice_contact_B_224
+  - first:
+      213: -6423308860590657305
+    second: Ice_contact_B_225
+  - first:
+      213: -6974261239966694226
+    second: Ice_contact_B_226
+  - first:
+      213: 2625011930918459414
+    second: Ice_contact_B_227
+  - first:
+      213: -7762681356564742120
+    second: Ice_contact_B_228
+  - first:
+      213: -7561938459378651112
+    second: Ice_contact_B_229
+  - first:
+      213: -7954990532461250444
+    second: Ice_contact_B_230
+  - first:
+      213: -8574008471321886068
+    second: Ice_contact_B_231
+  - first:
+      213: 5490004033094357064
+    second: Ice_contact_B_232
+  - first:
+      213: 2892813759562869371
+    second: Ice_contact_B_233
+  - first:
+      213: 1760146150913477767
+    second: Ice_contact_B_234
+  - first:
+      213: 2369064178081900843
+    second: Ice_contact_B_235
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ice_contact_B_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 432
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def331f9458a16120800000000000000
+      internalID: 2405388757392113645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_1
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 430
+        width: 75
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ac67627d25ce9b0800000000000000
+      internalID: -5049569998172403059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_2
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 426
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1066eba4f2df40820800000000000000
+      internalID: 2883708040983242241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_3
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 433
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2afef78ee78488f0800000000000000
+      internalID: -539156596824016338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_4
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 415
+        width: 45
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3bbdfccc04a1df0800000000000000
+      internalID: -208783184314518551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_5
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 418
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb0e6d40d826fe30800000000000000
+      internalID: 4536858549739719624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_6
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 420
+        width: 61
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73806ec6007cd3d0800000000000000
+      internalID: -3180544062295866501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ac57c2e63369000800000000000000
+      internalID: 42277794791934618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6071ca2500160bd10800000000000000
+      internalID: 2139316477015889670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_9
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 388
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b22179957284130800000000000000
+      internalID: 3551131571921759124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_10
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 393
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a592a091b9b0edec0800000000000000
+      internalID: -3540379496298698406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_11
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725e92c084845cd30800000000000000
+      internalID: 4451043281004520743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_12
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a3b75777e91b650800000000000000
+      internalID: 6246948394048895608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_13
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ccfa5942c1d20d0800000000000000
+      internalID: -3446067196412834810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 388
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04593277505ecf5a0800000000000000
+      internalID: -6486057551683939008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_15
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 388
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22846ba72ee82fbc0800000000000000
+      internalID: -3750778436273682398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_16
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 393
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb8647d84fb710c0800000000000000
+      internalID: -4605001774392767524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_17
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 393
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e767414043a56eff0800000000000000
+      internalID: -7219169941227906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_18
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90be098b65d8e7f0800000000000000
+      internalID: -582981493906820962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_19
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635c9ff2d14500610800000000000000
+      internalID: 1585359553170097462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_20
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4591e736d037bdce0800000000000000
+      internalID: -1379382359517947564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_21
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 388
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1079f7e4caa4c21c0800000000000000
+      internalID: -4527161421502376191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_22
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 388
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcfaaeff18c5f7e0800000000000000
+      internalID: -1732258441911927565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_23
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 393
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d62915c41f22920800000000000000
+      internalID: 2964196814851566918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_24
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc25eefa142ae65e0800000000000000
+      internalID: -1914414388577676595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_25
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bcdba356bf84af0800000000000000
+      internalID: -411802953708614784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_26
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 393
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a934cd15a9a703b80800000000000000
+      internalID: -8417092900338515046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_27
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 393
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca511344ba9efe20800000000000000
+      internalID: 3386314068839193290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_28
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 388
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ad97c0ca7d49fe0800000000000000
+      internalID: -1183083668147938734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_29
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 388
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7daae5bccb89780800000000000000
+      internalID: -8675977100476622900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_30
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 393
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0940065c334aa1580800000000000000
+      internalID: -8855585175008967536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_31
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2473e8c4c9c681930800000000000000
+      internalID: 4114157678158034754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_32
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fddff6e71916ad60800000000000000
+      internalID: 7901030186718584307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_33
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 388
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5926b5411df104290800000000000000
+      internalID: -7908285962812431723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_34
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 388
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a61a9b48e7940ef60800000000000000
+      internalID: 8061524140734652778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_35
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eddbaf63e1811750800000000000000
+      internalID: 6273938569734905315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_36
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a9927da6b0f82c0800000000000000
+      internalID: -4427307355177641470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_37
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e51054c1d7bdae0800000000000000
+      internalID: -1523486488564507089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_38
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 393
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b3ffde81c9a30f0800000000000000
+      internalID: -1136424325071553719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_39
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 388
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36aec09a490845440800000000000000
+      internalID: 4923701668602505827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_40
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 388
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d969e54aa2b7770800000000000000
+      internalID: 8609521998098767252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_41
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e782621ee036420800000000000000
+      internalID: 2621955768230379076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_42
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d2018db6bfd2b840800000000000000
+      internalID: 5238495292541698769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_43
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7367b69fadb9a75a0800000000000000
+      internalID: -6522729745502996937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_44
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31400d58bf3be6e50800000000000000
+      internalID: 6804573979866563603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_45
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 388
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab4113871dba6850800000000000000
+      internalID: 6371112531549834149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_46
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 388
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c100e4e55c5fe560800000000000000
+      internalID: 7345191041246429633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_47
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 393
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee83124ad39dac5e0800000000000000
+      internalID: -1888458234958628626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_48
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 393
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb48fb1f0bd2440800000000000000
+      internalID: 4912777320877834233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_49
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafea6a4be9f36de0800000000000000
+      internalID: -1340953475065122900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_50
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 393
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf905755db97d6e0800000000000000
+      internalID: -1812808984398094374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_51
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 393
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649d984c375e31830800000000000000
+      internalID: 4040825576062835014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_52
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff9b1eedf88202b0800000000000000
+      internalID: -5619778760802066445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_53
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 393
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c340c2f57e9c360800000000000000
+      internalID: 7190532676020091945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_54
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 388
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6fd5aade92bb7460800000000000000
+      internalID: 7240577221271084908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 297
+        width: 45
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c24da72ceae3da10800000000000000
+      internalID: 1933146965070922436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_56
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 301
+        width: 32
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5f47e83306b27b0800000000000000
+      internalID: -5247995166220552736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_57
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 294
+        width: 29
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c1b131fe257c0780800000000000000
+      internalID: -8715462334393241150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_58
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 313
+        width: 48
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187916d923376bae0800000000000000
+      internalID: -1533911961847097471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_59
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 315
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c36150f651ee750800000000000000
+      internalID: 6336025292327763052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_60
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 55
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a088eb68c813a40800000000000000
+      internalID: 5346208743015582348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_61
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 312
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29567fc419d0c5170800000000000000
+      internalID: 8168418741855937938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_62
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 276
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7beb9032148c6ee60800000000000000
+      internalID: 7991294770901794487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_63
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d2347a82c2513f0800000000000000
+      internalID: -930789194865627827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_64
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 271
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc076314a9a12980800000000000000
+      internalID: -8565378494116721488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_65
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52a3f47abffed3a0800000000000000
+      internalID: -6638587624406408611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_66
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 275
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d63587c3a0ec1f40800000000000000
+      internalID: 5700678222375892692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_67
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1872037c30bd88630800000000000000
+      internalID: 3929631484153964417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_68
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de2f1179a931154b0800000000000000
+      internalID: -5453556119088532755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_69
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 276
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477627be6ca7a71f0800000000000000
+      internalID: -1046388968637962380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_70
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 271
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3f3f6a0dd9a3ae0800000000000000
+      internalID: -1568768000705432582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9221867de09324290800000000000000
+      internalID: -7907695259802922455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_72
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 276
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd77bdbcc99ddb360800000000000000
+      internalID: 7187139847811463132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_73
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 275
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0037e6f448988c90800000000000000
+      internalID: -7167311384992600050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_74
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae073d98fe260800800000000000000
+      internalID: 578201247488085675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_75
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2933747279af2a870800000000000000
+      internalID: 8692785757884461970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_76
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 275
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5990c010ff0065900800000000000000
+      internalID: 672726289572694421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_77
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 271
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d153fa3f2f525d0800000000000000
+      internalID: -3087794841062138485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_78
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 271
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3e453790b64ad00800000000000000
+      internalID: 983028307007431673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_79
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 275
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f048a595e88d5d810800000000000000
+      internalID: 1789574532845700111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_80
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 276
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124279eae99a9e390800000000000000
+      internalID: -7788507581561494495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_81
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 276
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f8a18ec0a877ee0800000000000000
+      internalID: -1263389382415839429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_82
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 271
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063614f655cb1e6b0800000000000000
+      internalID: -5268723013921971360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_83
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284f56da62d3a9f90800000000000000
+      internalID: -6946172238938377086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_84
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e64290e828b47ac0800000000000000
+      internalID: -3858256495043787037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_85
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 276
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3a7eee02e09d2f0800000000000000
+      internalID: -947710711974878244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_86
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59cabd77d6fb1060800000000000000
+      internalID: 6925400257400064347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_87
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7711377cecb69c0800000000000000
+      internalID: -3932822493553657871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_88
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb087ad6f02c5050800000000000000
+      internalID: 5790539465490959355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_89
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 275
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab0f9e0772978460800000000000000
+      internalID: 7243919565692799917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_90
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7ad174d2ff3fc60800000000000000
+      internalID: 7850899145368643559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_91
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cdf04fa9536f5d0800000000000000
+      internalID: -3029174759724164088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_92
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef270082f0d69140800000000000000
+      internalID: 4726194598920531942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_93
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 276
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4267214400d74d5e0800000000000000
+      internalID: -1885744903865862620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_94
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 276
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6fef5bb7560f570800000000000000
+      internalID: 8498404078856894119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_95
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d38cb3412817e150800000000000000
+      internalID: 5901712367841739730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_96
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb826c6fef4db1650800000000000000
+      internalID: 6204787103159953595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_97
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 275
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a6f840807dfb510800000000000000
+      internalID: 1567207624784439903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_98
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f41cac6adca67b00800000000000000
+      internalID: 826037635795129591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_99
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 271
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1078d2d57cff990800000000000000
+      internalID: -7349936863835651596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_100
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1249e7228374e9630800000000000000
+      internalID: 3935661430790853665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_101
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 275
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cda489e791cad920800000000000000
+      internalID: 3015935758679977417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_102
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f99fed760ad9980800000000000000
+      internalID: -8530485751186874578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_103
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 276
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 333abd1c6bf4a09a0800000000000000
+      internalID: -6266108285177584845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_104
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 275
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aee93557edaa5db0800000000000000
+      internalID: -4802334843558302040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_105
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 271
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172ed3de5ad4dfb90800000000000000
+      internalID: -7206518453677727119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_106
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 271
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7131380ab7aa7ae0800000000000000
+      internalID: -1550742704232517250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_107
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 276
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495300eed69e0c5e0800000000000000
+      internalID: -1891255185141910124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_108
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 275
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bbdae54d418c0a0800000000000000
+      internalID: -6861211129944884321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_109
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e979205069a92060800000000000000
+      internalID: 6929255732813068772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_110
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 276
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2658b45df9a7ce0800000000000000
+      internalID: -1406636195155975430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_111
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 276
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c8437b48699aed0800000000000000
+      internalID: -2402223429471925175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_112
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0475b25e55fb9aba0800000000000000
+      internalID: -6077115846521825472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_113
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 275
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38852caa3d10f120800000000000000
+      internalID: 2445486735495628862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_114
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 271
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e767cf0b827313d90800000000000000
+      internalID: -7119848887988488578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_115
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 182
+        width: 37
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52208d0d1d21cd30800000000000000
+      internalID: 4449887509622563420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_116
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 206
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93cb7cdf36019f70800000000000000
+      internalID: 9192135185791697820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_117
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 180
+        width: 45
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f8976adc5e716a0800000000000000
+      internalID: -6478456867525128444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_118
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 186
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82970f7a9220b7930800000000000000
+      internalID: 4141906660231772456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_119
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 191
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06735ab84fdb22590800000000000000
+      internalID: -7700383554837596320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_120
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 208
+        width: 45
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ce435e98fb93ed0800000000000000
+      internalID: -2433703524640166897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_121
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 197
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068e1122275f1e410800000000000000
+      internalID: 1504753621065132128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_122
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1067591618a0ec110800000000000000
+      internalID: 1282974494651414017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_123
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 159
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f85e55ce44c22d0800000000000000
+      internalID: -3302188644925337720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_124
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f15eed2ed0025840800000000000000
+      internalID: 5211228673074418164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_125
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07fe18f79e785550800000000000000
+      internalID: 6149804482342352654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_126
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 159
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37179a2e7f4d98f0800000000000000
+      internalID: -532181777660831940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_127
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfa0d1543d073ea0800000000000000
+      internalID: -5893227069028913190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_128
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 159
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd915c1d6d6b84f00800000000000000
+      internalID: 1101331142650698203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_129
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 154
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e802425dcabab3bd0800000000000000
+      internalID: -2649335196978765682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_130
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c982105c6658affb0800000000000000
+      internalID: -4613228191849305956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_131
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bd7e02c0efbb660800000000000000
+      internalID: 7402789740558670689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_132
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f54856ff813bd40800000000000000
+      internalID: 5598846246950559553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_133
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 159
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7879bb1dee3698ec0800000000000000
+      internalID: -3564207752714938489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_134
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 159
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd44dedac1a38c680800000000000000
+      internalID: -8734667582433573669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_135
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 154
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4152ef437e5370e90800000000000000
+      internalID: -7059614623737174764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_136
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 154
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb38ad6b96462c60800000000000000
+      internalID: 7792993838584839133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_137
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c25a88a3c8867eb90800000000000000
+      internalID: -7212681326723816148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_138
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b86631403f90c70800000000000000
+      internalID: 8937942134324366214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_139
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 159
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cade48138b16979c0800000000000000
+      internalID: -3929001756171375188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_140
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 159
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b2875480b540020800000000000000
+      internalID: 2307069000203905915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_141
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 154
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7437eb392399ed890800000000000000
+      internalID: -7431333892608593081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_142
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12791028a3a7abdd0800000000000000
+      internalID: -2469527053951461599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_143
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8d14e9366979640800000000000000
+      internalID: 5086699658739308781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_144
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 159
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd9607540506d960800000000000000
+      internalID: 7626288535196573176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_145
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce579f80b50b10f60800000000000000
+      internalID: 7998868318225790444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_146
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 159
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078e041b349aca9d0800000000000000
+      internalID: -2761646363283232656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_147
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06566581dd1b81020800000000000000
+      internalID: 2312793971808953696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_148
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 159
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53034b5c1ad33c410800000000000000
+      internalID: 1496107266233086005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_149
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62a0c7a2204e9700800000000000000
+      internalID: 548946722173264491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_150
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b073474b408cf26b0800000000000000
+      internalID: -5318812712368326901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_151
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c157573425219e820800000000000000
+      internalID: 2947907575619089692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_152
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372f25b0cdea7c410800000000000000
+      internalID: 1497357661230002803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_153
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9dc7059e5ba12e10800000000000000
+      internalID: 2171204918084881819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_154
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 159
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7c1a906d1a5b340800000000000000
+      internalID: 4878983711982471167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_155
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54db1162daad4a70800000000000000
+      internalID: 8812887866382996575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_156
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 154
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450bdc3cd4a44d720800000000000000
+      internalID: 2870000560399822932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_157
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599b5db53ac853890800000000000000
+      internalID: -7478916972930549355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_158
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757fff4ed85cc8530800000000000000
+      internalID: 3858676193972713303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_159
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e75a67d2f2f7980800000000000000
+      internalID: -8539054496160580038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_160
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1d3f7d672f82dc0800000000000000
+      internalID: -3663411704622755357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_161
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 159
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9ec9f5c58425f10800000000000000
+      internalID: 2256945924844349947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_162
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 154
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ba9e600d7f0f480800000000000000
+      internalID: -8867315193451271318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_163
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 154
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bc9d14f30a5e520800000000000000
+      internalID: 2730764942618250031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_164
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 159
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc72213ff0025f9c0800000000000000
+      internalID: -3894171049917274163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_165
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c02d521888532260800000000000000
+      internalID: 7071593181348700355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_166
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a088f5e06adedebd0800000000000000
+      internalID: -2599160112461412342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_167
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 159
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45730864bc1f75a10800000000000000
+      internalID: 1898251623323416404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_168
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 159
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e56145710b2c140800000000000000
+      internalID: 4738543372188671507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_169
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222966b797a01dd90800000000000000
+      internalID: -7074862022744698334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_170
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 159
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5025bd91631e17520800000000000000
+      internalID: 2698185274249925125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_171
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 154
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e753cb64b1f21b870800000000000000
+      internalID: 8696784149626500478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_172
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 81
+        width: 49
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b01a9bf08ed8f50800000000000000
+      internalID: 6885414559555849050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_173
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 85
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a994590317deb10800000000000000
+      internalID: 2012389061981477383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_174
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 85
+        width: 39
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226de72c6a0d6acd0800000000000000
+      internalID: -2547119124585195998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_175
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 71
+        width: 62
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f889dbbd418cb1c0800000000000000
+      internalID: -4486568957903795975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_176
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 73
+        width: 57
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502b2bea5d11bad50800000000000000
+      internalID: 6749508076001473029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_177
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 79
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede18978c711c2360800000000000000
+      internalID: 7146105935278644958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_178
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 88
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0733f4676b83c9920800000000000000
+      internalID: 2998333808242013040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_179
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeb99acdccf0eef0800000000000000
+      internalID: -80786832495100225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_180
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76f912a1f39bf220800000000000000
+      internalID: 2520771082459936381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_181
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 37
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca18ccc2776d6440800000000000000
+      internalID: 4930710909800159947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_182
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0606049872fd551d0800000000000000
+      internalID: -3362536185862791072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_183
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c7ecf362df08b70800000000000000
+      internalID: 8899391204405181568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_184
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9449dcd27e3ee01e0800000000000000
+      internalID: -2229594183456418743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_185
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 42
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0ab074151f51da0800000000000000
+      internalID: -5974603999250505478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_186
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 42
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b3527c73f14c040800000000000000
+      internalID: 4666889438287444826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_187
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 42
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57140f338a1e75a70800000000000000
+      internalID: 8815762908143174005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_188
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 37
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d60e866d9a33330800000000000000
+      internalID: 3689479258094202123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_189
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 37
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c5a2f787db44a30800000000000000
+      internalID: 4198689077843352679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_190
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 42
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4c0512367e7ad50800000000000000
+      internalID: 6748616979584697529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_191
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 42
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0937ae385bf905fd0800000000000000
+      internalID: -2355207003163692144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_192
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d26508b8d0315a0800000000000000
+      internalID: -6551878140089193198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_193
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 42
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adea5133a55a41e0800000000000000
+      internalID: -2212862107503104601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_194
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0972da42263a5ea0800000000000000
+      internalID: -5883330442294036211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_195
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ad8d81bf1cc6ed0800000000000000
+      internalID: -2419345615606981997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_196
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 37
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b7215abc26075c0800000000000000
+      internalID: -4219764224058819827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_197
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 37
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426ab08705e7a5b90800000000000000
+      internalID: -7252345365850249692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_198
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89f04f49aeeb1db0800000000000000
+      internalID: -4819996565223442038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_199
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 42
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef30980e54fc3600800000000000000
+      internalID: 449502747537981411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_200
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 42
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8065e4b63b08b9140800000000000000
+      internalID: 4727513741943264776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_201
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 37
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc16627e745f75c70800000000000000
+      internalID: 8959899672846426575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_202
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 37
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b2e6eb6ed37f4d0800000000000000
+      internalID: -3100941757174633712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_203
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da24b8c07b452be20800000000000000
+      internalID: 3364845016765383341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_204
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 42
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bd8002a34397ce0800000000000000
+      internalID: -1407035984326370488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_205
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 42
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1690ef9aa151700b0800000000000000
+      internalID: -5762613993931929247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_206
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21348b5db3940efd0800000000000000
+      internalID: -2314769687130914030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_207
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 42
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d405316cb596490800000000000000
+      internalID: -7752564377255916203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_208
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 37
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec1807200429af70800000000000000
+      internalID: 9198923296954391791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_209
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 37
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641ad44829884f2f0800000000000000
+      internalID: -939976259347308218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_210
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18739b4bef809f450800000000000000
+      internalID: 6122935058433652609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_211
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 42
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6eeb7889a347030800000000000000
+      internalID: 3491480037905852117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_212
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efeaab6365f5c880800000000000000
+      internalID: -8591190906782421024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_213
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 42
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f05d1dd53071920800000000000000
+      internalID: 2960838981506633608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_214
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617c173fc74c484d0800000000000000
+      internalID: -3133163399803713770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_215
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 37
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4ccbcc249b5b750800000000000000
+      internalID: 6320161348638262505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_216
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 37
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbab34297a65bc30800000000000000
+      internalID: 4374519681591782348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_217
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 42
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736fc6bef55350180800000000000000
+      internalID: -9149848381845342665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_218
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 42
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53234b715b368cb80800000000000000
+      internalID: -8374333877657521611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_219
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 42
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9ec9457ca2b7620800000000000000
+      internalID: 2772857031183100374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_220
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e0907e45f1844200800000000000000
+      internalID: 163398377075151078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_221
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 37
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad144502ea8e2890800000000000000
+      internalID: -7480889227660223070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_222
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e204df815c4bdc0800000000000000
+      internalID: -3624055089007677914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_223
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 37
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d106eec7894d29a70800000000000000
+      internalID: 8832355570623078429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_224
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af7c7ac6fc4d950800000000000000
+      internalID: 6473026630016563857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_225
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 42
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0ffd99f92dbd6a0800000000000000
+      internalID: -6423308860590657305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_226
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4820d7a52763f90800000000000000
+      internalID: -6974261239966694226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_227
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 42
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6189e89717aed6420800000000000000
+      internalID: 2625011930918459414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_228
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 37
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81049654f6a654490800000000000000
+      internalID: -7762681356564742120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_229
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 0
+        width: 39
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810fe5b39099e0790800000000000000
+      internalID: -7561938459378651112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_230
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 0
+        width: 48
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4783d0112423a9190800000000000000
+      internalID: -7954990532461250444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_231
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c824bade8b0030980800000000000000
+      internalID: -8574008471321886068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_232
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 0
+        width: 42
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8401d00b499603c40800000000000000
+      internalID: 5490004033094357064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_233
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 0
+        width: 41
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a6b1c99c6552820800000000000000
+      internalID: 2892813759562869371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_234
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 0
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c08fd399b4d6810800000000000000
+      internalID: 1760146150913477767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ice_contact_B_235
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 0
+        width: 13
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29aca0715b90e020800000000000000
+      internalID: 2369064178081900843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ice_contact_B_0: 2405388757392113645
+      Ice_contact_B_1: -5049569998172403059
+      Ice_contact_B_10: -3540379496298698406
+      Ice_contact_B_100: 3935661430790853665
+      Ice_contact_B_101: 3015935758679977417
+      Ice_contact_B_102: -8530485751186874578
+      Ice_contact_B_103: -6266108285177584845
+      Ice_contact_B_104: -4802334843558302040
+      Ice_contact_B_105: -7206518453677727119
+      Ice_contact_B_106: -1550742704232517250
+      Ice_contact_B_107: -1891255185141910124
+      Ice_contact_B_108: -6861211129944884321
+      Ice_contact_B_109: 6929255732813068772
+      Ice_contact_B_11: 4451043281004520743
+      Ice_contact_B_110: -1406636195155975430
+      Ice_contact_B_111: -2402223429471925175
+      Ice_contact_B_112: -6077115846521825472
+      Ice_contact_B_113: 2445486735495628862
+      Ice_contact_B_114: -7119848887988488578
+      Ice_contact_B_115: 4449887509622563420
+      Ice_contact_B_116: 9192135185791697820
+      Ice_contact_B_117: -6478456867525128444
+      Ice_contact_B_118: 4141906660231772456
+      Ice_contact_B_119: -7700383554837596320
+      Ice_contact_B_12: 6246948394048895608
+      Ice_contact_B_120: -2433703524640166897
+      Ice_contact_B_121: 1504753621065132128
+      Ice_contact_B_122: 1282974494651414017
+      Ice_contact_B_123: -3302188644925337720
+      Ice_contact_B_124: 5211228673074418164
+      Ice_contact_B_125: 6149804482342352654
+      Ice_contact_B_126: -532181777660831940
+      Ice_contact_B_127: -5893227069028913190
+      Ice_contact_B_128: 1101331142650698203
+      Ice_contact_B_129: -2649335196978765682
+      Ice_contact_B_13: -3446067196412834810
+      Ice_contact_B_130: -4613228191849305956
+      Ice_contact_B_131: 7402789740558670689
+      Ice_contact_B_132: 5598846246950559553
+      Ice_contact_B_133: -3564207752714938489
+      Ice_contact_B_134: -8734667582433573669
+      Ice_contact_B_135: -7059614623737174764
+      Ice_contact_B_136: 7792993838584839133
+      Ice_contact_B_137: -7212681326723816148
+      Ice_contact_B_138: 8937942134324366214
+      Ice_contact_B_139: -3929001756171375188
+      Ice_contact_B_14: -6486057551683939008
+      Ice_contact_B_140: 2307069000203905915
+      Ice_contact_B_141: -7431333892608593081
+      Ice_contact_B_142: -2469527053951461599
+      Ice_contact_B_143: 5086699658739308781
+      Ice_contact_B_144: 7626288535196573176
+      Ice_contact_B_145: 7998868318225790444
+      Ice_contact_B_146: -2761646363283232656
+      Ice_contact_B_147: 2312793971808953696
+      Ice_contact_B_148: 1496107266233086005
+      Ice_contact_B_149: 548946722173264491
+      Ice_contact_B_15: -3750778436273682398
+      Ice_contact_B_150: -5318812712368326901
+      Ice_contact_B_151: 2947907575619089692
+      Ice_contact_B_152: 1497357661230002803
+      Ice_contact_B_153: 2171204918084881819
+      Ice_contact_B_154: 4878983711982471167
+      Ice_contact_B_155: 8812887866382996575
+      Ice_contact_B_156: 2870000560399822932
+      Ice_contact_B_157: -7478916972930549355
+      Ice_contact_B_158: 3858676193972713303
+      Ice_contact_B_159: -8539054496160580038
+      Ice_contact_B_16: -4605001774392767524
+      Ice_contact_B_160: -3663411704622755357
+      Ice_contact_B_161: 2256945924844349947
+      Ice_contact_B_162: -8867315193451271318
+      Ice_contact_B_163: 2730764942618250031
+      Ice_contact_B_164: -3894171049917274163
+      Ice_contact_B_165: 7071593181348700355
+      Ice_contact_B_166: -2599160112461412342
+      Ice_contact_B_167: 1898251623323416404
+      Ice_contact_B_168: 4738543372188671507
+      Ice_contact_B_169: -7074862022744698334
+      Ice_contact_B_17: -7219169941227906
+      Ice_contact_B_170: 2698185274249925125
+      Ice_contact_B_171: 8696784149626500478
+      Ice_contact_B_172: 6885414559555849050
+      Ice_contact_B_173: 2012389061981477383
+      Ice_contact_B_174: -2547119124585195998
+      Ice_contact_B_175: -4486568957903795975
+      Ice_contact_B_176: 6749508076001473029
+      Ice_contact_B_177: 7146105935278644958
+      Ice_contact_B_178: 2998333808242013040
+      Ice_contact_B_179: -80786832495100225
+      Ice_contact_B_18: -582981493906820962
+      Ice_contact_B_180: 2520771082459936381
+      Ice_contact_B_181: 4930710909800159947
+      Ice_contact_B_182: -3362536185862791072
+      Ice_contact_B_183: 8899391204405181568
+      Ice_contact_B_184: -2229594183456418743
+      Ice_contact_B_185: -5974603999250505478
+      Ice_contact_B_186: 4666889438287444826
+      Ice_contact_B_187: 8815762908143174005
+      Ice_contact_B_188: 3689479258094202123
+      Ice_contact_B_189: 4198689077843352679
+      Ice_contact_B_19: 1585359553170097462
+      Ice_contact_B_190: 6748616979584697529
+      Ice_contact_B_191: -2355207003163692144
+      Ice_contact_B_192: -6551878140089193198
+      Ice_contact_B_193: -2212862107503104601
+      Ice_contact_B_194: -5883330442294036211
+      Ice_contact_B_195: -2419345615606981997
+      Ice_contact_B_196: -4219764224058819827
+      Ice_contact_B_197: -7252345365850249692
+      Ice_contact_B_198: -4819996565223442038
+      Ice_contact_B_199: 449502747537981411
+      Ice_contact_B_2: 2883708040983242241
+      Ice_contact_B_20: -1379382359517947564
+      Ice_contact_B_200: 4727513741943264776
+      Ice_contact_B_201: 8959899672846426575
+      Ice_contact_B_202: -3100941757174633712
+      Ice_contact_B_203: 3364845016765383341
+      Ice_contact_B_204: -1407035984326370488
+      Ice_contact_B_205: -5762613993931929247
+      Ice_contact_B_206: -2314769687130914030
+      Ice_contact_B_207: -7752564377255916203
+      Ice_contact_B_208: 9198923296954391791
+      Ice_contact_B_209: -939976259347308218
+      Ice_contact_B_21: -4527161421502376191
+      Ice_contact_B_210: 6122935058433652609
+      Ice_contact_B_211: 3491480037905852117
+      Ice_contact_B_212: -8591190906782421024
+      Ice_contact_B_213: 2960838981506633608
+      Ice_contact_B_214: -3133163399803713770
+      Ice_contact_B_215: 6320161348638262505
+      Ice_contact_B_216: 4374519681591782348
+      Ice_contact_B_217: -9149848381845342665
+      Ice_contact_B_218: -8374333877657521611
+      Ice_contact_B_219: 2772857031183100374
+      Ice_contact_B_22: -1732258441911927565
+      Ice_contact_B_220: 163398377075151078
+      Ice_contact_B_221: -7480889227660223070
+      Ice_contact_B_222: -3624055089007677914
+      Ice_contact_B_223: 8832355570623078429
+      Ice_contact_B_224: 6473026630016563857
+      Ice_contact_B_225: -6423308860590657305
+      Ice_contact_B_226: -6974261239966694226
+      Ice_contact_B_227: 2625011930918459414
+      Ice_contact_B_228: -7762681356564742120
+      Ice_contact_B_229: -7561938459378651112
+      Ice_contact_B_23: 2964196814851566918
+      Ice_contact_B_230: -7954990532461250444
+      Ice_contact_B_231: -8574008471321886068
+      Ice_contact_B_232: 5490004033094357064
+      Ice_contact_B_233: 2892813759562869371
+      Ice_contact_B_234: 1760146150913477767
+      Ice_contact_B_235: 2369064178081900843
+      Ice_contact_B_24: -1914414388577676595
+      Ice_contact_B_25: -411802953708614784
+      Ice_contact_B_26: -8417092900338515046
+      Ice_contact_B_27: 3386314068839193290
+      Ice_contact_B_28: -1183083668147938734
+      Ice_contact_B_29: -8675977100476622900
+      Ice_contact_B_3: -539156596824016338
+      Ice_contact_B_30: -8855585175008967536
+      Ice_contact_B_31: 4114157678158034754
+      Ice_contact_B_32: 7901030186718584307
+      Ice_contact_B_33: -7908285962812431723
+      Ice_contact_B_34: 8061524140734652778
+      Ice_contact_B_35: 6273938569734905315
+      Ice_contact_B_36: -4427307355177641470
+      Ice_contact_B_37: -1523486488564507089
+      Ice_contact_B_38: -1136424325071553719
+      Ice_contact_B_39: 4923701668602505827
+      Ice_contact_B_4: -208783184314518551
+      Ice_contact_B_40: 8609521998098767252
+      Ice_contact_B_41: 2621955768230379076
+      Ice_contact_B_42: 5238495292541698769
+      Ice_contact_B_43: -6522729745502996937
+      Ice_contact_B_44: 6804573979866563603
+      Ice_contact_B_45: 6371112531549834149
+      Ice_contact_B_46: 7345191041246429633
+      Ice_contact_B_47: -1888458234958628626
+      Ice_contact_B_48: 4912777320877834233
+      Ice_contact_B_49: -1340953475065122900
+      Ice_contact_B_5: 4536858549739719624
+      Ice_contact_B_50: -1812808984398094374
+      Ice_contact_B_51: 4040825576062835014
+      Ice_contact_B_52: -5619778760802066445
+      Ice_contact_B_53: 7190532676020091945
+      Ice_contact_B_54: 7240577221271084908
+      Ice_contact_B_55: 1933146965070922436
+      Ice_contact_B_56: -5247995166220552736
+      Ice_contact_B_57: -8715462334393241150
+      Ice_contact_B_58: -1533911961847097471
+      Ice_contact_B_59: 6336025292327763052
+      Ice_contact_B_6: -3180544062295866501
+      Ice_contact_B_60: 5346208743015582348
+      Ice_contact_B_61: 8168418741855937938
+      Ice_contact_B_62: 7991294770901794487
+      Ice_contact_B_63: -930789194865627827
+      Ice_contact_B_64: -8565378494116721488
+      Ice_contact_B_65: -6638587624406408611
+      Ice_contact_B_66: 5700678222375892692
+      Ice_contact_B_67: 3929631484153964417
+      Ice_contact_B_68: -5453556119088532755
+      Ice_contact_B_69: -1046388968637962380
+      Ice_contact_B_7: 42277794791934618
+      Ice_contact_B_70: -1568768000705432582
+      Ice_contact_B_71: -7907695259802922455
+      Ice_contact_B_72: 7187139847811463132
+      Ice_contact_B_73: -7167311384992600050
+      Ice_contact_B_74: 578201247488085675
+      Ice_contact_B_75: 8692785757884461970
+      Ice_contact_B_76: 672726289572694421
+      Ice_contact_B_77: -3087794841062138485
+      Ice_contact_B_78: 983028307007431673
+      Ice_contact_B_79: 1789574532845700111
+      Ice_contact_B_8: 2139316477015889670
+      Ice_contact_B_80: -7788507581561494495
+      Ice_contact_B_81: -1263389382415839429
+      Ice_contact_B_82: -5268723013921971360
+      Ice_contact_B_83: -6946172238938377086
+      Ice_contact_B_84: -3858256495043787037
+      Ice_contact_B_85: -947710711974878244
+      Ice_contact_B_86: 6925400257400064347
+      Ice_contact_B_87: -3932822493553657871
+      Ice_contact_B_88: 5790539465490959355
+      Ice_contact_B_89: 7243919565692799917
+      Ice_contact_B_9: 3551131571921759124
+      Ice_contact_B_90: 7850899145368643559
+      Ice_contact_B_91: -3029174759724164088
+      Ice_contact_B_92: 4726194598920531942
+      Ice_contact_B_93: -1885744903865862620
+      Ice_contact_B_94: 8498404078856894119
+      Ice_contact_B_95: 5901712367841739730
+      Ice_contact_B_96: 6204787103159953595
+      Ice_contact_B_97: 1567207624784439903
+      Ice_contact_B_98: 826037635795129591
+      Ice_contact_B_99: -7349936863835651596
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

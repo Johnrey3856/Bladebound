@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 030b1355210421e49bd34d8a2b3c2742
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5492928040865508669
+    second: Frostwolf-pouncing-v1_0
+  - first:
+      213: 3627078459301370777
+    second: Frostwolf-pouncing-v1_1
+  - first:
+      213: -6668380469064806243
+    second: Frostwolf-pouncing-v1_2
+  - first:
+      213: -7510269141640566271
+    second: Frostwolf-pouncing-v1_3
+  - first:
+      213: -4166422496495933915
+    second: Frostwolf-pouncing-v1_4
+  - first:
+      213: -4181828450537209461
+    second: Frostwolf-pouncing-v1_5
+  - first:
+      213: 5785205842254355458
+    second: Frostwolf-pouncing-v1_6
+  - first:
+      213: -6293490724669734777
+    second: Frostwolf-pouncing-v1_7
+  - first:
+      213: -4284595256720066222
+    second: Frostwolf-pouncing-v1_8
+  - first:
+      213: 4935822171140502224
+    second: Frostwolf-pouncing-v1_9
+  - first:
+      213: -2366763897169805308
+    second: Frostwolf-pouncing-v1_10
+  - first:
+      213: -3401516805934366041
+    second: Frostwolf-pouncing-v1_11
+  - first:
+      213: -1775857532989913549
+    second: Frostwolf-pouncing-v1_12
+  - first:
+      213: 5551172366161095701
+    second: Frostwolf-pouncing-v1_13
+  - first:
+      213: -3197751135437693123
+    second: Frostwolf-pouncing-v1_14
+  - first:
+      213: 443387886139725860
+    second: Frostwolf-pouncing-v1_15
+  - first:
+      213: -1874361829521344582
+    second: Frostwolf-pouncing-v1_16
+  - first:
+      213: -8964349344594001945
+    second: Frostwolf-pouncing-v1_17
+  - first:
+      213: 137987323716013002
+    second: Frostwolf-pouncing-v1_18
+  - first:
+      213: -5875066021099795572
+    second: Frostwolf-pouncing-v1_19
+  - first:
+      213: 1896513636531829118
+    second: Frostwolf-pouncing-v1_20
+  - first:
+      213: 20620139145907482
+    second: Frostwolf-pouncing-v1_21
+  - first:
+      213: -6549590650053876236
+    second: Frostwolf-pouncing-v1_22
+  - first:
+      213: -5148917430650218346
+    second: Frostwolf-pouncing-v1_23
+  - first:
+      213: -3793130730344840162
+    second: Frostwolf-pouncing-v1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1086
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d229c43fcca3c40800000000000000
+      internalID: 5492928040865508669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_1
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 1087
+        width: 206
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b112344a8f55230800000000000000
+      internalID: 3627078459301370777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_2
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1087
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d905d324b472573a0800000000000000
+      internalID: -6668380469064806243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 1087
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10aafecb10a26c790800000000000000
+      internalID: -7510269141640566271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_4
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1086
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526e92860d4ed26c0800000000000000
+      internalID: -4166422496495933915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 831
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b818b163e2927f5c0800000000000000
+      internalID: -4181828450537209461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 831
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20cd51cef0e294050800000000000000
+      internalID: 5785205842254355458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_7
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 830
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78048deb78709a8a0800000000000000
+      internalID: -6293490724669734777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_8
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 831
+        width: 207
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25970e4905f0a84c0800000000000000
+      internalID: -4284595256720066222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_9
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 831
+        width: 201
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2b3511d109f7440800000000000000
+      internalID: 4935822171140502224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 575
+        width: 201
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40089f176c0972fd0800000000000000
+      internalID: -2366763897169805308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_11
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 575
+        width: 204
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2c2ccac726bc0d0800000000000000
+      internalID: -3401516805934366041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_12
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 575
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3364f6e8bf2ea57e0800000000000000
+      internalID: -1775857532989913549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_13
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 576
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c2ffb0bd9b90d40800000000000000
+      internalID: 5551172366161095701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_14
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 580
+        width: 221
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f5224e84e4f93d0800000000000000
+      internalID: -3197751135437693123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_15
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 338
+        width: 220
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428d11beeea372600800000000000000
+      internalID: 443387886139725860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 324
+        width: 215
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab734dac8ddecf5e0800000000000000
+      internalID: -1874361829521344582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_17
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 319
+        width: 216
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eff7f824cb389380800000000000000
+      internalID: -8964349344594001945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_18
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 319
+        width: 211
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb89956dba3ae100800000000000000
+      internalID: 137987323716013002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_19
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 319
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b016cc492977ea0800000000000000
+      internalID: -5875066021099795572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_20
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 63
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79f921ba15c15a10800000000000000
+      internalID: 1896513636531829118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_21
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 63
+        width: 206
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dc20548e1494000800000000000000
+      internalID: 20620139145907482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_22
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 63
+        width: 209
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5a157410e2b15a0800000000000000
+      internalID: -6549590650053876236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_23
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 63
+        width: 206
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698d64080ee5b88b0800000000000000
+      internalID: -5148917430650218346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Frostwolf-pouncing-v1_24
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 63
+        width: 206
+        height: 181
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e148d2792b71c5bc0800000000000000
+      internalID: -3793130730344840162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d69c875463c3f0d4992fb96b23ca2fd2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Frostwolf-pouncing-v1_0: 5492928040865508669
+      Frostwolf-pouncing-v1_1: 3627078459301370777
+      Frostwolf-pouncing-v1_10: -2366763897169805308
+      Frostwolf-pouncing-v1_11: -3401516805934366041
+      Frostwolf-pouncing-v1_12: -1775857532989913549
+      Frostwolf-pouncing-v1_13: 5551172366161095701
+      Frostwolf-pouncing-v1_14: -3197751135437693123
+      Frostwolf-pouncing-v1_15: 443387886139725860
+      Frostwolf-pouncing-v1_16: -1874361829521344582
+      Frostwolf-pouncing-v1_17: -8964349344594001945
+      Frostwolf-pouncing-v1_18: 137987323716013002
+      Frostwolf-pouncing-v1_19: -5875066021099795572
+      Frostwolf-pouncing-v1_2: -6668380469064806243
+      Frostwolf-pouncing-v1_20: 1896513636531829118
+      Frostwolf-pouncing-v1_21: 20620139145907482
+      Frostwolf-pouncing-v1_22: -6549590650053876236
+      Frostwolf-pouncing-v1_23: -5148917430650218346
+      Frostwolf-pouncing-v1_24: -3793130730344840162
+      Frostwolf-pouncing-v1_3: -7510269141640566271
+      Frostwolf-pouncing-v1_4: -4166422496495933915
+      Frostwolf-pouncing-v1_5: -4181828450537209461
+      Frostwolf-pouncing-v1_6: 5785205842254355458
+      Frostwolf-pouncing-v1_7: -6293490724669734777
+      Frostwolf-pouncing-v1_8: -4284595256720066222
+      Frostwolf-pouncing-v1_9: 4935822171140502224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

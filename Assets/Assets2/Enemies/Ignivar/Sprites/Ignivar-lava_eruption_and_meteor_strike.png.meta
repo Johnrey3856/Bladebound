@@ -1,0 +1,850 @@
+fileFormatVersion: 2
+guid: 3283d033764ed454da5474fd4320ab52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9055738973467889286
+    second: Ignivar-lava_eruption_and_meteor_strike_0
+  - first:
+      213: 2929639794223086290
+    second: Ignivar-lava_eruption_and_meteor_strike_1
+  - first:
+      213: 1832554125213474746
+    second: Ignivar-lava_eruption_and_meteor_strike_2
+  - first:
+      213: 4557978693718529673
+    second: Ignivar-lava_eruption_and_meteor_strike_3
+  - first:
+      213: 8658941039323398462
+    second: Ignivar-lava_eruption_and_meteor_strike_4
+  - first:
+      213: -7914649576293935047
+    second: Ignivar-lava_eruption_and_meteor_strike_5
+  - first:
+      213: -7630768666282229837
+    second: Ignivar-lava_eruption_and_meteor_strike_6
+  - first:
+      213: 3427922986905331160
+    second: Ignivar-lava_eruption_and_meteor_strike_7
+  - first:
+      213: -2343241068251690092
+    second: Ignivar-lava_eruption_and_meteor_strike_8
+  - first:
+      213: -8176309464096931521
+    second: Ignivar-lava_eruption_and_meteor_strike_9
+  - first:
+      213: 1298771211353807006
+    second: Ignivar-lava_eruption_and_meteor_strike_10
+  - first:
+      213: 7244069707966217689
+    second: Ignivar-lava_eruption_and_meteor_strike_11
+  - first:
+      213: 4649005621556055947
+    second: Ignivar-lava_eruption_and_meteor_strike_12
+  - first:
+      213: 7851608578609608954
+    second: Ignivar-lava_eruption_and_meteor_strike_13
+  - first:
+      213: 3468422578444556195
+    second: Ignivar-lava_eruption_and_meteor_strike_14
+  - first:
+      213: 5433662947810585320
+    second: Ignivar-lava_eruption_and_meteor_strike_15
+  - first:
+      213: 3874184755915023445
+    second: Ignivar-lava_eruption_and_meteor_strike_16
+  - first:
+      213: 7153188418112194118
+    second: Ignivar-lava_eruption_and_meteor_strike_17
+  - first:
+      213: 1656215120225238352
+    second: Ignivar-lava_eruption_and_meteor_strike_18
+  - first:
+      213: -6122078382483013311
+    second: Ignivar-lava_eruption_and_meteor_strike_19
+  - first:
+      213: 543987061656776274
+    second: Ignivar-lava_eruption_and_meteor_strike_20
+  - first:
+      213: 5537869324323697153
+    second: Ignivar-lava_eruption_and_meteor_strike_21
+  - first:
+      213: 1875334655952949130
+    second: Ignivar-lava_eruption_and_meteor_strike_22
+  - first:
+      213: 8368517668925241018
+    second: Ignivar-lava_eruption_and_meteor_strike_23
+  - first:
+      213: 2881491518866122266
+    second: Ignivar-lava_eruption_and_meteor_strike_24
+  - first:
+      213: -7978202742201176967
+    second: Ignivar-lava_eruption_and_meteor_strike_25
+  - first:
+      213: 9170586162862647062
+    second: Ignivar-lava_eruption_and_meteor_strike_26
+  - first:
+      213: -4267327956831548041
+    second: Ignivar-lava_eruption_and_meteor_strike_27
+  - first:
+      213: -4403986085149657288
+    second: Ignivar-lava_eruption_and_meteor_strike_28
+  - first:
+      213: 4726900188896648792
+    second: Ignivar-lava_eruption_and_meteor_strike_29
+  - first:
+      213: 1935266403092432040
+    second: Ignivar-lava_eruption_and_meteor_strike_30
+  - first:
+      213: 1589545861380363271
+    second: Ignivar-lava_eruption_and_meteor_strike_31
+  - first:
+      213: 8149905975052523394
+    second: Ignivar-lava_eruption_and_meteor_strike_32
+  - first:
+      213: 6799136565936130871
+    second: Ignivar-lava_eruption_and_meteor_strike_33
+  - first:
+      213: -7586712291486699921
+    second: Ignivar-lava_eruption_and_meteor_strike_34
+  - first:
+      213: -4756476028142166933
+    second: Ignivar-lava_eruption_and_meteor_strike_35
+  - first:
+      213: -4634753746521311784
+    second: Ignivar-lava_eruption_and_meteor_strike_36
+  - first:
+      213: 5388597779471944129
+    second: Ignivar-lava_eruption_and_meteor_strike_37
+  - first:
+      213: -4041100620306599140
+    second: Ignivar-lava_eruption_and_meteor_strike_38
+  - first:
+      213: -8702225840703563909
+    second: Ignivar-lava_eruption_and_meteor_strike_39
+  - first:
+      213: -5117287612730664952
+    second: Ignivar-lava_eruption_and_meteor_strike_40
+  - first:
+      213: -6911084556541318623
+    second: Ignivar-lava_eruption_and_meteor_strike_41
+  - first:
+      213: -1012234514698332628
+    second: Ignivar-lava_eruption_and_meteor_strike_42
+  - first:
+      213: 6056799080015642723
+    second: Ignivar-lava_eruption_and_meteor_strike_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ign_lava_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f28b2be8d246704d90ebaa3bc4ca1f9
+      internalID: 230999580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_01
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0438c789c2ce440b4eb207e72dd9db
+      internalID: 732159480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_02
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bca82b0d99675824485dd39e9b951340
+      internalID: 1164240299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_03
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee01fa175370af4d9ef604b34c0aae5
+      internalID: -500223642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_04
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1024
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fdfa1da31a33124ca0f5f8c6f55ed99
+      internalID: 1570619533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_05
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e84d238b0062b1e41b484ac10b20414e
+      internalID: -306185485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_06
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f4689e3e5366444dbc867f6628e32b1
+      internalID: 767786580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_07
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ca88671cabffc41a0c0eca18f05064
+      internalID: 1893318351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_08
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a24c87b1eaa0bb48a3e5d25e0eb453e
+      internalID: -1726205614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_09
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 768
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 977ec002db636c443933517833625d0f
+      internalID: 1264697628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b033266c6dc30d44a10fb06221a38c7
+      internalID: -377478880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_11
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb4e5937e45dca948b2de08b07794510
+      internalID: 1038856896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_12
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91498eee66b32b64595e1ec22b16b9fa
+      internalID: 1534454424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_13
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 914dab18cdbfa234d8610df652b411bb
+      internalID: -951530611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_14
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218e0c73d27d28a499d888ca79d2d56e
+      internalID: -1498875507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fb483af7cd98648a6335c63d8c4492
+      internalID: -1433173859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_16
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8467c59fd763934c9a4a7611c79409e
+      internalID: 1871964788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_17
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd1526982461d0c459fff509adf9d7f2
+      internalID: 2117783165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_18
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28994f952a66a3e48865ccb571b71aad
+      internalID: -868819193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4545781a324834fa7681edd519049a
+      internalID: 1725049397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933dacdf0b271694e96f7532e349e505
+      internalID: -779254211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_21
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7688d05f9790a0c4b94d960dfc4b8a67
+      internalID: -1559489022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_22
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f29aaa56e5926b488da8936ee28baef
+      internalID: -254271831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_23
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 898915d758a995f4cbe2d53744375d96
+      internalID: 1727377701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ign_lava_24
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.41796875, y: 0.0625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 093af59795d6fcc4a9bf2d8946a63e4b
+      internalID: -726446777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d387889dccd65940a9e749f38b67875
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ign_lava_00: 230999580
+      ign_lava_01: 732159480
+      ign_lava_02: 1164240299
+      ign_lava_03: -500223642
+      ign_lava_04: 1570619533
+      ign_lava_05: -306185485
+      ign_lava_06: 767786580
+      ign_lava_07: 1893318351
+      ign_lava_08: -1726205614
+      ign_lava_09: 1264697628
+      ign_lava_10: -377478880
+      ign_lava_11: 1038856896
+      ign_lava_12: 1534454424
+      ign_lava_13: -951530611
+      ign_lava_14: -1498875507
+      ign_lava_15: -1433173859
+      ign_lava_16: 1871964788
+      ign_lava_17: 2117783165
+      ign_lava_18: -868819193
+      ign_lava_19: 1725049397
+      ign_lava_20: -779254211
+      ign_lava_21: -1559489022
+      ign_lava_22: -254271831
+      ign_lava_23: 1727377701
+      ign_lava_24: -726446777
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
